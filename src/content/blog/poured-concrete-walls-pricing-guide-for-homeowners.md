@@ -7,7 +7,7 @@ tags:
   - wall-repair
   - cost-guide
   - painting
-date: 2026-10-16
+date: 2026-11-23
 hero_image: /images/posts/poured-concrete-walls-pricing-guide-for-homeowners.webp
 hero_image_prompt: "A photorealistic photograph of a concrete surface being refinished with a worker using a concrete grinder on a patio slab, dust collection hose attached, and freshly ground smooth sections contrasting with the rough original. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "The concrete truck is the limiting factor — you have 60–90 minutes from delivery to place and consolidate the entire pour before it sets. Without an experienced crew, you risk cold joints, honeycombing, and a wall that does not meet structural code. The formwork itself also requires precise assembly. This is not a DIY project for primary foundations."
   - q: "How long does the construction timeline take?"
     a: "From footing pour to backfill-ready walls: 7 to 10 days in warm weather. That covers footing pour (Day 1), 48-hour footing cure, 2–3 days of form setup, wall pour (1 day), 24+ hours of form stripping, and 7 days of curing before backfilling. Cold weather extends every phase and requires concrete admixtures that add cost."
-draft: true
+draft: false
 ---
 
 Poured concrete walls are one of the most durable foundation and structural wall systems available, but they come at a premium compared to alternatives like concrete block or wood framing. The cost varies significantly based on wall height, thickness, site conditions, and whether you are building a foundation, a retaining wall, or above-grade structural walls.
