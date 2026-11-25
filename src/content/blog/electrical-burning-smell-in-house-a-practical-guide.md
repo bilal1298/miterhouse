@@ -7,7 +7,7 @@ tags:
   - electrical
   - plumbing
   - home-improvement
-date: 2026-09-08
+date: 2026-11-25
 hero_image: /images/posts/electrical-burning-smell-in-house-a-practical-guide.webp
 hero_image_prompt: "A photorealistic photograph of an electrician installing a new outlet in a residential wall with exposed wiring visible in the open junction box, wire strippers and a voltage tester on a nearby step ladder. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Often yes — unplugging appliances one by one eliminates the most common cause. If the smell persists after unplugging everything, or if it's strongest near the breaker panel, that's a same-day electrician call. Don't wait overnight on an unresolved electrical smell."
   - q: "What's the most dangerous mistake when dealing with an electrical burning smell?"
     a: "Dismissing a faint or intermittent burning smell as probably nothing. Loose connections can smolder for weeks before igniting — and they cause roughly 24,000 residential fires annually. If you can't trace it to a specific unplugged appliance within an hour, call an electrician."
-draft: true
+draft: false
 ---
 
 Electrical fires cause roughly 24,000 house fires per year in the United States, and most of them start as a faint burning smell that someone dismisses for hours or days before the problem becomes visible. If you smell something hot, acrid, or plastic in your house — especially near outlets, light fixtures, or your breaker panel — you have a decision to make right now. Here's how to make the right one.
