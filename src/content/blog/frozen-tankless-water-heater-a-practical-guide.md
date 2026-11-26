@@ -7,7 +7,7 @@ tags:
   - water-damage
   - electrical
   - plumbing
-date: 2026-07-02
+date: 2026-11-26
 hero_image: /images/posts/frozen-tankless-water-heater-a-practical-guide.webp
 hero_image_prompt: "A photorealistic photograph of a new tank water heater being installed in a utility closet, with copper supply lines being connected, a pipe wrench in use, and the old unit visible nearby waiting for removal. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Yes — if there's no visible damage, aim a space heater or heat lamp at the unit (not touching it) to raise the ambient temperature slowly. Never use an open flame near a gas unit. Once thawed, run it for 10–15 minutes and check all connections for leaks before declaring success."
   - q: "How long does it take a frozen tankless water heater to recover?"
     a: "The thaw itself takes several hours of sustained heat above freezing. If the heat exchanger is only temporarily frozen with no cracks, the unit functions normally once warmed. If internal damage occurred, error codes appear immediately on startup — that's the signal to call a technician rather than keep running it."
-draft: true
+draft: false
 ---
 
 A frozen tankless water heater can go from minor inconvenience to major expense in a matter of hours. Unlike tank heaters that hold 40 to 50 gallons of warm water with significant thermal mass, tankless units have narrow internal passages where water can freeze, expand, and crack the heat exchanger — the most expensive component in the unit. If the heat exchanger ruptures, you're looking at $500 to $1,500 for the part alone, often making replacement of the entire unit more cost-effective.
