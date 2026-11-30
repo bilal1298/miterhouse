@@ -7,7 +7,7 @@ tags:
   - home-repair
   - electrical
   - plumbing
-date: 2026-11-12
+date: 2026-11-30
 hero_image: /images/posts/master-plumbing-repair-diy-or-call-a-pro.webp
 hero_image_prompt: "A photorealistic photograph of a homeowner working under a kitchen sink with a wrench adjusting PVC drain fittings, a flashlight illuminating the work area, plumber's tape and pipe fittings spread on the cabinet floor. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Replacing shut-off valves under sinks and toilets, clearing a main drain with a rental 50-foot power snake through a cleanout, replacing a sump pump in an existing pit, and repairing accessible PVC pipe sections with SharkBite fittings are all within reach of a prepared homeowner. The limit is a permit requirement — if the work requires a permit, most jurisdictions require a licensed plumber to pull it."
   - q: "How do I find and evaluate a reliable plumber for major work?"
     a: "Verify the license number through your state's plumber licensing database — not just a verbal confirmation. Confirm they carry general liability and workers' compensation insurance (ask for the certificate). For sewer or repipe work specifically, look for plumbers who specialize in those services, not general handymen. A good plumber diagnoses before quoting — a camera inspection before recommending a sewer repair is the standard."
-draft: true
+draft: false
 ---
 
 Master plumbing repairs -- work on the main water supply lines, sewer lines, and major branch connections throughout your home -- cost between $500 and $5,000 or more depending on the scope. These are the repairs that affect your entire plumbing system, not just a single fixture. Knowing what you can safely handle yourself versus what requires a licensed plumber saves both money and potential disaster.
