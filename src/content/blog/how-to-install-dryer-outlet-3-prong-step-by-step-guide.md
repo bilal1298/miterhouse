@@ -7,7 +7,7 @@ tags:
   - installation
   - electrical
   - plumbing
-date: 2026-09-10
+date: 2026-11-30
 hero_image: /images/posts/how-to-install-dryer-outlet-3-prong-step-by-step-guide.webp
 hero_image_prompt: "A photorealistic photograph of an electrician installing a new outlet in a residential wall with exposed wiring visible in the open junction box, wire strippers and a voltage tester on a nearby step ladder. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "A non-contact voltage tester (essential for safety), a multimeter, a screwdriver set, and wire strippers. The outlet itself costs $8–$20. Total tool investment is $30–$60 if you don't own a multimeter — a worthwhile purchase for any electrical work in your home."
   - q: "How long does replacing a dryer outlet take?"
     a: "A like-for-like outlet swap on an existing circuit takes 30–45 minutes, including verifying power is off, disconnecting the old outlet, and connecting the new one. Running an entirely new 30-amp dryer circuit from the panel takes a professional 2–4 hours depending on the cable route through the house."
-draft: true
+draft: false
 ---
 
 Installing a 3-prong dryer outlet is a project that costs $10 to $25 in materials if you are replacing an existing outlet, or $150 to $500 in materials if you are running a new circuit from scratch. An electrician charges $150 to $400 for the job. The work involves 240-volt wiring — double the voltage of a standard outlet — so this is a project where understanding every step before you start is genuinely important for your safety.
