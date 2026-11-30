@@ -7,7 +7,7 @@ tags:
   - home-repair
   - electrical
   - plumbing
-date: 2026-11-12
+date: 2026-11-30
 hero_image: /images/posts/plumbing-burst-pipe-repair-diy-or-call-a-pro.webp
 hero_image_prompt: "A photorealistic photograph of a homeowner working under a kitchen sink with a wrench adjusting PVC drain fittings, a flashlight illuminating the work area, plumber's tape and pipe fittings spread on the cabinet floor. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "For a SharkBite repair: a pipe cutter or hacksaw, a deburring tool, and the fitting itself ($8–$15). For a soldered copper repair: a pipe cutter, propane torch, flux, and solder. For a PVC section replacement: a pipe cutter or hacksaw, PVC primer, and cement. All of these plus a pipe repair clamp as a backup should be part of your home emergency kit."
   - q: "What's the most common mistake to avoid?"
     a: "Not shutting off the water fast enough. Know where every shutoff valve is before you need it — the main at the meter, and individual valves under each sink and behind each toilet. Practicing these valve locations while everything is fine saves you from searching during a flood."
-draft: true
+draft: false
 ---
 
 A burst pipe can dump anywhere from 4 to 8 gallons of water per minute into your home, which means the difference between a minor repair and a gutted ceiling often comes down to how fast you act. Whether you grab a pipe clamp yourself or speed-dial a plumber depends on where the break is, what the pipe is made of, and how comfortable you are soldering or gluing under pressure.
