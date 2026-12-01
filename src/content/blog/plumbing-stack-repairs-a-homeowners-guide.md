@@ -7,7 +7,7 @@ tags:
   - home-repair
   - electrical
   - plumbing
-date: 2026-11-13
+date: 2026-12-01
 hero_image: /images/posts/plumbing-stack-repairs-a-homeowners-guide.webp
 hero_image_prompt: "A photorealistic photograph of a homeowner working under a kitchen sink with a wrench adjusting PVC drain fittings, a flashlight illuminating the work area, plumber's tape and pipe fittings spread on the cabinet floor. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Clearing a blocked roof vent needs a garden hose or hand snake. Replacing an accessible PVC or ABS section requires a reciprocating saw, rubber fernco couplings with stainless clamps ($8–$15 each), and basic pipe cutting tools. Cast iron repairs require snap cutters and specialized heavy-blade reciprocating saws — that's professional equipment."
   - q: "What's the most important step before spending money on stack repairs?"
     a: "Get a camera inspection first ($150–$500). The symptoms — gurgling, sewer smell, slow drains in multiple fixtures — could trace back to a blocked vent cap, a cracked joint, or a section of deteriorated cast iron. The camera tells you which it is, and the repair for each varies from a $0 fix to a $4,000 professional job. Guessing wrong is expensive."
-draft: true
+draft: false
 ---
 
 Your plumbing stack is the vertical backbone of your home's drain and vent system — a 3- or 4-inch pipe running from below the foundation up through the roof. Every toilet, shower, and sink connects to it. When the stack develops problems, you will notice them everywhere: slow drains in multiple fixtures, gurgling sounds, sewer odor in the house, or water stains on walls near the pipe chase.
