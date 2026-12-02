@@ -7,7 +7,7 @@ tags:
   - electrical
   - plumbing
   - home-improvement
-date: 2026-09-08
+date: 2026-12-02
 hero_image: /images/posts/the-real-deal-on-active-electrical-cables.webp
 hero_image_prompt: "A photorealistic photograph of an electrician installing a new outlet in a residential wall with exposed wiring visible in the open junction box, wire strippers and a voltage tester on a nearby step ladder. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Identifying and safely working around active cables — which is what this guide covers — requires two tools (a non-contact voltage tester and a digital multimeter) and a disciplined habit of testing before touching. The technique is learnable. The mindset is the harder part: you must treat every cable as live until you have personally confirmed it is dead with a working tester. Never assume a cable is dead because it looks disconnected, because the switch is off, or because someone tells you they shut it off."
   - q: "What's the most common mistake to avoid?"
     a: "Assuming a cable is dead without testing it. Cables that look abandoned — disconnected wires, capped with tape, running to a covered outlet — can still be energized through a splice hidden in a wall or basement. Buy a Klein, Fluke, or Milwaukee non-contact voltage tester ($15–$30), test it on a known live outlet to confirm it works, and run it along every cable before you touch anything. This single habit prevents the vast majority of electrical accidents."
-draft: true
+draft: false
 ---
 
 Active electrical cables are any cables in your home that are carrying live current — connected to a breaker that is switched on, energized, and potentially dangerous to touch. Before you drill into a wall, hang a picture, cut into drywall for a renovation, or do any work near wiring, you need to know which cables are active and where they run. Getting this wrong does not just trip a breaker — it can cause serious injury, start a fire, or damage your home's electrical system.
