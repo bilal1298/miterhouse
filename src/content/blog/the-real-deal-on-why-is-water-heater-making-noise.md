@@ -7,7 +7,7 @@ tags:
   - water-damage
   - electrical
   - plumbing
-date: 2026-10-07
+date: 2026-12-03
 hero_image: /images/posts/the-real-deal-on-why-is-water-heater-making-noise.webp
 hero_image_prompt: "A photorealistic photograph of a new tank water heater being installed in a utility closet, with copper supply lines being connected, a pipe wrench in use, and the old unit visible nearby waiting for removal. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Most common noises — popping, rumbling, and ticking — are DIY fixes. Flushing sediment costs nothing and takes 15 minutes. Tightening a loose electric element takes 5 minutes with an element wrench. Hissing from a gas heater during the first few minutes of a heating cycle is usually normal condensation."
   - q: "When does a noisy water heater mean it needs replacing?"
     a: "Noise alone is not a replacement signal, but combine it with the unit being over 12 years old, rusty hot water, or multiple simultaneous sounds, and replacement is the smarter call. A unit that still rumbles loudly after a full flush has sediment too hardened to remove — accelerated corrosion from that point forward shortens the remaining lifespan."
-draft: true
+draft: false
 ---
 
 A water heater making noise is trying to tell you something. The specific sound --- popping, rumbling, screeching, hammering, or hissing --- points directly to the cause. Most of these noises are fixable without calling a plumber, but a few signal problems that need professional attention before they become expensive or dangerous.
