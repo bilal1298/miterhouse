@@ -8,7 +8,7 @@ tags:
   - attic
   - electrical
   - plumbing
-date: 2026-10-18
+date: 2026-12-04
 hero_image: /images/posts/water-damage-in-attic-a-diyers-honest-take.webp
 hero_image_prompt: "A photorealistic photograph of an attic being insulated with blown-in cellulose insulation being applied between ceiling joists using a hose, the worker wearing a respirator and safety goggles, with kraft-faced batts visible on the walls. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -18,7 +18,7 @@ faq:
     a: "Roof leak damage concentrates in one spot and correlates with rainfall. Condensation damage is widespread and uniform — moisture appears on the underside of the roof deck in cold weather, frost forms on nail points in winter, and the attic feels humid even when it hasn't rained recently. The fix is different: a leak needs exterior repair, while condensation needs better air sealing from below and improved ventilation above."
   - q: "What's the most common mistake in attic water damage repair?"
     a: "Replacing insulation before the framing is fully dry and the source is fixed. New insulation installed over damp rafters traps moisture against the wood, accelerating rot and creating ideal conditions for mold. Get a moisture meter reading on the framing first — below 15 percent is dry enough to close up."
-draft: true
+draft: false
 ---
 
 Attic water damage repair costs anywhere from $500 for a minor roof leak fix and stain treatment up to $10,000 or more for extensive structural repair, mold remediation, and insulation replacement. The sooner you catch it, the cheaper the fix -- attic leaks that go unnoticed for months cause damage that compounds quickly.
