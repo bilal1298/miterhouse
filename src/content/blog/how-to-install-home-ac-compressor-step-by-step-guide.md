@@ -7,7 +7,7 @@ tags:
   - tools
   - building-materials
   - installation
-date: 2026-08-27
+date: 2026-12-05
 hero_image: /images/posts/how-to-install-home-ac-compressor-step-by-step-guide.webp
 hero_image_prompt: "A photorealistic photograph of a well-organized garage workshop with a pegboard full of labeled tools"
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Clean the condenser coils with a garden hose, check that the disconnect box hasn't been turned off, and replace the air filter. Dirty coils and restricted airflow cause symptoms identical to compressor failure but cost $0 to fix. Ruling these out first means you won't pay a diagnostic fee to hear what you could have checked yourself."
   - q: "How long does an AC compressor replacement take?"
     a: "Most compressor replacements take 4–8 hours of technician time spread across one day. Add 30–60 minutes for refrigerant recovery at the start and another 30–60 minutes for system evacuation before the recharge. You'll likely be without AC for a full day."
-draft: true
+draft: false
 ---
 Replacing a home AC compressor is one of the few HVAC jobs where the honest answer is: hire a licensed professional. The compressor handles refrigerant under high pressure, requires EPA 608 certification to legally handle, and a botched install can destroy a $1,500–$4,000 unit in minutes. That said, understanding the process helps you vet contractors, avoid overcharges, and know when a repair makes more sense than a full replacement.
 
