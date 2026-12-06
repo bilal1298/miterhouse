@@ -7,7 +7,7 @@ tags:
   - tools
   - building-materials
   - installation
-date: 2026-08-28
+date: 2026-12-06
 hero_image: /images/posts/how-to-install-smoke-detectors-the-right-way.webp
 hero_image_prompt: "A photorealistic photograph of a collection of essential home improvement tools arranged neatly on a workshop table"
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Most battery-operated smoke detector installations need only a drill with a 3/16-inch bit for drywall anchors, a screwdriver, and a step stool or ladder. If the room has a joist at a convenient spot, you can often skip the anchors entirely and drive two screws directly into the wood."
   - q: "What's the most common mistake to avoid?"
     a: "Installing the minimum number of detectors and calling it done. Code requirements are a floor, not a ceiling. The hallway detector outside bedrooms doesn't protect a living room on the other side of the house, and the basement is the most commonly forgotten location despite being one of the highest-risk areas."
-draft: true
+draft: false
 ---
 Installing smoke detectors correctly takes about 15 minutes per unit and could save your family's life. Most homes need 6–12 detectors depending on size and layout, and getting the placement right matters far more than buying the most expensive model. Here's the practical guide — what type to buy, exactly where to put them, and how to mount them properly.
 
