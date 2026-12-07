@@ -7,7 +7,7 @@ tags:
   - tools
   - building-materials
   - installation
-date: 2026-08-29
+date: 2026-12-07
 hero_image: /images/posts/interior-services-installation-guide-diy-or-hire-out.webp
 hero_image_prompt: "A photorealistic photograph of a homeowner's tool belt and safety gear laid out on a workbench"
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "For mid-range DIY projects, start with a cordless drill/driver, miter saw or circular saw, a quality level, stud finder, and a utility knife. These five tools cover painting, flooring, trim installation, and basic carpentry. Specialty tools like a floor nailer or tile saw are worth renting for specific projects rather than buying outright."
   - q: "How do I decide which interior projects to DIY vs. hire out?"
     a: "Run three questions before each project: Does it require a permit? If yes, check whether homeowner permits are allowed locally. What does a mistake cost? A bad paint job is a repaint; a botched tile shower is $3,000–$8,000 to redo. Do I have the right tools? Skill compensates for inexperience on many tasks — lack of proper tools rarely does."
-draft: true
+draft: false
 ---
 Every interior renovation involves a mix of tasks — some you should absolutely do yourself, some are borderline, and some will cost you more in mistakes than hiring a professional. The trick is knowing which is which before you start ripping things apart. Here's a project-by-project breakdown of interior installation work, with honest assessments of difficulty, cost savings, and where DIY goes wrong.
 
