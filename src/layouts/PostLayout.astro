@@ -6,7 +6,7 @@ import AdSlot from "../components/AdSlot.astro";
 import PostCard from "../components/PostCard.astro";
 import JsonLd from "../components/JsonLd.astro";
 import { siteConfig } from "../../site.config";
-import { getSortedPosts, relatedPosts, tagPath, categoryPath, formatDate, readingTime, getAuthorById, getCategoryName, buildTagMap } from "../utils/helpers";
+import { getSortedPosts, relatedPosts, tagPath, categoryPath, formatDate, readingTime, getAuthorById, getCategoryName, buildTagMap, imgAttrs, heroAlt } from "../utils/helpers";
 
 interface Props {
   title: string;
@@ -21,6 +21,7 @@ interface Props {
   headings?: { depth: number; slug: string; text: string }[];
   body?: string;
   hero_image?: string;
+  hero_image_prompt?: string;
 }
 
 const {
@@ -36,6 +37,7 @@ const {
   headings = [],
   body,
   hero_image,
+  hero_image_prompt,
 } = Astro.props;
 
 const dateStr = formatDate(date);
@@ -79,8 +81,9 @@ const articleJsonLd = {
   headline: title,
   description,
   url: canonicalUrl,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonicalUrl },
   datePublished: date.toISOString(),
-  ...(updated ? { dateModified: updated.toISOString() } : {}),
+  dateModified: (updated || date).toISOString(),
   author: {
     "@type": "Person",
     name: authorName,
@@ -92,6 +95,7 @@ const articleJsonLd = {
     "@type": "Organization",
     name: siteConfig.name,
     url: siteConfig.siteUrl,
+    logo: { "@type": "ImageObject", url: `${siteConfig.siteUrl}${siteConfig.logo}` },
   },
 };
 
@@ -135,7 +139,7 @@ const encodedTitle = encodeURIComponent(title);
       <p class="dek">{description}</p>
       <div class="ameta">
         {authorAvatar ? (
-          <img src={authorAvatar} alt={authorName} class="av av--img" />
+          <img {...imgAttrs(authorAvatar, "38px")} alt="" class="av av--img" />
         ) : (
           <span class="av">{initials}</span>
         )}
@@ -148,14 +152,19 @@ const encodedTitle = encodeURIComponent(title);
     </div>
 
     <!-- 3. Hero image area -->
-    <figure class="ahero reveal d2">
+    <figure class="ahero">
       {hero_image ? (
-        <img src={hero_image} alt={title} loading="eager" />
+        <img
+          {...imgAttrs(hero_image, "(min-width: 1240px) 1176px, calc(100vw - 40px)")}
+          alt={heroAlt(hero_image_prompt, title)}
+          loading="eager"
+          fetchpriority="high"
+        />
       ) : (
         <div class="ph"></div>
       )}
       <figcaption class="cap">
-        {categoryName} · Miter House
+        {categoryName} · {siteConfig.name}
       </figcaption>
     </figure>
 
@@ -166,7 +175,7 @@ const encodedTitle = encodeURIComponent(title);
     <div class="abody">
       {h2s.length > 2 && (
         <nav class="toc" aria-label="Table of contents">
-          <h6>In this article</h6>
+          <p class="toc__title">In this article</p>
           {h2s.map((h) => (
             <a href={`#${h.slug}`}>{h.text}</a>
           ))}
@@ -194,9 +203,6 @@ const encodedTitle = encodeURIComponent(title);
       </section>
     )}
 
-    <!-- 8. After-FAQ ad -->
-    <AdSlot unit="inArticle" />
-
     <!-- 9. Tag pills -->
     {tags.length > 0 && (
       <div class="tag-cloud" style="max-width:680px;margin:clamp(28px,4vw,44px) auto 0;">
@@ -212,7 +218,8 @@ const encodedTitle = encodeURIComponent(title);
     <!-- 9. Share row -->
     <div class="share">
       <span>Share</span>
-      <a href={`mailto:?subject=${encodedTitle}&body=${encodedUrl}`}>Email</a>
+      <!-- stop Cloudflare Email Obfuscation rewriting this into a /cdn-cgi/ link -->
+      <!--email_off--><a href={`mailto:?subject=${encodedTitle}&body=${encodedUrl}`}>Email</a><!--email_on-->
       <a
         href={canonicalUrl}
         onclick={`navigator.clipboard&&navigator.clipboard.writeText('${canonicalUrl}');return false;`}

@@ -12,7 +12,7 @@ const isActive = pubId && !pubId.includes("XXXX") && slotId && !slotId.includes(
 ---
 
 {isActive && (
-  <div class="adslot">
+  <div class={`adslot adslot--${unit}`}>
     <span class="ad-label">Advertisement</span>
     <ins
       class="adsbygoogle"

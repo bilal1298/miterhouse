@@ -36,7 +36,7 @@ body::after {
 }
 
 ::selection { background: var(--accent); color: var(--paper); }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-decoration: none; }
 
 /* ============================================================
@@ -237,6 +237,30 @@ a { color: inherit; text-decoration: none; }
 }
 .nav-toggle { display: none; }
 .nav-burger { display: none; }
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 9999;
+  padding: 8px 16px;
+  background: var(--accent-deep);
+  color: var(--paper);
+  font-family: var(--label);
+  font-size: 12px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  border-radius: 0 0 4px 4px;
+}
+.skip:focus { left: 16px; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
 .nav-logo-mobile { display: none; }
 .nav-search-mobile { display: none; }
 .nav a {
@@ -271,6 +295,16 @@ a { color: inherit; text-decoration: none; }
     justify-items: center;
   }
 
+  /* keyboard-focusable but visually hidden; absolute so it stays out of the grid */
+  .nav-toggle {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .nav-toggle:focus-visible ~ .nav-burger { outline: 2px solid var(--accent-deep); outline-offset: 2px; }
   .nav-burger {
     display: flex;
     align-items: center;
@@ -532,6 +566,8 @@ a.hero__grid {
 .card { display: flex; flex-direction: column; }
 .card .ph { aspect-ratio: 3/2; margin-bottom: 18px; border-radius: 2px; }
 .card .kicker { margin-bottom: 10px; }
+/* bigger tap target without changing layout */
+.card .kicker a { display: inline-block; padding-block: 4px; margin-block: -4px; }
 .card h3 {
   font-family: var(--display);
   font-weight: 420;
@@ -580,13 +616,13 @@ a.hero__grid {
   font-style: italic;
 }
 .sideitem .kicker { font-size: 10px; margin-bottom: 6px; }
-.sideitem h4 {
+.sideitem h3 {
   font-family: var(--display);
   font-weight: 440;
   font-size: 18px;
   line-height: 1.16;
 }
-.sideitem:hover h4 { color: var(--accent-deep); }
+.sideitem:hover h3 { color: var(--accent-deep); }
 
 /* ============================================================
    AD SLOT
@@ -597,6 +633,10 @@ a.hero__grid {
   margin: clamp(28px, 5vw, 48px) auto;
   max-width: 728px;
 }
+/* Reserve space so ads don't push content down when they load.
+   Unfilled units are deliberately NOT collapsed — collapsing them is itself a layout shift. */
+.adslot ins.adsbygoogle { min-height: 250px; }
+.adslot--multiplex ins.adsbygoogle { min-height: 300px; }
 .adslot .ad-label {
   display: block;
   font-family: var(--label);
@@ -665,6 +705,7 @@ a.hero__grid {
   padding: 0 6px;
 }
 .form button:hover { color: var(--accent); }
+.form-status:not(:empty) { margin-top: 12px; font-family: var(--label); font-size: 14px; }
 
 @media (max-width: 760px) {
   .band .wrap { grid-template-columns: 1fr; gap: 28px; }
@@ -774,7 +815,7 @@ footer {
   grid-template-columns: 1.6fr 1fr 1fr 1fr;
   gap: 40px;
 }
-.fcol h5 {
+.fcol h2 {
   font-family: var(--label);
   font-size: 11px;
   font-weight: 700;
@@ -946,7 +987,7 @@ footer {
   font-family: var(--label);
   max-width: 230px;
 }
-.toc h6 {
+.toc .toc__title {
   font-size: 10.5px;
   font-weight: 700;
   letter-spacing: .18em;
@@ -1142,7 +1183,7 @@ footer {
 }
 .authorbox .av--img { width: 64px; height: 64px; flex: none; }
 .authorbox .eyebrow { margin-bottom: 6px; }
-.authorbox h4 {
+.authorbox .authorbox__name {
   font-family: var(--display);
   font-weight: 480;
   font-size: 22px;
@@ -1164,7 +1205,8 @@ footer {
   text-transform: uppercase;
   color: var(--accent);
 }
-.authorbox .links a:hover { color: var(--accent-deep); }
+.authorbox .links a { color: var(--accent-deep); }
+.authorbox .links a:hover { color: var(--ink); }
 
 /* ============================================================
    SHARE ROW
@@ -1300,6 +1342,10 @@ footer {
   animation: rise .9s cubic-bezier(.2, .7, .2, 1) forwards;
 }
 @keyframes rise { to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; animation: none; }
+  html { scroll-behavior: auto; }
+}
 .d1 { animation-delay: .05s; }
 .d2 { animation-delay: .15s; }
 .d3 { animation-delay: .27s; }

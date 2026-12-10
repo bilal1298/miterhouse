@@ -31,8 +31,8 @@ const { page } = Astro.props;
 
     {page.data.length > 0 ? (
       <div class="grid3">
-        {page.data.map((post) => (
-          <PostCard post={post} />
+        {page.data.map((post, i: number) => (
+          <PostCard post={post} eager={i === 0} />
         ))}
       </div>
     ) : (

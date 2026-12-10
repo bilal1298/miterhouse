@@ -4,6 +4,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import JsonLd from "../components/JsonLd.astro";
 import { siteConfig } from "../../site.config";
+import "../styles/fonts.css";
 import "../styles/global.css";
 
 interface Props {
@@ -18,27 +19,31 @@ interface Props {
 const props = Astro.props;
 const t = siteConfig.theme;
 
+const sameAs = Object.values(siteConfig.social).filter(Boolean);
+
 const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: siteConfig.name,
   url: siteConfig.siteUrl,
   description: siteConfig.description,
+  logo: `${siteConfig.siteUrl}${siteConfig.logo}`,
   ...(siteConfig.email ? { email: siteConfig.email } : {}),
+  ...(sameAs.length ? { sameAs } : {}),
 };
 ---
 
 <!doctype html>
 <html lang={siteConfig.language}>
   <head>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5270217345374675" crossorigin="anonymous"></script>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BL1P85EJK6"></script>
-    <script is:inline>
+    <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${siteConfig.adsense.publisherId}`} crossorigin="anonymous"></script>
+    <script async src={`https://www.googletagmanager.com/gtag/js?id=${siteConfig.analytics.gaId}`}></script>
+    <script is:inline set:html={`
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'G-BL1P85EJK6');
-    </script>
+      gtag('config', ${JSON.stringify(siteConfig.analytics.gaId)});
+    `}></script>
     <SEO {...props} />
     <JsonLd data={orgJsonLd} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -62,7 +67,7 @@ const orgJsonLd = {
 }`}></style>
   </head>
   <body>
-    <a class="skip" href="#main" style="position:absolute;left:-9999px;top:0;z-index:9999;padding:8px 16px;background:var(--accent);color:var(--paper);font-family:var(--label);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border-radius:0 0 4px 4px;">Skip to content</a>
+    <a class="skip" href="#main">Skip to content</a>
     <Header />
     <main id="main"><slot /></main>
     <Footer />

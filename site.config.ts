@@ -4,7 +4,14 @@ export const siteConfig = {
   tagline: "Practical home improvement guides from someone who's done it wrong first.",
   description:
     "Miter House publishes no-fluff home improvement guides — real costs, real steps, real trade-offs — written for DIYers and budget-conscious homeowners.",
+  // Homepage <title> — keep under ~60 chars
+  seoTitle: "Miter House — Practical Home Improvement Guides",
+  // Small line above the logo in the masthead
+  mastheadLine: "Practical guides for the working homeowner",
   siteUrl: "https://miterhouse.com",
+  // Square raster logo (Organization / Article publisher schema) and default social share image
+  logo: "/images/brand/logo-512.png",
+  ogDefaultImage: "/images/brand/og-default.png",
   language: "en",
   locale: "en_US",
 
@@ -66,7 +73,7 @@ export const siteConfig = {
     paper3: "#E7DECF",
     ink: "#1B1916",
     inkSoft: "#4B463E",
-    muted: "#908779",
+    muted: "#6E665A",
     line: "#D8CFBF",
     accent: "#BB4626",
     accentDeep: "#8F3318",
@@ -74,6 +81,7 @@ export const siteConfig = {
     fontRead: '"Newsreader", Georgia, serif',
     fontLabel: '"Hanken Grotesk", system-ui, sans-serif',
     maxWidth: "1240px",
+    // Self-hosted: after changing this URL run `node scripts/fetch-fonts.mjs`
     googleFontsHref:
       "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,400..900&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap",
   },
@@ -88,8 +96,17 @@ export const siteConfig = {
     },
   },
 
+  // ── Analytics ──────────────────────────────────────────────────
+  analytics: {
+    gaId: "G-BL1P85EJK6",
+  },
+
   // ── Contact & social ───────────────────────────────────────────
   email: "hello@miterhouse.com",
+  forms: {
+    newsletterEndpoint: "https://n8n.pracxcel.com.au/webhook/miter-house-newsletter",
+    contactEndpoint: "https://n8n.pracxcel.com.au/webhook/miter-house-contact",
+  },
   turnstileSiteKey: "0x4AAAAAADf2YEvMRSN3U8cW",
   social: {
     twitter: "",

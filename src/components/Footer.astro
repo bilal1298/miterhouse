@@ -19,7 +19,7 @@ const topCats = allCats.slice(0, 5);
 
       <!-- Sections column -->
       <div class="fcol">
-        <h5>Sections</h5>
+        <h2>Sections</h2>
         {topCats.map((cat) => (
           <a href={categoryPath(cat.id)}>{cat.data.name}</a>
         ))}
@@ -28,7 +28,7 @@ const topCats = allCats.slice(0, 5);
 
       <!-- About column -->
       <div class="fcol">
-        <h5>About</h5>
+        <h2>About</h2>
         <a href="/blog/">Journal</a>
         <a href="/about/">About</a>
         <a href="/contact/">Contact</a>
@@ -37,7 +37,7 @@ const topCats = allCats.slice(0, 5);
 
       <!-- Legal column -->
       <div class="fcol">
-        <h5>Legal</h5>
+        <h2>Legal</h2>
         <a href="/privacy-policy/">Privacy Policy</a>
         <a href="/terms/">Terms</a>
         <a href="/disclosure/">Disclosure</a>

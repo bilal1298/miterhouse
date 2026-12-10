@@ -40,18 +40,18 @@ const navCats = [...categories]
 
 <header class="masthead wrap">
   <div class="masthead__rule reveal d1">
-    <span>Practical guides for the working homeowner</span>
+    <span>{siteConfig.mastheadLine}</span>
   </div>
-  <h1 class="logo reveal d2">
+  <div class="logo reveal d2">
     <a href="/"><b>{siteConfig.name}</b></a>
-  </h1>
+  </div>
   <p class="tagline reveal d3">{siteConfig.tagline}</p>
 </header>
 
 <nav class="nav">
   <div class="wrap">
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" />
-    <label for="nav-toggle" class="nav-burger" aria-label="Toggle menu">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" />
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true">
       <span></span>
     </label>
     <a href="/" class="nav-logo-mobile">{siteConfig.name}</a>
