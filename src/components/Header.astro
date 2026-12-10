@@ -24,7 +24,14 @@ const navCats = [...categories]
 
 <div class="topbar">
   <div class="wrap">
-    <div>{formattedDate}</div>
+    <div id="topbar-date">{formattedDate}</div>
+    <script is:inline>
+      document.getElementById("topbar-date").textContent = new Date().toLocaleDateString("en-US", {
+        weekday: "long",
+        month: "long",
+        day: "numeric",
+      });
+    </script>
     <div>
       <a href="/#newsletter">Subscribe</a><span class="dot">·</span><a href="/write-for-us/">Write for us</a>
     </div>
