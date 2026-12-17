@@ -5,7 +5,7 @@ import PostCard from "../../../components/PostCard.astro";
 import AdSlot from "../../../components/AdSlot.astro";
 import Pagination from "../../../components/Pagination.astro";
 import JsonLd from "../../../components/JsonLd.astro";
-import { getSortedPosts, getAllAuthors } from "../../../utils/helpers";
+import { getSortedPosts, getAllAuthors, imgAttrs } from "../../../utils/helpers";
 import { siteConfig } from "../../../../site.config";
 
 export const getStaticPaths = (async ({ paginate }) => {
@@ -60,7 +60,7 @@ const personJsonLd = {
       <p class="eyebrow">Author</p>
       {avatar ? (
         <img
-          src={avatar}
+          {...imgAttrs(avatar, "80px")}
           alt={authorData.name}
           style="width:80px;height:80px;margin:0 auto 1rem;border-radius:50%;object-fit:cover;"
         />
@@ -85,8 +85,8 @@ const personJsonLd = {
           <a href="/blog/">All stories &rarr;</a>
         </div>
         <div class="grid3">
-          {page.data.map((post: any) => (
-            <PostCard post={post} />
+          {page.data.map((post: any, i: number) => (
+            <PostCard post={post} eager={i === 0} />
           ))}
         </div>
       </>

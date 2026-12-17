@@ -121,6 +121,41 @@ export function getHeroImage(post: Post): string | null {
   return null;
 }
 
+type ManifestEntry = { width: number; height: number; variants: { src: string; width: number }[] };
+let imageManifest: Record<string, ManifestEntry> | null = null;
+
+function getImageManifest(): Record<string, ManifestEntry> {
+  if (!imageManifest) {
+    const file = path.join(process.cwd(), "src/data/image-manifest.json");
+    imageManifest = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
+  }
+  return imageManifest!;
+}
+
+// Responsive <img> attributes from the build-time manifest (integrations/responsive-images.mjs).
+// Falls back to a plain src if the image isn't in the manifest.
+export function imgAttrs(src: string, sizes: string) {
+  const entry = getImageManifest()[src];
+  if (!entry) return { src };
+  const srcset = [...entry.variants.map((v) => `${v.src} ${v.width}w`), `${src} ${entry.width}w`].join(", ");
+  return { src, srcset, sizes, width: entry.width, height: entry.height };
+}
+
+export function getImageSize(src: string): { width: number; height: number } | undefined {
+  const entry = getImageManifest()[src];
+  return entry ? { width: entry.width, height: entry.height } : undefined;
+}
+
+// Short alt text from the hero image prompt ("A photorealistic photograph of a X being Y, with..." → "A X being Y")
+export function heroAlt(prompt: string | undefined, fallback: string): string {
+  if (!prompt) return fallback;
+  let s = prompt.split(/[.,;]/)[0];
+  s = s.replace(/^an?\s+(photorealistic|editorial|realistic|professional|high-quality|close-up)?\s*(photograph|photo|image|shot)\s+(of|showing)\s+/i, "");
+  s = s.trim();
+  if (s.length < 12) return fallback;
+  return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
 export function formatDate(d: Date, locale = "en-US") {
   return d.toLocaleDateString(locale, {
     year: "numeric",

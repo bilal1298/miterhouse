@@ -1,6 +1,5 @@
 ---
-import { getAuthorById } from "../utils/helpers";
-import { authorPath } from "../utils/helpers";
+import { getAuthorById, authorPath, imgAttrs } from "../utils/helpers";
 
 interface Props {
   authorId: string;
@@ -25,13 +24,13 @@ const hasExternalLink = author.externalUrl && author.externalUrl.length > 0;
 
 <div class="authorbox">
   {avatar ? (
-    <img src={avatar} alt={author.name} class="av av--img" />
+    <img {...imgAttrs(avatar, "64px")} alt={author.name} class="av av--img" loading="lazy" decoding="async" />
   ) : (
     <span class="av">{initials}</span>
   )}
   <div>
     <div class="eyebrow">About the author</div>
-    <h4>{author.name}</h4>
+    <h2 class="authorbox__name">{author.name}</h2>
     <p>{author.bio}</p>
     <div class="links">
       {hasExternalLink && (

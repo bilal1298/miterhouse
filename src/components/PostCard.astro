@@ -1,12 +1,14 @@
 ---
 import type { Post } from '../utils/helpers';
-import { categoryPath, readingTime, getAuthorById, getCategoryName, getHeroImage } from '../utils/helpers';
+import { categoryPath, readingTime, getAuthorById, getCategoryName, getHeroImage, imgAttrs, heroAlt } from '../utils/helpers';
 
 interface Props {
   post: Post;
+  // First card on a listing page is usually the LCP element — don't lazy-load it
+  eager?: boolean;
 }
 
-const { post } = Astro.props;
+const { post, eager = false } = Astro.props;
 const { data } = post;
 const heroImage = getHeroImage(post);
 const mins = readingTime(post.body);
@@ -18,7 +20,13 @@ const catName = await getCategoryName(data.category);
 <article class="card">
   <a href={`/blog/${post.id}/`} aria-label={data.title}>
     {heroImage ? (
-      <img src={heroImage} alt={data.title} loading="lazy" />
+      <img
+        {...imgAttrs(heroImage, "(max-width: 620px) 100vw, (max-width: 880px) 50vw, 400px")}
+        alt={heroAlt(data.hero_image_prompt, data.title)}
+        loading={eager ? "eager" : "lazy"}
+        fetchpriority={eager ? "high" : undefined}
+        decoding="async"
+      />
     ) : (
       <div class="ph"></div>
     )}

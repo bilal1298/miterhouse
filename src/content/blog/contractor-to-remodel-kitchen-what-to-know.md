@@ -57,7 +57,7 @@ A **mid-range remodel** — new stock or semi-custom cabinets, new countertops, 
 
 A **major renovation** — gut to studs, layout change, custom cabinets, structural work, premium finishes — starts around $60,000 and can reach $150,000 or more in high cost-of-living markets. This scope requires a contractor with documented experience managing complex kitchen builds specifically, not just general remodeling work.
 
-These figures parallel what you'd see in a detailed [bathroom remodel cost breakdown](/blog/bathroom-remodel-cost/), where scope drives cost far more than square footage does.
+These figures parallel what you'd see in a detailed [bathroom remodel cost breakdown](/blog/bathroom-remodel-cost-breakdown/), where scope drives cost far more than square footage does.
 
 ## How to Find Contractors Worth Talking To
 
