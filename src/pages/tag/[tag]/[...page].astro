@@ -31,7 +31,7 @@ const { tagName, totalPosts } = Astro.props;
 <BaseLayout
   title={page.currentPage > 1 ? `#${tagName} — Page ${page.currentPage} — ${siteConfig.name}` : `#${tagName} — ${siteConfig.name}`}
   description={`All ${siteConfig.name} articles tagged with ${tagName}.`}
-  noindex={page.currentPage > 1}
+  noindex={page.currentPage > 1 || totalPosts < 2}
 >
   <div class="wrap">
     <section class="page-head">

@@ -10,7 +10,7 @@ import { siteConfig } from "../../site.config";
   <div class="wrap">
     <article class="prose" style="padding-block:3rem">
       <h1>Privacy Policy</h1>
-      <p><em>Last updated: June 2, 2026</em></p>
+      <p><em>Last updated: December 23, 2026</em></p>
 
       <p>
         {siteConfig.name} ("we," "us," or "our") operates {siteConfig.siteUrl}. This
@@ -19,38 +19,61 @@ import { siteConfig } from "../../site.config";
 
       <h2>Information We Collect</h2>
       <p>
-        We do not require you to create an account or provide personal information to
-        read our content. If you contact us via email, we collect only the information
-        you voluntarily provide (your name and email address).
+        You don't need an account or any personal information to read the site. We collect
+        personal information only when you choose to send it:
+      </p>
+      <ul>
+        <li><strong>Newsletter:</strong> your email address, used only to send the newsletter. Every email has an unsubscribe link.</li>
+        <li><strong>Contact form and email:</strong> your name, email address, and message, used only to reply to you.</li>
+      </ul>
+      <p>
+        Form submissions are processed by our own form-handling server and are not sold or
+        shared with advertisers.
       </p>
 
       <h2>Analytics</h2>
       <p>
-        We may use privacy-respecting analytics tools to understand how visitors use our
-        site. These tools collect anonymized data such as page views, referring sites, and
-        general geographic location. No personally identifiable information is collected.
+        We use Google Analytics 4 to understand how visitors use the site — which pages are
+        read, how people arrive, and roughly where they are. Google Analytics sets cookies
+        and collects information such as your device and browser type, pages visited, and an
+        approximate location derived from your IP address. See{" "}
+        <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener" target="_blank">how Google uses information from sites that use its services</a>.
+        You can opt out with the{" "}
+        <a href="https://tools.google.com/dlpage/gaoptout" rel="nofollow noopener" target="_blank">Google Analytics opt-out browser add-on</a>.
       </p>
 
       <h2>Advertising</h2>
       <p>
-        We use Google AdSense to display advertisements. Google may use cookies and web
-        beacons to serve ads based on your prior visits to this and other websites. You
-        can opt out of personalized advertising by visiting{" "}
-        <a href="https://www.google.com/settings/ads" rel="nofollow noopener" target="_blank">
-          Google Ads Settings
-        </a>.
+        We use Google AdSense to display advertisements. Google and its partners use cookies
+        to serve ads based on your prior visits to this and other websites. You can opt out
+        of personalized advertising in{" "}
+        <a href="https://www.google.com/settings/ads" rel="nofollow noopener" target="_blank">Google Ads Settings</a>.
+        Third-party ad networks may also use cookies, JavaScript, or web beacons to measure
+        the effectiveness of their ads. We have no access to or control over these cookies.
       </p>
+
+      <h2>Hosting and Spam Protection</h2>
       <p>
-        Third-party ad networks may also use cookies, JavaScript, or web beacons to
-        measure the effectiveness of their advertisements. We have no access to or
-        control over these third-party cookies.
+        The site is served through Cloudflare, which processes IP addresses and request data
+        to deliver pages and protect against attacks. Our forms use Cloudflare Turnstile to
+        tell people from bots; it may collect browser and device signals to do so. See{" "}
+        <a href="https://www.cloudflare.com/privacypolicy/" rel="nofollow noopener" target="_blank">Cloudflare's privacy policy</a>.
       </p>
 
       <h2>Cookies</h2>
       <p>
-        Our site itself does not set cookies. However, third-party services we use
-        (Google AdSense, analytics) may set cookies. You can control cookie behavior
-        through your browser settings.
+        The site does not set its own cookies. The third-party services above (Google
+        Analytics, Google AdSense, Cloudflare) may set cookies or use similar technologies.
+        You can block or delete cookies in your browser settings; the site still works
+        without them.
+      </p>
+
+      <h2>Your Choices and Rights</h2>
+      <p>
+        You can ask us to access, correct, or delete any personal information you have sent
+        us, or unsubscribe from the newsletter at any time, by emailing{" "}
+        <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>. Depending on where you
+        live, you may have additional rights under local privacy law; we will honor them.
       </p>
 
       <h2>External Links</h2>

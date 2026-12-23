@@ -9,6 +9,7 @@ tags:
   - electrical
   - plumbing
 date: 2026-08-01
+updated: 2026-12-23
 hero_image: /images/posts/installing-tank-water-heater-what-to-know-first.webp
 hero_image_prompt: "A photorealistic photograph of a new tank water heater being installed in a utility closet, with copper supply lines being connected, a pipe wrench in use, and the old unit visible nearby waiting for removal. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -120,7 +121,7 @@ A tank water heater should last 8 to 12 years with proper maintenance. The two m
 
 If you are already replacing the heater, consider these upgrades per EPA WaterSense recommendations:
 
-**Heat pump water heaters** (hybrid electric) cost $1,200 to $2,500 for the unit but use 60% to 70% less electricity than standard electric resistance heaters. The federal tax credit (currently up to $2,000) can offset most of the price premium. These need installation in a space with adequate air volume and moderate temperatures — a garage or large utility room works well; a small closet does not.
+**Heat pump water heaters** (hybrid electric) cost $1,200 to $2,500 for the unit but use 60% to 70% less electricity than standard electric resistance heaters. Utility rebates can offset part of the price premium where they're offered (the federal credit that used to cover up to $2,000 ended after 2025). These need installation in a space with adequate air volume and moderate temperatures — a garage or large utility room works well; a small closet does not.
 
 **High-efficiency gas** models with an energy factor of 0.67 or higher (standard is 0.58 to 0.62) cost $100 to $300 more than standard models and save $50 to $100 per year on gas. The payback period is 2 to 4 years.
 

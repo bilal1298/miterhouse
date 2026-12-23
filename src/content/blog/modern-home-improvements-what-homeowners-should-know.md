@@ -8,6 +8,7 @@ tags:
   - budget-renovation
   - home-improvement
 date: 2026-11-02
+updated: 2026-12-23
 hero_image: /images/posts/modern-home-improvements-what-homeowners-should-know.webp
 hero_image_prompt: "A photorealistic photograph of color-coded material samples arranged on a table including tile samples, paint swatches, flooring pieces, and hardware options, with price tags visible on each. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -36,7 +37,7 @@ Energy improvements stand apart from other home projects because they generate m
 
 **Insulation upgrades.** If your home was built before 2000, there is a strong chance your insulation is underperforming. Adding blown-in insulation to attic spaces costs $1,500-$3,500 for a standard home and can cut heating and cooling costs by 15-25%. The payback period is usually 2-4 years, which is faster than almost any other home improvement. For a deeper look at numbers, the [bathroom remodel return on investment](/blog/bathroom-remodel-return-on-investment/) guide covers how to think about ROI calculations for home projects.
 
-**Heat pump HVAC systems.** Ducted heat pumps have become the default recommendation for whole-home heating and cooling in most climate zones. Installation runs $12,000-$20,000 for a ducted system, but federal tax credits (up to $2,000) and utility rebates can reduce that by 20-30%. In moderate climates, heat pumps cut energy costs by 30-50% compared to traditional furnace/AC combos.
+**Heat pump HVAC systems.** Ducted heat pumps have become the default recommendation for whole-home heating and cooling in most climate zones. Installation runs $12,000-$20,000 for a ducted system, and utility rebates can trim that where they're offered. The federal heat pump credit ended after 2025. In moderate climates, heat pumps cut energy costs by 30-50% compared to traditional furnace/AC combos.
 
 **Smart thermostats and controls.** A $150-$300 smart thermostat saves most households $100-$150 per year through automated scheduling and occupancy sensing. It is one of the few home improvements that pays for itself within two years.
 

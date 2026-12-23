@@ -75,8 +75,7 @@ const faqJsonLd = {
         <p>Interested in publishing your content on {siteConfig.name}?</p>
         <p>
           We welcome sponsored guest post submissions from businesses, brands, marketing
-          agencies, SEO professionals, and industry experts in the home improvement,
-          renovation, DIY, and interior design niches.
+          agencies, SEO professionals, and industry experts in the {gp.niches} niches.
         </p>
         <p>
           Our editors review each submission and maintain editorial control over everything
@@ -135,7 +134,7 @@ const faqJsonLd = {
 
       <section aria-labelledby="topics">
         <h2 id="topics"><span class="hr"></span>Accepted Topics</h2>
-        <p>We publish home improvement guest posts across these subjects:</p>
+        <p>We publish {siteConfig.niche} guest posts across these subjects:</p>
         <ul class="wfu-topics">
           {gp.topics.map((topic) => <li>{topic}</li>)}
         </ul>

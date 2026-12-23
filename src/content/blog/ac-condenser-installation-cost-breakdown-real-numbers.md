@@ -9,6 +9,7 @@ tags:
   - budget-renovation
   - installation
 date: 2026-10-09
+updated: 2026-12-23
 hero_image: /images/posts/ac-condenser-installation-cost-breakdown-real-numbers.webp
 hero_image_prompt: "A photorealistic photograph of a clipboard with a renovation cost estimate on a workbench next to a tape measure, pencil, and material samples, with a partially renovated room visible behind. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -125,11 +126,11 @@ Get at least three quotes from licensed HVAC contractors. Each should specify:
 
 Be suspicious of quotes dramatically lower than the others. They're cutting corners on installation, using off-brand equipment, or excluding work that'll show up as change orders.
 
-## Rebates and Tax Credits
+## Rebates and Incentives
 
 **Utility rebates.** Many electric utilities offer $200–$800 back for high-efficiency equipment (16 SEER2 and above). Check with your utility before buying.
 
-**Federal tax credits.** The Energy Efficiency Home Improvement Credit covers up to 30% of costs (capped at $2,000/year) for qualifying AC systems and heat pumps meeting specific efficiency thresholds.
+**Federal tax credits.** The federal credit for high-efficiency AC and heat pumps (30%, capped at $2,000) ended for systems installed after December 31, 2025. Ignore any quote that still subtracts it.
 
 **Manufacturer rebates.** Carrier, Trane, Lennox, and others run seasonal promotions offering $100–$500 back, especially during spring and fall changeover seasons.
 

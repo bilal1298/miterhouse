@@ -8,6 +8,7 @@ tags:
   - outdoor-projects
   - landscaping
 date: 2026-11-19
+updated: 2026-12-23
 hero_image: /images/posts/when-to-replace-window-elgin-signs-and-costs.webp
 hero_image_prompt: "A photorealistic photograph of a replacement window being installed in a residential home, with the old window removed showing the rough opening, foam insulation being sprayed around the frame, and the new vinyl double-hung window ready to be set. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -129,7 +130,7 @@ Elgin homeowners face above-average heating costs because of the cold winters. C
 | Old double-pane to new low-E double-pane | $120–$220 | 6–10 years |
 | Double-pane to triple-pane | $80–$150 additional | 8–12 years |
 
-Federal tax credits (up to $600/year for qualifying ENERGY STAR windows) improve payback. Illinois may offer additional state incentives — check current programs through your utility provider.
+The federal window tax credit ended for windows installed after 2025. Illinois may offer state incentives — check current programs through your utility provider.
 
 The [Simpson Strong-Tie](https://www.strongtie.com/) structural guidelines are relevant when enlarging window openings or addressing load-bearing concerns during full-frame replacements. Header sizing must be engineered for the specific span and load conditions.
 
