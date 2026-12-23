@@ -1,56 +1,36 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { siteConfig } from "../../site.config";
-
 const author = siteConfig.authors[siteConfig.defaultAuthor];
+const about = siteConfig.about;
 ---
 
 <BaseLayout
   title={`About — ${siteConfig.name}`}
-  description={`Learn about ${siteConfig.name} and why we publish honest, practical home improvement guides.`}
+  description={siteConfig.description}
 >
   <div class="wrap">
     <article class="prose" style="padding-block:3rem">
       <h1>About {siteConfig.name}</h1>
+      {about.intro.map((p) => <p>{p}</p>)}
 
+      <h2>Who Writes the Guides</h2>
       <p>
-        {siteConfig.name} exists because most home improvement advice online is either
-        written by people who've never held a drill or padded with filler to hit a word
-        count. We do things differently.
-      </p>
-
-      <p>
-        Every guide on this site comes from hands-on experience. Real costs, real steps,
-        real trade-offs — including the mistakes so you don't have to make them yourself.
-      </p>
-
-      <h2>Who We Are</h2>
-
-      <p>
-        <strong>{author.name}</strong> — {author.bio}
+        <strong><a href={`/author/${author.slug}/`}>{author.name}</a></strong> — {author.bio}
       </p>
 
       <h2>What We Cover</h2>
-
-      <p>
-        We focus on the topics that matter most to homeowners tackling projects
-        themselves or trying to budget smartly for professional help:
-      </p>
-
+      <p>{about.coverIntro}</p>
       <ul>
         {siteConfig.categories.map((cat) => <li>{cat}</li>)}
       </ul>
 
       <h2>Our Standards</h2>
-
-      <p>
-        We never fabricate cost numbers, invent statistics, or recommend products we
-        haven't researched. If we're unsure about something, we say so. Every article
-        is written to be the guide we wish we'd found when we started a project.
-      </p>
+      <ul>
+        {about.standards.map((s) => <li>{s}</li>)}
+      </ul>
 
       <h2>Get in Touch</h2>
-
       <p>
         Questions, corrections, or collaboration ideas? Email us at{" "}
         <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a> or visit our{" "}

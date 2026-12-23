@@ -1,6 +1,6 @@
 ---
-title: "Attic Insulation in 2026: Costs, Materials, and the 30% Tax Credit"
-description: "Attic insulation runs $0.80–$3.50 per square foot installed in 2026. Blown cellulose vs. fiberglass vs. spray foam, plus the federal credit that cuts 30%."
+title: "Attic Insulation in 2026: Cost per Square Foot by Material"
+description: "Attic insulation runs $0.80–$3.50 per square foot installed in 2026. Blown cellulose vs. fiberglass vs. spray foam, and why the 30% federal credit is gone."
 author: daniel-ware
 category: basement-attic
 tags:
@@ -9,6 +9,7 @@ tags:
   - attic
   - cost-guide
 date: 2026-07-20
+updated: 2026-12-23
 hero_image: /images/posts/attic-insulation-cost-what-to-expect-in-2026.webp
 hero_image_prompt: "A photorealistic photograph of an attic being insulated with blown-in cellulose insulation being applied between ceiling joists using a hose, the worker wearing a respirator and safety goggles, with kraft-faced batts visible on the walls. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -76,15 +77,16 @@ Vermiculite insulation (often contaminated with asbestos), moldy insulation, or 
 
 **Rural areas:** Fewer contractors may mean higher per-project costs from travel time, or lower overhead from smaller operators. Get quotes from both local and regional companies.
 
-## The 30% Federal Tax Credit
+## The Federal Tax Credit Is Gone
 
-The Inflation Reduction Act credit runs through 2032. In 2026:
+The 30% federal credit for insulation and air sealing (Section 25C, up to $1,200 a year) ended for work completed after December 31, 2025. Plenty of older guides and contractor quotes still subtract it. Don't build it into a 2026 budget.
 
-- **30% of insulation and air sealing costs** up to $1,200 per year
-- **All insulation types qualify** as long as they meet [Energy Star](https://www.energystar.gov/) specifications
-- State and utility rebates stack on top — often $200–$1,000 more
+What's left is local:
 
-These credits and rebates can cut the effective cost of a professional job by 25–40%. That makes the higher-performing options much more affordable. Factor them into your budget before choosing materials.
+- **Utility rebates.** Many utilities still pay toward attic insulation and air sealing. Check your utility's rebate page before you hire, because some require a pre-approval visit.
+- **State programs.** Some states run their own efficiency rebates, often income-qualified. Your state energy office lists what's active.
+
+Price the job with no incentive at all, then treat any rebate you find as a bonus.
 
 ## Project Timeline
 

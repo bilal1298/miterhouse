@@ -8,6 +8,7 @@ tags:
   - outdoor-projects
   - landscaping
 date: 2026-08-21
+updated: 2026-12-23
 hero_image: /images/posts/when-to-replace-window-naperville-signs-and-costs.webp
 hero_image_prompt: "A photorealistic photograph of a replacement window being installed in a residential home, with the old window removed showing the rough opening, foam insulation being sprayed around the frame, and the new vinyl double-hung window ready to be set. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -82,7 +83,7 @@ In northern Illinois, window energy performance matters more than in mild climat
 
 **Solar Heat Gain Coefficient (SHGC):** Measures how much solar heat passes through. In Naperville, you want moderate SHGC (0.25 to 0.40) — enough to gain free solar heat in winter without overheating in summer.
 
-**ENERGY STAR certification:** Windows rated for the Northern climate zone meet both U-factor and SHGC requirements for Illinois. Federal tax credits (currently up to $600 per year for qualifying windows) require ENERGY STAR certification.
+**ENERGY STAR certification:** Windows rated for the Northern climate zone meet both U-factor and SHGC requirements for Illinois.
 
 **Air Leakage (AL) rating:** Measures how much air passes through the window assembly. Look for 0.30 or lower.
 
@@ -127,6 +128,6 @@ On a $2,000 annual energy bill:
 - Single-pane to double-pane: $240–$300 savings per year
 - Old double-pane to new low-E: $140–$200 per year
 
-At those savings rates, a $10,000 window project pays for itself in 5 to 8 years through energy savings alone — faster when you factor in the federal tax credit and increased home value.
+At those savings rates, a $10,000 window project pays for itself in 5 to 8 years through energy savings alone — faster if you count the added home value.
 
 Getting accurate measurements and choosing the right windows for your specific Naperville home pays dividends for decades. The window market offers enough good options at every price point that the biggest risk is not buying bad windows — it is hiring an installer who does a poor job with the details: proper shimming, sealing, insulating, and flashing. Those details make more difference in real-world performance than the window brand on the glass.

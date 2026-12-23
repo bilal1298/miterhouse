@@ -8,6 +8,7 @@ tags:
   - bathroom
   - cost-guide
 date: 2026-10-18
+updated: 2026-12-23
 hero_image: /images/posts/bathroom-remodeling-salem-what-homeowners-should-know.webp
 hero_image_prompt: "A photorealistic photograph of a bathroom mid-renovation with partially installed white subway tile, new fixtures still in packaging nearby, blue painter's tape on the edges, and a level tool resting on the vanity. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -102,6 +103,6 @@ For related cost breakdowns, see our guides on [home additions and renovations](
 
 ## Financing
 
-Both Salem markets have strong home equity positions heading into 2026, making HELOCs practical for bathroom work. Local credit unions in both areas offer competitive rates with lower fees than national banks. Energy-efficient upgrades like LED lighting or heat pump water heaters may qualify for tax credits that offset a portion of the remodel — see our [sustainable renovation guide](/blog/sustainable-home-renovation-what-homeowners-should-know/) for details.
+Both Salem markets have strong home equity positions heading into 2026, making HELOCs practical for bathroom work. Local credit unions in both areas offer competitive rates with lower fees than national banks. Energy-efficient upgrades like LED lighting or heat pump water heaters may qualify for utility rebates that offset a portion of the remodel — see our [sustainable renovation guide](/blog/sustainable-home-renovation-what-homeowners-should-know/) for details.
 
 The fundamentals are the same in both Salems: hire licensed and insured, get everything in writing, and don't skip waterproofing. The local differences — permit processes, climate-driven materials, and regional labor rates — are what separate a smooth project from an expensive headache. Budget a 10–15% contingency and plan for your climate, not someone else's.

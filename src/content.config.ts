@@ -17,6 +17,8 @@ const blog = defineCollection({
       .array(z.object({ q: z.string(), a: z.string() }))
       .optional(),
     draft: z.boolean().default(false),
+    // Paid/sponsored placement: shows a "Sponsored" label and marks outbound links rel="sponsored"
+    sponsored: z.boolean().default(false),
   }),
 });
 

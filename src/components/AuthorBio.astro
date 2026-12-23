@@ -34,7 +34,7 @@ const hasExternalLink = author.externalUrl && author.externalUrl.length > 0;
     <p>{author.bio}</p>
     <div class="links">
       {hasExternalLink && (
-        <a href={author.externalUrl} rel="nofollow">Website ↗</a>
+        <a href={author.externalUrl} rel="sponsored noopener">Website ↗</a>
       )}
       <a href={authorPath(authorEntry.id)}>More by {firstName} →</a>
     </div>

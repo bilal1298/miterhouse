@@ -22,6 +22,7 @@ interface Props {
   body?: string;
   hero_image?: string;
   hero_image_prompt?: string;
+  sponsored?: boolean;
 }
 
 const {
@@ -38,6 +39,7 @@ const {
   body,
   hero_image,
   hero_image_prompt,
+  sponsored = false,
 } = Astro.props;
 
 const dateStr = formatDate(date);
@@ -137,6 +139,9 @@ const encodedTitle = encodeURIComponent(title);
       </span>
       <h1>{title}</h1>
       <p class="dek">{description}</p>
+      {sponsored && (
+        <p class="sponsored-note">Sponsored post — published in partnership with a paying contributor. Outbound links are marked as sponsored.</p>
+      )}
       <div class="ameta">
         {authorAvatar ? (
           <img {...imgAttrs(authorAvatar, "38px")} alt="" class="av av--img" />

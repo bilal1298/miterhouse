@@ -1,10 +1,6 @@
 ---
 name: Daniel Ware
 bio: >-
-  Daniel Ware has spent over a decade tackling home improvement projects — from
-  gutting and refinishing basements to rebuilding decks and retiling bathrooms.
-  He learned most of what he knows the hard way: by making mistakes on his own
-  house before getting it right. At Miter House, he writes the kind of
-  practical, no-fluff guides he wished he'd had when starting out.
+  Daniel Ware is the byline behind Miter House's guides: practical, no-fluff articles on what home projects cost, how they're done, where they go wrong, and when the job needs a licensed pro.
 avatar: /images/authors/daniel-ware.webp
 ---

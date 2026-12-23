@@ -8,6 +8,7 @@ tags:
   - kitchen-remodel
   - home-improvement
 date: 2026-08-18
+updated: 2026-12-23
 hero_image: /images/posts/sustainable-home-renovation-what-homeowners-should-know.webp
 hero_image_prompt: "A photorealistic photograph of a bright bedroom being freshly painted with a roller applying warm gray paint to one wall, crisp blue painter's tape along the trim, a drop cloth on the hardwood floor, and a paint tray nearby. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -48,13 +49,13 @@ Combined, a $3,000-$6,000 investment in air sealing and insulation pays for itse
 
 ### Heat Pump HVAC (Payback: 4-8 Years)
 
-Modern cold-climate heat pumps (Mitsubishi Hyper-Heat, Daikin Aurora, Bosch IDS 2.0) operate efficiently down to -15°F to -22°F. Installed cost for a whole-home ducted system runs $12,000-$22,000, but federal tax credits of up to $2,000 and state/utility rebates can reduce the out-of-pocket cost by 20-35%.
+Modern cold-climate heat pumps (Mitsubishi Hyper-Heat, Daikin Aurora, Bosch IDS 2.0) operate efficiently down to -15°F to -22°F. Installed cost for a whole-home ducted system runs $12,000-$22,000, and state or utility rebates, where they exist, can take a bite out of that. The federal heat pump credit ended for systems installed after 2025.
 
 Compared to a gas furnace and central AC, a heat pump usually reduces total heating and cooling costs by 25-40%. In moderate climates (zones 4-6), the savings are even more dramatic.
 
 ### Heat Pump Water Heater (Payback: 3-5 Years)
 
-Heat pump water heaters use 60-70% less electricity than conventional electric tank heaters. A 50-gallon hybrid heat pump unit costs $1,500-$2,500 installed (versus $800-$1,500 for a standard electric). Federal tax credits cover up to $2,000.
+Heat pump water heaters use 60-70% less electricity than conventional electric tank heaters. A 50-gallon hybrid heat pump unit costs $1,500-$2,500 installed (versus $800-$1,500 for a standard electric). The federal credit that used to cover up to $2,000 ended after 2025, so check your utility for a rebate instead.
 
 The catch: they need to be installed in a space with adequate air volume (at least 700 cubic feet) and they cool the surrounding air. In a conditioned basement, that cooling effect increases heating costs slightly in winter. In a garage or unconditioned space, it is free cooling in summer.
 
@@ -110,17 +111,11 @@ For more on kitchen and bath renovation scope, our [home additions and renovatio
 
 Federal, state, and utility incentives make sustainable renovations significantly more affordable than sticker prices suggest.
 
-**Federal tax credits (Inflation Reduction Act, extended through 2032):**
-- Heat pumps (HVAC): up to $2,000
-- Heat pump water heaters: up to $2,000
-- Insulation and air sealing: up to $1,200
-- Electrical panel upgrades: up to $600
-- Energy audit: up to $150
-- Windows and doors: up to $1,200 (combined)
+**Federal tax credits:** Gone for 2026 projects. The 25C credits for heat pumps, heat pump water heaters, insulation, panel upgrades, windows, doors, and energy audits ended for work completed after December 31, 2025. If a contractor's pitch still leans on them, the numbers are out of date.
 
 **State and utility rebates:** Vary widely. Some states offer additional rebates of $2,000-$8,000 for whole-home electrification. Many utilities offer $50-$300 rebates for heat pump water heaters and smart thermostats. Check the DSIRE database (Database of State Incentives for Renewables and Efficiency) for your area.
 
-These incentives can reduce the cost of a full sustainable renovation by 20-40%. Factor them into your ROI calculations.
+Where they're available, these rebates can still shave a real amount off the total. Run your ROI math without them first, so the project makes sense on energy savings alone.
 
 ## Planning a Sustainable Renovation: Priority Order
 

@@ -8,6 +8,7 @@ tags:
   - outdoor-projects
   - landscaping
 date: 2026-11-19
+updated: 2026-12-23
 hero_image: /images/posts/replacing-window-ames-what-it-costs-and-takes.webp
 hero_image_prompt: "A photorealistic photograph of a replacement window being installed in a residential home, with the old window removed showing the rough opening, foam insulation being sprayed around the frame, and the new vinyl double-hung window ready to be set. The scene is set in a well-lit suburban home. natural lighting, shot on a Canon EOS R5 with a 35mm lens, shallow depth of field, editorial photography style. No text overlays, no watermarks, no logos, no artificial lighting artifacts. The image looks like it was taken by a professional home renovation photographer for an editorial magazine feature."
 faq:
@@ -136,7 +137,7 @@ Upgrading from failing double-pane to new high-performance double-pane:
 - Estimated annual savings: $100–$250
 - Payback period: 6–10 years
 
-Federal energy tax credits (up to $600/year for qualifying ENERGY STAR windows) and any available Iowa utility rebates improve the payback further. Check with your local utility — Ames Electric Services and MidAmerican Energy have both offered window-related incentives in the past.
+The federal window tax credit ended for windows installed after 2025, so any payback boost now comes from utility rebates. Check with your local utility — Ames Electric Services and MidAmerican Energy have both offered window-related incentives in the past.
 
 ## DIY Window Replacement: Is It Feasible?
 

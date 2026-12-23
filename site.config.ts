@@ -1,7 +1,7 @@
 export const siteConfig = {
   // ── Core identity ──────────────────────────────────────────────
   name: "Miter House",
-  tagline: "Practical home improvement guides from someone who's done it wrong first.",
+  tagline: "Practical home improvement guides: real costs, real steps, and when to call a pro.",
   description:
     "Miter House publishes no-fluff home improvement guides — real costs, real steps, real trade-offs — written for DIYers and budget-conscious homeowners.",
   // Homepage <title> — keep under ~60 chars
@@ -19,7 +19,7 @@ export const siteConfig = {
   niche: "home improvement",
   audience: "US homeowners — DIYers and budget-conscious renovators",
   brandVoice:
-    "Straightforward, experienced, and practical. Like a neighbor who's done the project before — gives you the real steps, warns you about the gotchas, skips the filler.",
+    "Direct, practical, and opinionated. Talks to the reader as \"you\", gives real steps and cost ranges, flags the gotchas, and skips the filler. Never claims personal, hands-on experience.",
 
   // ── Categories ─────────────────────────────────────────────────
   categories: [
@@ -44,14 +44,34 @@ export const siteConfig = {
     "Budget & Planning": "Cost breakdowns, project planning, and how to get the most from your budget.",
   } as Record<string, string>,
 
+  // Terms of Use safety paragraph
+  safetyNotice:
+    "Home improvement projects involve inherent risks. Always consult qualified professionals for electrical, plumbing, and structural work. Follow local building codes and obtain necessary permits.",
+
+  // ── About page ─────────────────────────────────────────────────
+  about: {
+    intro: [
+      "Miter House publishes practical home improvement guides: what a project costs, how it's done, where it goes wrong, and when the job needs a licensed pro.",
+      "Most home improvement advice online is either too vague to act on or padded to hit a word count. The goal here is the opposite — specific numbers, clear steps, and a straight answer on whether to do it yourself.",
+    ],
+    coverIntro:
+      "The guides focus on projects homeowners take on themselves, and on budgeting smartly when the job calls for a professional:",
+    standards: [
+      "Costs are given as ranges, because prices swing by region, season, and house. Use them to sanity-check quotes, not as a final number.",
+      "When a job needs a permit, a licensed trade, or carries real safety risk — gas lines, electrical panels, structural work — the guide says so plainly.",
+      "No invented statistics, studies, quotes, or reviews.",
+      "Guides are updated when prices, codes, or incentives change. Spot an error? Email us and we'll fix it.",
+    ],
+  },
+
   // ── Author persona(s) ─────────────────────────────────────────
   authors: {
     "daniel-ware": {
       name: "Daniel Ware",
       slug: "daniel-ware",
-      bio: "Daniel Ware has spent over a decade tackling home improvement projects — from gutting and refinishing basements to rebuilding decks and retiling bathrooms. He learned most of what he knows the hard way: by making mistakes on his own house before getting it right. At Miter House, he writes the kind of practical, no-fluff guides he wished he'd had when starting out.",
+      bio: "Daniel Ware is the byline behind Miter House's guides: practical, no-fluff articles on what home projects cost, how they're done, where they go wrong, and when the job needs a licensed pro.",
       avatar: "/images/authors/daniel-ware.webp",
-      // Guest-post dofollow link slot — populated when a placement is sold
+      // Author bio link for guest/sponsored contributors — rendered rel="sponsored"
       externalUrl: "",
     },
   },
@@ -121,6 +141,7 @@ export const siteConfig = {
     reviewTime: "1–3 business days",
     paymentWindowHours: 72,
     readers: "homeowners",
+    niches: "home improvement, renovation, DIY, and interior design",
     topics: [
       "Home improvement",
       "Home renovation and remodeling",
