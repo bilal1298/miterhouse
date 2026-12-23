@@ -146,4 +146,4 @@ The [Bureau of Labor Statistics](https://www.bls.gov/) tracks construction and f
 
 Fair carpet pricing in 2026 means $5–$8 per square foot installed for a quality nylon carpet with good padding in a standard room. Anything under $3/sq ft installed should raise questions about fiber quality and padding. Anything over $10/sq ft should come with a clear explanation of what justifies the premium.
 
-Get itemized quotes, insist on quality padding, and don't let anyone talk you into wool for a playroom or polyester for a hallway. Match the fiber to the traffic level, invest in the padding, and let the installer handle the stretching — a poorly stretched carpet will wrinkle and buckle within two years regardless of how much you spent on material.
+Get itemized quotes, insist on quality padding, and don't let anyone talk you into wool for a playroom or polyester for a hallway. Match the fiber to the traffic level, invest in the padding, and let the [installer handle the stretching](/blog/carpet-flooring-installation-pricing-guide-for-homeowners/) — a poorly stretched carpet will wrinkle and buckle within two years regardless of how much you spent on material.

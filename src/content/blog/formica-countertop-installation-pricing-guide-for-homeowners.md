@@ -143,7 +143,7 @@ Beyond budget constraints, there are specific situations where Formica is object
 
 **Homes with young children.** Kids will nick, scratch, and abuse countertops. Formica damage is cheap to repair or replace. A chipped quartz countertop costs $200–$400 per professional repair.
 
-**Bathroom vanities.** In bathrooms, the countertop takes minimal abuse. A Formica vanity top at $200 is functionally identical to a granite one at $600 for how the space gets used.
+**Bathroom vanities.** In bathrooms, the countertop takes minimal abuse. A [Formica vanity top](/blog/bathroom-vanity-countertop-installation-costs-and-tips/) at $200 is functionally identical to a granite one at $600 for how the space gets used.
 
 **Seasonal or vacation homes.** Properties used intermittently don't benefit from the 30-year durability premium of stone. Formica at 15–20 year lifespan covers the relevant ownership period at a fraction of the cost.
 

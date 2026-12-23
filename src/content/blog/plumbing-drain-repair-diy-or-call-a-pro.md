@@ -1,5 +1,5 @@
 ---
-title: "Plumbing Drain Repair: DIY or Call a Pro?"
+title: "One Slow Drain or All of Them? Diagnosing Drain Repairs"
 description: "One slow drain is usually a trap fix; all drains backing up means a sewer line problem. Here's how to diagnose the difference and what each repair costs."
 author: daniel-ware
 category: plumbing-electrical
@@ -32,7 +32,7 @@ Before you grab a tool, spend five minutes diagnosing. The symptoms tell you exa
 
 **Multiple slow drains.** When two or more drains on the same floor are sluggish, the clog is in a branch line — the horizontal pipe connecting those fixtures to the main stack. Still potentially DIY, but harder to reach.
 
-**All drains in the house are slow or backing up.** This indicates a main sewer line problem between your house and the street. Water backing up through the lowest drain (typically a basement floor drain or first-floor shower) confirms it. This is professional territory.
+**All drains in the house are slow or backing up.** This indicates a main sewer line problem between your house and the street. Water backing up through the lowest drain (usually a basement floor drain or first-floor shower) confirms it. This is professional territory.
 
 **Gurgling sounds from drains.** Air bubbles pushing through standing water in a trap usually means a venting issue — the vent pipe that allows air into the drain system is blocked or undersized. Sometimes it is a partial clog creating negative pressure.
 
@@ -48,15 +48,15 @@ Before you grab a tool, spend five minutes diagnosing. The symptoms tell you exa
 
 **Method 3: Hand-crank drain snake.** Feed the cable into the drain opening past the trap, cranking as you push. When you hit resistance, work the cable back and forth while cranking. A 25-foot hand snake ($25–$40) handles nearly all fixture clogs. Pull the cable out slowly — the clog comes with it.
 
-**Method 4: Enzymatic drain cleaner.** For maintenance on slow drains, enzymatic cleaners (not chemical drain openers) break down organic buildup overnight without damaging pipes. Use monthly as prevention. Chemical drain cleaners containing lye or sulfuric acid work fast but corrode pipes over time, especially old metal drains. I have seen enough corroded-through pipes to avoid recommending them.
+**Method 4: Enzymatic drain cleaner.** For maintenance on slow drains, enzymatic cleaners (not chemical drain openers) break down organic buildup overnight without damaging pipes. Use monthly as prevention. Chemical drain cleaners containing lye or sulfuric acid work fast but corrode pipes over time, especially old metal drains. Corroded-through pipes are a common result, so skip them.
 
 ### Replacing a P-Trap
 
-P-traps eventually develop leaks at the slip joints or corrode through (metal traps in older homes). Replacement is straightforward:
+P-traps eventually develop leaks at the slip joints or corrode through (metal traps in older homes). Replacement is a simple DIY job:
 
 1. Place a bucket under the trap and disconnect both slip nuts
 2. Take the old trap to the hardware store to match the size — 1-1/4" for bathroom sinks, 1-1/2" for kitchen sinks
-3. PVC replacement traps cost $5–$12 and last essentially forever
+3. PVC replacement traps cost $5–$12 and last practically forever
 4. Assemble the new trap finger-tight, then snug with pliers — do not overtighten PVC
 5. Run water and check for drips at every joint
 
@@ -92,11 +92,11 @@ If your diagnosis points to the main line, call a licensed plumber with camera i
 
 **Pipe lining (trenchless repair):** $4,000–$8,000 for a typical 50-foot residential line. An epoxy-saturated liner is pulled through the existing pipe and inflated, creating a new pipe inside the old one. This avoids digging up your yard and works on most pipe materials except severely collapsed sections.
 
-**Trench replacement:** $5,000–$15,000+. The old pipe is dug up and replaced with new PVC. Necessary for collapsed pipes, severe bellies, or pipes with multiple breaks. Add $2,000–$5,000 if the city-side connection at the street needs replacement too. For more details, read our [sewer plumbing repair guide](/blog/sewer-plumbing-repair-guide-what-to-know/).
+**Trench replacement:** $5,000–$15,000+. The old pipe is dug up and replaced with new PVC. Necessary for collapsed pipes, severe bellies, or pipes with multiple breaks. Add $2,000–$5,000 if the city-side connection at the street needs replacement too. For more details, read the [sewer plumbing repair guide](/blog/sewer-plumbing-repair-guide-what-to-know/).
 
 ### Vent Pipe Issues
 
-Vent repairs typically require working on the roof or inside walls — both are situations where most homeowners should hire help. A blocked vent pipe on the roof can sometimes be cleared by flushing a garden hose down it, but if the vent pipe is cracked or incorrectly sized, a plumber needs to evaluate the system.
+Vent repairs usually require working on the roof or inside walls — both are situations where most homeowners should hire help. A blocked vent pipe on the roof can sometimes be cleared by flushing a garden hose down it, but if the vent pipe is cracked or incorrectly sized, a plumber needs to evaluate the system.
 
 ### Old Cast Iron or Galvanized Drain Pipes
 
@@ -136,6 +136,6 @@ Most drain clogs are entirely preventable:
 - **Toilets:** Only flush toilet paper and human waste. "Flushable" wipes are not flushable regardless of what the packaging says — they cause more main line blockages than anything else.
 - **Main sewer line:** If you have trees near your sewer line, consider annual root treatment. Copper sulfate flushed down the toilet ($10 for a year's supply) kills roots inside the pipe without harming the tree.
 
-For related plumbing advice, check out our guides on [24-hour plumbing emergencies](/blog/24-hour-plumbing-repair-diy-or-call-a-pro/) and [plumbing repair services](/blog/plumbing-repair-diy-or-call-a-pro/) for the full picture on managing your home's plumbing system.
+For related plumbing advice, check out the guides on [24-hour plumbing emergencies](/blog/24-hour-plumbing-repair-diy-or-call-a-pro/) and [plumbing repair services](/blog/plumbing-repair-diy-or-call-a-pro/) for the full picture on managing your home's plumbing system.
 
 The bottom line on drain repair: start simple, work methodically through the diagnosis, and do not skip straight to calling a plumber until you have confirmed the problem is beyond your reach. Most drain issues are closer to the fixture than you think.

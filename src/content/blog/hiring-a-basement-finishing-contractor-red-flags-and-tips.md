@@ -1,6 +1,6 @@
 ---
-title: "Hiring a Basement Finishing Contractor: Red Flags and Tips"
-description: "Turn unused space into livable rooms. A real-world guide to contractor basement finishing with honest costs and timelines."
+title: "Vetting a Basement Contractor Before a $30K–$75K Job"
+description: "A basement finish runs $30,000–$75,000 and 6–12 weeks of work in your house. How to vet contractors, read the contract, and spot the red flags early."
 author: daniel-ware
 category: basement-attic
 tags:
@@ -20,9 +20,9 @@ faq:
 draft: false
 ---
 
-Hiring a basement finishing contractor is one of the larger financial decisions most homeowners make, typically involving $30,000 to $75,000 and 6 to 12 weeks of work happening inside your home. Choosing the wrong contractor can turn a straightforward project into a nightmare of cost overruns, code violations, and unfinished work. Choosing the right one means getting a finished space that adds value and function to your home.
+Hiring a basement finishing contractor is one of the larger financial decisions most homeowners make, usually involving $30,000 to $75,000 and 6 to 12 weeks of work happening inside your home. Choosing the wrong contractor can turn a manageable project into a nightmare of cost overruns, code violations, and unfinished work. Choosing the right one means getting a finished space that adds value and function to your home.
 
-Here is how to find, evaluate, and manage a basement finishing contractor based on patterns I have seen across dozens of projects.
+Here is how to find, evaluate, and manage a basement finishing contractor — and which warning signs to take seriously.
 
 ## Where to Find Contractors
 
@@ -68,7 +68,7 @@ Ask to see three to five completed basement projects. Visit at least one in pers
 
 ## Red Flags That Should End the Conversation
 
-Years of observation have taught me these are the warning signs that predict problems:
+These are the warning signs that predict problems:
 
 **No written contract.** Any contractor who proposes working off a handshake or a verbal agreement is either unprofessional or deliberately avoiding accountability. Walk away.
 
@@ -114,15 +114,15 @@ Once work begins, your involvement level matters.
 
 ## What Good Contractors Do Differently
 
-The best basement finishing contractors I have worked with share these traits:
+The best basement finishing contractors share these traits:
 
-- They insist on moisture testing before quoting and will not finish a wet basement
+- They insist on moisture testing before quoting and will not finish a wet basement until it's been [waterproofed](/blog/water-proofing-services-a-diyers-honest-take/)
 - They pull permits proactively and schedule inspections as part of their workflow
 - They provide a detailed, room-by-room scope document, not a one-page summary
 - They communicate proactively about schedule changes, material availability, and decisions needed
 - They have established relationships with licensed electricians and plumbers rather than using whoever is available
 - They stand behind their warranty with actual return visits, not avoidance
 
-For the cost breakdown of basement finishing work, see our [pricing guide](/blog/cost-to-finish-a-basement/) and [honest price analysis](/blog/cost-to-finish-a-basement/). Building codes referenced from the [IRC](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) apply to all basement finishing work. Insulation requirements follow [DOE guidelines](https://www.energy.gov/energysaver/insulation), and flood risk assessment from [FEMA](https://www.fema.gov/) is relevant for basements in flood-prone areas.
+For the cost breakdown of basement finishing work, see our [pricing guide](/blog/cost-to-finish-a-basement/) and [honest price analysis](/blog/the-real-deal-on-finishing-basement/). Building codes referenced from the [IRC](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) apply to all basement finishing work. Insulation requirements follow [DOE guidelines](https://www.energy.gov/energysaver/insulation), and flood risk assessment from [FEMA](https://www.fema.gov/) is relevant for basements in flood-prone areas.
 
 The right contractor makes a basement finishing project predictable, code-compliant, and genuinely value-adding. The wrong one can cost you twice what the project should have cost. Invest the time to vet properly, and the rest of the process follows naturally.

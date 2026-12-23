@@ -1,5 +1,5 @@
 ---
-title: "When to Replace Window Elgin: Signs and Costs"
+title: "Elgin Window Replacement: Historic District Rules and Costs"
 description: "Elgin window replacement costs $400–$1,600 installed. Historic homes near downtown face commission requirements — standard vinyl often won't get approved."
 author: daniel-ware
 category: outdoor-landscaping
@@ -53,7 +53,7 @@ Elgin has a significant inventory of late-1800s and early-1900s homes, many with
 If your home is in a designated historic district:
 - You likely need approval from the Elgin Heritage Commission before replacing windows
 - Standard vinyl replacement windows may not be approved
-- Wood or wood-clad windows that replicate the original profile are typically required
+- Wood or wood-clad windows that replicate the original profile are usually required
 - The added cost for historic-appropriate windows is significant — $1,200 to $2,500 per unit installed
 
 Even outside designated districts, many older Elgin homes have non-standard window sizes. Custom-sized windows cost 15% to 30% more than standard sizes and have longer lead times (4 to 8 weeks vs. 2 to 3 weeks).
@@ -66,9 +66,9 @@ Replacing aluminum-frame windows with vinyl or fiberglass yields dramatic comfor
 
 ### Newer Construction (West Elgin, Bowes Road Corridor)
 
-Homes built from the 1990s onward typically have vinyl double-pane windows that are now reaching end of life. Seal failures (foggy glass), worn hardware, and weatherstripping deterioration are the common triggers for replacement.
+Homes built from the 1990s onward usually have vinyl double-pane windows that are now reaching end of life. Seal failures (foggy glass), worn hardware, and weatherstripping deterioration are the common triggers for replacement.
 
-Insert replacement is usually straightforward in these homes because the frames are standard sizes and in good condition.
+Insert replacement is usually simple in these homes because the frames are standard sizes and in good condition.
 
 ## Climate Factors for Elgin
 
@@ -110,12 +110,12 @@ For comparative information on working with local versus national contractors, s
 
 The City of Elgin Community Development Department handles building permits. For window replacement:
 
-- **Like-for-like insert replacement:** Generally does not require a permit if the opening size remains unchanged
+- **Like-for-like insert replacement:** Usually does not require a permit if the opening size remains unchanged
 - **Full-frame replacement:** May require a permit, especially if the rough opening is modified
 - **New window openings or size changes:** Always requires a permit and must meet structural and energy code requirements
 - **Historic district properties:** Require Heritage Commission review in addition to any building permits
 
-Permit fees in Elgin are typically $50 to $200 for residential window work. Your contractor should confirm requirements with the city before starting work.
+Permit fees in Elgin are usually $50 to $200 for residential window work. Your contractor should confirm requirements with the city before starting work.
 
 ## Energy Performance and Savings
 
@@ -145,7 +145,7 @@ The [Simpson Strong-Tie](https://www.strongtie.com/) structural guidelines are r
 - Homes with evidence of water damage around windows
 - Situations where you want to upgrade frame size or style
 
-In Elgin's older neighborhoods, full-frame is often the better investment. The existing frames in a 100-year-old home have typically absorbed decades of moisture and may harbor hidden rot even if the surface looks acceptable. Spending the extra $150 to $300 per window for full-frame replacement in these homes prevents discovering rot after the new window is installed.
+In Elgin's older neighborhoods, full-frame is often the better investment. The existing frames in a 100-year-old home have usually absorbed decades of moisture and may harbor hidden rot even if the surface looks acceptable. Spending the extra $150 to $300 per window for [full-frame replacement](/blog/replacing-full-service-window-what-it-costs-and-takes/) in these homes prevents discovering rot after the new window is installed.
 
 ## The Bottom Line for Elgin Homeowners
 

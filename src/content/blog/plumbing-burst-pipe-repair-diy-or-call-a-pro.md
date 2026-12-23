@@ -1,5 +1,5 @@
 ---
-title: "Plumbing Burst Pipe Repair: DIY or Call a Pro?"
+title: "Burst Pipe Repair: Under-$30 Fixes and When to Call a Pro"
 description: "A burst pipe dumps 4–8 gallons per minute into your home. Here's which fixes — PVC cuts, SharkBite fittings, clamps — cost under $30 vs. when to call a pro."
 author: daniel-ware
 category: plumbing-electrical
@@ -22,7 +22,7 @@ draft: false
 
 A burst pipe can dump anywhere from 4 to 8 gallons of water per minute into your home, which means the difference between a minor repair and a gutted ceiling often comes down to how fast you act. Whether you grab a pipe clamp yourself or speed-dial a plumber depends on where the break is, what the pipe is made of, and how comfortable you are soldering or gluing under pressure.
 
-Here is a straightforward breakdown of what you can realistically handle on your own, what demands a licensed plumber, and what the whole thing will cost either way.
+Here is a plain breakdown of what you can realistically handle on your own, what demands a licensed plumber, and what the whole thing will cost either way.
 
 ## Shut Off the Water First — Always
 
@@ -53,9 +53,9 @@ This is a temporary fix. It buys you days to weeks, not years.
 
 ### PVC or CPVC Section Replacement
 
-If you have a clean split in a PVC drain line or CPVC supply line, cutting out the damaged section and gluing in a new piece is genuinely straightforward. You need a pipe cutter or hacksaw, PVC primer, PVC cement (or CPVC cement — they are not interchangeable), and a coupling or two.
+If you have a clean split in a PVC drain line or CPVC supply line, cutting out the damaged section and gluing in a new piece is genuinely simple. You need a pipe cutter or hacksaw, PVC primer, PVC cement (or CPVC cement — they are not interchangeable), and a coupling or two.
 
-Cut at least 2 inches past the damage on each side. Dry-fit the replacement piece and couplings. Prime both surfaces, apply cement, and push together with a quarter turn. Hold for 30 seconds. Let it cure per the label — typically 2 hours before running water, though full cure takes 24 hours.
+Cut at least 2 inches past the damage on each side. Dry-fit the replacement piece and couplings. Prime both surfaces, apply cement, and push together with a quarter turn. Hold for 30 seconds. Let it cure per the label — usually 2 hours before running water, though full cure takes 24 hours.
 
 Material cost: $5 to $20 for the fittings and cement.
 
@@ -75,15 +75,15 @@ Material cost: under $10 for a coupling and solder. The torch kit runs $30 to $5
 
 Some situations are not DIY territory, even for experienced homeowners.
 
-**Main water line breaks.** Anything between the meter and your house typically requires a licensed plumber, and many municipalities require a permit for work on the main. Expect to pay $500 to $2,500 depending on depth, pipe material, and how much digging is involved.
+**Main water line breaks.** Anything between the meter and your house usually requires a licensed plumber, and many municipalities require a permit for work on the main. Expect to pay $500 to $2,500 for [main line repair](/blog/master-plumbing-repair-diy-or-call-a-pro/) depending on depth, pipe material, and how much digging is involved.
 
 **Pipes inside finished walls or ceilings.** You can absolutely repair the pipe itself, but accessing it means cutting drywall, possibly rerouting around framing, and then patching everything back together. A plumber charges $200 to $600 for the pipe repair portion; the drywall and paint repair adds $300 to $800 on top.
 
-**Galvanized pipe replacement.** If one section burst, the rest of the run is probably in the same condition. A plumber will often recommend repiping the affected area in copper or PEX. Whole-house repipes in PEX run $4,000 to $10,000 for a typical 1,500-square-foot home. Partial repipes might be $1,000 to $3,000.
+**Galvanized pipe replacement.** If one section burst, the rest of the run is probably in the same condition. A plumber will often recommend repiping the affected area in copper or PEX. [Whole-house repipes in PEX](/blog/how-much-does-pex-repipe-really-cost/) run $4,000 to $10,000 for a typical 1,500-square-foot home. Partial repipes might be $1,000 to $3,000.
 
 **Slab leaks.** If the burst pipe is under your concrete foundation, this is specialized work requiring leak detection equipment and potentially jackhammering through the slab. Costs range from $1,500 to $4,000 for access and repair.
 
-**Anything you are not confident about.** Water damage escalates fast. If you spend 30 minutes trying to fix something and it is not working, the smart move is to call a pro before the water damage bill eclipses the plumbing bill.
+**Anything you are not confident about.** Water damage escalates fast. If you spend 30 minutes trying to fix something and it is not working, the smart move is to call a pro before the [water damage bill](/blog/water-damage-repair-diy-or-call-a-pro/) eclipses the plumbing bill.
 
 ## Cost Comparison: DIY vs. Professional
 

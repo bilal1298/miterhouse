@@ -49,7 +49,7 @@ Drive a new drywall screw 2 inches from the pop, into the stud. Remove or counte
 
 ## Difficulty Tier 2: DIY With Patience
 
-These repairs are straightforward but require thin coats, drying time between coats, and reasonable attention to technique.
+These repairs aren't hard, but they require thin coats, drying time between coats, and reasonable attention to technique.
 
 ### Doorknob Holes (2–4 inches)
 

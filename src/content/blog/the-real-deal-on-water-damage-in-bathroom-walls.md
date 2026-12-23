@@ -1,5 +1,5 @@
 ---
-title: "The Real Deal on Water Damage in Bathroom Walls"
+title: "Water Damage in Bathroom Walls: $150 Recaulk to Full Rebuild"
 description: "Bathroom wall water damage ranges from a $150 recaulk to a $15,000 mold rebuild. Cost depends on how long moisture sat — here's how to assess it."
 author: daniel-ware
 category: kitchen-bath-remodeling
@@ -61,7 +61,7 @@ A typical bathroom wall has layers: paint or tile on the surface, drywall or cem
 
 **Level 3 -- Framing and structural damage.** Prolonged moisture exposure has reached the wood studs, causing rot, warping, or mold growth on structural members. Repair: open the wall fully, replace damaged framing, install new moisture barriers, rebuild the wall. Cost: $2,000 to $5,000+.
 
-**Level 4 -- Extensive damage with mold remediation.** Mold has colonized the wall cavity and potentially spread to adjacent areas. Repair requires professional mold remediation, structural rebuilding, and often replumbing the source of the leak. Cost: $5,000 to $15,000+.
+**Level 4 -- Extensive damage with mold remediation.** Mold has colonized the wall cavity and potentially spread to adjacent areas. Repair requires [professional mold remediation](/blog/mold-damage-repairs-a-homeowners-guide/), structural rebuilding, and often replumbing the source of the leak. Cost: $5,000 to $15,000+.
 
 ## Finding the Source of the Leak
 
@@ -101,7 +101,7 @@ If the damage is limited to surface level and shallow drywall issues, a capable 
 5. Tape, mud, and sand the seams
 6. Prime with a mold-resistant primer, then paint or tile
 
-**Important safety note:** If you find mold covering more than about 10 square feet, the [EPA recommends professional remediation](https://www.epa.gov/lead). The same applies if you suspect the mold is behind walls you cannot see. Disturbing extensive mold without proper containment spreads spores throughout the house.
+**Important safety note:** If you find mold covering more than about 10 square feet, the EPA recommends professional remediation. The same applies if you suspect the mold is behind walls you cannot see. Disturbing extensive mold without proper containment spreads spores throughout the house.
 
 ## When to Call a Professional
 
@@ -142,7 +142,7 @@ Fixing the current damage without addressing prevention is a waste of money. The
 
 ## Insurance Considerations
 
-Homeowner's insurance typically covers sudden water damage (a pipe bursts) but not gradual damage (a shower leak that has been going on for months). The distinction matters:
+Homeowner's insurance usually covers sudden water damage (a pipe bursts) but not gradual damage (a shower leak that has been going on for months). The distinction matters:
 
 - **Covered:** A supply line suddenly breaks behind the wall, flooding the bathroom
 - **Not covered:** Grout has been failing for a year, slowly damaging the wall behind the shower
@@ -162,7 +162,7 @@ Sometimes the extent of water damage makes a full bathroom renovation more cost-
 - The bathroom is older and the fixtures, tile, and layout are all dated
 - Repair costs exceed 40-50% of what a modest renovation would cost
 
-A mid-range bathroom renovation runs $10,000 to $25,000, according to the [NFPA building codes reference](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70), with the scope depending heavily on layout changes and fixture quality. If you are already opening walls and replacing framing, the incremental cost to upgrade finishes, fixtures, and layout may be worth the investment.
+A mid-range bathroom renovation runs $10,000 to $25,000, according to the NFPA building codes reference, with the scope depending heavily on layout changes and fixture quality. If you are already opening walls and replacing framing, the incremental cost to upgrade finishes, fixtures, and layout may be worth the investment.
 
 ## Bottom Line
 

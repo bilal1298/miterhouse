@@ -104,8 +104,8 @@ Don't apply finish to green (freshly cut) cedar. Moisture content is too high fo
 - You need it done in under a week (pro crew of 2–3 finishes 150 feet in 2–3 days)
 - The fence line is near trees with major root systems
 
-When getting quotes, ask about post depth, concrete per post, rail attachment method, and whether they use stainless steel or galvanized fasteners — regular steel stains cedar black within a year from the tannin reaction.
+When [getting quotes](/blog/quotes-fence-installation-costs-and-tips/), ask about post depth, concrete per post, rail attachment method, and whether they use stainless steel or galvanized fasteners — regular steel stains cedar black within a year from the tannin reaction.
 
-For related projects, our guides cover [privacy fence installation costs](/blog/privacy-fence-installation-costs-and-tips/) and [chain link alternatives](/blog/chain-link-fence-installation-costs-and-tips/). [Simpson Strong-Tie](https://www.strongtie.com/) publishes detailed post-to-rail connection specs useful for DIY and for evaluating contractors.
+For related projects, see the guides on [privacy fence installation costs](/blog/privacy-fence-installation-costs-and-tips/) and [chain link alternatives](/blog/chain-link-fence-installation-costs-and-tips/). [Simpson Strong-Tie](https://www.strongtie.com/) publishes detailed post-to-rail connection specs useful for DIY and for evaluating contractors.
 
-Cedar isn't the cheapest fence material — it's the best value when you factor in lifespan, appearance, and maintenance. A well-built cedar privacy fence adds real curb appeal and property value. The actual carpentry is straightforward and repetitive. What makes it hard is the sheer physical labor of digging holes and handling hundreds of boards. Be honest with yourself about that part, and the rest falls into place.
+Cedar isn't the cheapest [fence material](/blog/residential-fence-installation-guide-diy-or-hire-out/) — it's the best value when you factor in lifespan, appearance, and maintenance. A well-built cedar privacy fence adds real curb appeal and property value. The actual carpentry is simple and repetitive. What makes it hard is the sheer physical labor of digging holes and handling hundreds of boards. Be honest with yourself about that part, and the rest falls into place.

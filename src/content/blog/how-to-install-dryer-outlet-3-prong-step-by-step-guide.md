@@ -1,6 +1,6 @@
 ---
-title: "How to Install Dryer Outlet 3 Prong: Step-by-Step Guide"
-description: "Should you DIY how to install dryer outlet 3 prong or call a pro? Real costs, skill requirements, and safety considerations."
+title: "How to Install a 3-Prong Dryer Outlet (or Go 4-Prong)"
+description: "Swapping a 3-prong dryer outlet costs $10–$25 in parts; a new circuit runs $150–$500. The safety steps, the wiring, and when to upgrade to 4-prong instead."
 author: daniel-ware
 category: plumbing-electrical
 tags:
@@ -38,9 +38,9 @@ If your home has a 3-prong dryer outlet and you are buying a new dryer, you have
 
 This project involves 240 volts. Before touching any wiring:
 
-1. **Turn off the breaker.** The dryer circuit is typically a 30-amp double-pole breaker. Turn it off at the panel.
+1. **Turn off the breaker.** The dryer circuit is usually a 30-amp double-pole breaker. Turn it off at the panel.
 
-2. **Verify power is off.** Use a non-contact voltage tester on the existing wires or outlet. Then use a multimeter to confirm — set it to AC voltage, test between the two hot wires (should read 0V with the breaker off, would read 240V with it on), and test each hot wire to the neutral (should also read 0V).
+2. **Verify power is off.** Use a non-contact voltage tester on the existing wires or outlet ([testing whether a cable is live](/blog/the-real-deal-on-active-electrical-cables/) takes under a minute). Then use a multimeter to confirm — set it to AC voltage, test between the two hot wires (should read 0V with the breaker off, would read 240V with it on), and test each hot wire to the neutral (should also read 0V).
 
 3. **Lock out the breaker.** If anyone else has access to the panel, use a breaker lockout device to prevent accidental re-energization while you work.
 
@@ -75,7 +75,7 @@ With the breaker confirmed off, remove the cover plate (if surface-mounted, remo
 Note how the wires are connected before disconnecting anything. Take a photo with your phone — it takes two seconds and saves real confusion during reassembly.
 
 Loosen the terminal screws and remove the wires. On a 3-prong outlet, you will see:
-- Two hot wires (typically black and red) on the angled brass-colored terminals
+- Two hot wires (usually black and red) on the angled brass-colored terminals
 - One neutral wire (white) on the L-shaped chrome/silver terminal
 
 ### Step 2: Inspect the Wires
@@ -105,7 +105,7 @@ If your readings are correct, plug in the dryer and test operation.
 
 ## Installing a New Dryer Circuit from Scratch
 
-This is a more involved project and is where many homeowners should consider hiring an electrician. You are running new 10-gauge wire from the breaker panel to the outlet location, installing a new breaker, and making connections at both ends.
+This is a more involved project and is where many homeowners should consider hiring an electrician. You are running new 10-gauge wire from the breaker panel to the outlet location, installing a new [240V breaker](/blog/installing-240v-breaker-what-to-know-first/), and making connections at both ends.
 
 ### Planning the Route
 
@@ -143,7 +143,7 @@ Test the outlet with your multimeter as described above.
 
 **Incorrect wire gauge.** A 30-amp dryer circuit requires 10-gauge wire. Using 12-gauge or 14-gauge wire is a fire hazard — the wire will overheat under the dryer's full load. No exceptions.
 
-**Loose terminal connections.** This is the most common cause of dryer outlet fires. Tighten terminal screws firmly. Check them by tugging gently on each wire after tightening.
+**Loose terminal connections.** This is the most common cause of dryer outlet fires — and of that [burning smell near an outlet](/blog/electrical-burning-smell-in-house-a-practical-guide/). Tighten terminal screws firmly. Check them by tugging gently on each wire after tightening.
 
 **Wrong outlet type for the wiring.** A 3-prong outlet on 3-wire cable (no ground) is correct for existing installations. A 3-prong outlet on 4-wire cable (with a separate ground) is wrong — you should install a 4-prong outlet and connect the ground wire properly. Leaving a ground wire disconnected wastes the safety benefit.
 
@@ -173,4 +173,4 @@ The [UL safety standards](https://www.ul.com/) and the NEC both moved to 4-prong
 
 The DIY savings are real, but the project involves 240V wiring where mistakes have serious consequences. If you are comfortable with electrical work, have the right tools, and follow every safety step, replacing an existing outlet is a reasonable DIY project. Running a new circuit from the panel is more complex and involves working in or near a live panel — many experienced DIYers draw the line there, and there is no shame in that.
 
-A [licensed electrician](/blog/heat-pump-air-conditioner-repairs-a-homeowners-guide/) brings code knowledge, liability insurance, and the ability to pull a permit and have the work inspected. For a project that directly affects the safety of your home's electrical system, the professional markup buys genuine peace of mind.
+A licensed electrician brings code knowledge, liability insurance, and the ability to pull a permit and have the work inspected. For a project that directly affects the safety of your home's electrical system, the professional markup buys genuine peace of mind.

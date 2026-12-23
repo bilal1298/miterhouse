@@ -1,5 +1,5 @@
 ---
-title: "Water Damage Ceiling Tiles: Honest Advice for Your Home"
+title: "Water-Stained Ceiling Tiles: Find the Leak Before Replacing"
 description: "Replacing water-damaged ceiling tiles is easy — but doing it without fixing the leak wastes your money. Here's how to find the source and repair right."
 author: daniel-ware
 category: plumbing-electrical
@@ -33,7 +33,7 @@ Ceiling tile damage is always a symptom, never the root problem. Before touching
 
 **Condensation.** In poorly ventilated spaces — especially bathrooms without exhaust fans or attics with inadequate ventilation — warm humid air condenses on cold surfaces and drips onto ceiling tiles. This produces slow, recurring damage rather than a single event.
 
-**HVAC condensate.** Air conditioning systems produce condensation that drains through a condensate line. A clogged or disconnected line can dump water above ceiling tiles, particularly in homes where ductwork runs through the attic or above a drop ceiling.
+**HVAC condensate.** Air conditioning systems produce condensation that drains through a condensate line. A [clogged or disconnected line](/blog/the-real-deal-on-water-leaking-from-ac-vent-in-ceiling/) can dump water above ceiling tiles, particularly in homes where ductwork runs through the attic or above a drop ceiling.
 
 Until you find and fix the source, replacing ceiling tiles is throwing money away. New tiles will stain and damage just like the old ones.
 
@@ -47,11 +47,11 @@ Different ceiling tile types respond differently to water exposure:
 
 **PVC and vinyl tiles.** Water-resistant and suitable for high-humidity areas like bathrooms and basements. Water damage to PVC tiles usually means the water is getting into the grid system and above the tile, causing damage to the substrate or structure above. The tiles themselves hold up well. Cost: $2 to $6 per tile.
 
-**Drywall ceilings (not tiles).** A drywall ceiling with water damage requires a different approach — cutting out the damaged section, drying the structure above, and patching with new drywall. This is more labor-intensive but follows the same diagnostic and repair principles.
+**Drywall ceilings (not tiles).** A [drywall ceiling with water damage](/blog/drywall-ceiling-repair-cost-breakdown-real-numbers/) requires a different approach — cutting out the damaged section, drying the structure above, and patching with new drywall. This is more labor-intensive but follows the same diagnostic and repair principles.
 
 ## DIY Replacement: Step by Step
 
-For drop ceiling tiles (the most common scenario), replacement is straightforward and requires minimal tools.
+For drop ceiling tiles (the most common scenario), replacement is simple and requires minimal tools.
 
 ### What You Need
 
@@ -88,7 +88,7 @@ Several situations push ceiling tile water damage beyond DIY:
 
 **Active leaks you cannot trace.** If you remove the tile and see staining but cannot determine where the water is coming from, a leak detection specialist can find the source using moisture meters, thermal imaging, or even acoustic listening devices. Costs for leak detection range from $150 to $500.
 
-**Mold growth.** If you see mold on the structural elements above the ceiling — the joists, sheathing, or insulation — professional assessment is warranted. Small areas of surface mold on wood can be treated with antimicrobial products. Widespread mold requires professional remediation with containment to prevent spores from spreading.
+**Mold growth.** If you see mold on the structural elements above the ceiling — the joists, sheathing, or insulation — professional assessment is warranted. Small areas of surface mold on wood can be treated with antimicrobial products. Widespread mold requires [professional remediation](/blog/mold-damage-repairs-a-homeowners-guide/) with containment to prevent spores from spreading.
 
 **Electrical concerns.** If water has reached light fixtures, junction boxes, or wiring above the ceiling, an electrician needs to inspect before the area is closed up. Wet electrical components create fire and shock hazards. [OSHA safety standards](https://www.osha.gov/) apply to any work near electrical components in wet conditions.
 

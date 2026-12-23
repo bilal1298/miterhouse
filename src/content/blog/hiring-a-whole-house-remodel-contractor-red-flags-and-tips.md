@@ -36,7 +36,7 @@ A whole house remodel GC (general contractor) is a project manager who coordinat
 - Framing and carpentry
 - Insulation and drywall
 - Flooring installation across multiple rooms and materials
-- Kitchen and bathroom renovation
+- [Kitchen and bathroom renovation](/blog/the-real-deal-on-remodel-kitchen-and-bath/)
 - Painting and finishing
 - Fixture and appliance installation
 - Permit management and inspection scheduling

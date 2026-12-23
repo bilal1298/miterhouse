@@ -116,7 +116,7 @@ GFCI outlets that are warm, discolored, or non-functional. Exhaust fan motors se
 
 ### Laundry Room
 
-The dryer is the single most common appliance to produce burning smells — both from electrical connections and lint buildup. Clean the dryer vent annually. Check the dryer outlet connection, especially 3-prong outlets where connections loosen over time.
+The dryer is the single most common appliance to produce burning smells — both from electrical connections and lint buildup. Clean the dryer vent annually. Check the dryer outlet connection, especially [3-prong outlets](/blog/how-to-install-dryer-outlet-3-prong-step-by-step-guide/) where connections loosen over time.
 
 ### Living Room and Bedrooms
 

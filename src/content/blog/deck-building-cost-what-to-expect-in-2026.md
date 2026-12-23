@@ -45,7 +45,7 @@ Lumber prices have stabilized from the 2021–2022 volatility, but pressure-trea
 | Mid-range (Trex Select, TimberTech Pro) | $5.00–$8.00 |
 | Premium (Trex Transcend, TimberTech Legacy) | $8.00–$12.00 |
 
-Composite uses the same pressure-treated framing underneath — you're paying the premium only on decking boards and railing. Framing cost stays identical to a wood deck.
+[Composite](/blog/composite-deck-building-a-diyers-honest-take/) uses the same pressure-treated framing underneath — you're paying the premium only on decking boards and railing. Framing cost stays identical to a wood deck.
 
 ### Exotic Hardwood
 
@@ -143,7 +143,7 @@ DIY saves $3,000–$6,000 in labor on a 300-square-foot deck. But factor in:
 
 **Tools:** Circular saw, drill/driver, post-hole digger or auger, level, string line, speed square, safety gear. Budget $300–$600 if you don't own them.
 
-**Time:** 80–120 hours for a first-time builder. That's 10–15 full weekends. If your earning potential exceeds $30/hour, the labor savings may not justify the time.
+**Time:** 80–120 hours for a [first-time builder](/blog/how-to-build-a-diy-deck-on-a-budget/). That's 10–15 full weekends. If your earning potential exceeds $30/hour, the labor savings may not justify the time.
 
 **No labor warranty.** Professional builders warranty work for 1–5 years. DIY failures are on you.
 

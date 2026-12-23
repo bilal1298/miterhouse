@@ -31,7 +31,7 @@ Most projects don't need custom. Stock sizes cover the vast majority of resident
 
 **You genuinely need custom when:**
 - Rough openings are non-standard sizes (common in pre-1950 homes)
-- You're matching existing historic windows for preservation requirements
+- You're matching existing historic windows for [historic district preservation rules](/blog/when-to-replace-window-elgin-signs-and-costs/)
 - The design calls for unusual shapes — arched tops, trapezoids, octagons
 - You need specific performance ratings (impact-rated, extreme climate, sound reduction) unavailable in stock
 - An oversized opening exceeds standard manufacturing limits
@@ -81,7 +81,7 @@ Custom lead times run 4–12 weeks, with some specialty manufacturers quoting 16
 
 ## Energy Efficiency: Where Custom Can Pay Back
 
-Custom lets you specify exact glass packages for your climate. Triple-pane glass with argon fill and Low-E coatings cuts heat loss through windows by 30–50% compared to old single-pane units in cold climates. In hot climates, specifying a low solar heat gain coefficient (SHGC) reduces cooling costs.
+Custom lets you specify exact glass packages for your climate. [Triple-pane glass](/blog/vermont-window-replacement-full-planning-guide/) with argon fill and Low-E coatings cuts heat loss through windows by 30–50% compared to old single-pane units in cold climates. In hot climates, specifying a low solar heat gain coefficient (SHGC) reduces cooling costs.
 
 Realistic payback period on premium glazing: 10–20 years depending on energy costs and how bad the existing windows were. Don't believe "pays for itself in five years" — that math rarely works for windows. The [IRC](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) sets minimum energy performance requirements, but custom lets you exceed those minimums where it matters most.
 
@@ -89,9 +89,9 @@ Realistic payback period on premium glazing: 10–20 years depending on energy c
 
 **Direct (Marvin, Pella, Andersen):** You work with their design center team. Expert guidance on the product line, but you still need a separate installer. Manufacturer warranty covers the product; installer warranty covers installation.
 
-**Through a contractor:** One person handles measurement, ordering, installation, and punch list. You pay a 15–25% markup over direct pricing, but you get single-point accountability. If something goes wrong, one phone number.
+**Through a contractor:** One person handles measurement, ordering, installation, and punch list. You pay a 15–25% markup over direct pricing, but you get single-point accountability — and it's worth weighing [national brands against local crews](/blog/installing-replacement-window-companies-what-to-know-first/) before you pick one. If something goes wrong, one phone number.
 
-For most homeowners, the contractor route is less stressful. The markup is the cost of project management — and coordinating a separate manufacturer and installer introduces headaches that can delay your [renovation timeline](/blog/bathroom-remodel-timeline/).
+For most homeowners, the contractor route is less stressful. The markup is the cost of project management — and coordinating a separate manufacturer and installer introduces headaches that can delay your renovation timeline.
 
 ## Avoiding the Expensive Mistakes
 
@@ -121,4 +121,4 @@ Window installation labor costs have risen 3–5% per year according to [BLS](ht
 
 If your openings are standard and you want energy efficiency and fresh aesthetics, stock windows from a quality manufacturer serve you well at a fraction of custom pricing. Put the savings toward better glass packages or additional insulation.
 
-If you're working with non-standard openings, preserving historic character, or your design requires shapes stock can't provide, custom is worth the premium — budget properly, plan for lead times, and work with a reputable manufacturer or contractor. Window replacement recoups 60–75% of cost at resale, with daily comfort and energy savings being the real [return on investment](/blog/bathroom-remodel-return-on-investment/).
+If you're working with non-standard openings, preserving historic character, or your design requires shapes stock can't provide, custom is worth the premium — budget properly, plan for lead times, and work with a reputable manufacturer or contractor. Window replacement recoups 60–75% of cost at resale, with daily comfort and energy savings being the real return on investment.

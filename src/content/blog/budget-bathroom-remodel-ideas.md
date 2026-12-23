@@ -72,7 +72,7 @@ The trick most people skip: let the surface dry completely for 24 hours after cl
 
 **$40–$90 | Half a day | Impact: High**
 
-If the cabinet itself is structurally solid — no water damage, no delaminating MDF edges — painting it is almost always better value than replacing it. Sand lightly with 150-grit, prime with Zinsser BIN shellac-based primer (bonds to nearly any surface), then topcoat with Benjamin Moore Advance or Sherwin-Williams Emerald Urethane Trim. These are cabinet-specific enamels that level out beautifully and harden to a durable finish over several weeks.
+If the cabinet itself is structurally solid — no water damage, no delaminating MDF edges — painting it is almost always better value than [replacing the vanity and top](/blog/bathroom-vanity-countertop-installation-costs-and-tips/). Sand lightly with 150-grit, prime with Zinsser BIN shellac-based primer (bonds to nearly any surface), then topcoat with Benjamin Moore Advance or Sherwin-Williams Emerald Urethane Trim. These are cabinet-specific enamels that level out beautifully and harden to a durable finish over several weeks.
 
 Color picks that photograph well and hold up to trends: Hale Navy (BM HC-154), Sherwin-Williams Tricorn Black (SW 6258), or Simply White (BM OC-17) if you want to brighten a dark bathroom. Total materials: $40–$90 depending on paint brand and how much you're covering. The finish needs about 30 days to fully cure — be gentle with it in the meantime.
 

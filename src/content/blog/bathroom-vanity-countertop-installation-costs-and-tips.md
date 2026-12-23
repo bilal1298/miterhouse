@@ -30,7 +30,7 @@ You'll spend $200 to $3,000 on a bathroom vanity countertop depending on materia
 Prefab tops come ready to install with the sink cutout already made. They fit standard vanity widths (24, 30, 36, 48, and 60 inches).
 
 - **Cultured marble:** $100–$300. Integrated sink and backsplash, light, available everywhere. Looks decent but scratches over time.
-- **Laminate:** $50–$200. Cheapest option. Many patterns including stone imitations. Not waterproof at seams — fine for a powder room, skip it in full baths.
+- **Laminate:** $50–$200. Cheapest option (the same trade-offs apply as with [laminate kitchen counters](/blog/laminate-countertop-replacement-cost-breakdown-real-numbers/)). Many patterns including stone imitations. Not waterproof at seams — fine for a powder room, skip it in full baths.
 - **Solid surface (Corian-type):** $200–$500. Repairable, seamless, decent durability. A solid middle ground.
 - **Prefab granite:** $200–$600. Real stone, pre-cut and polished. Limited colors but genuine stone at a fraction of custom cost.
 
@@ -38,7 +38,7 @@ Prefab tops come ready to install with the sink cutout already made. They fit st
 
 Measured, cut, and finished to your exact vanity dimensions. Any sink type, any edge profile, any configuration.
 
-- **Granite:** $400–$1,200. Heat-resistant, unique patterns. Needs annual sealing.
+- **[Granite](/blog/granite-countertop-installation-pricing-guide-for-homeowners/):** $400–$1,200. Heat-resistant, unique patterns. Needs annual sealing.
 - **Quartz:** $400–$1,500. Non-porous, no sealing, consistent color. The most popular bathroom vanity upgrade for good reason.
 - **Marble:** $500–$2,000. Elegant but high-maintenance — etches from acidic bathroom cleaners. Best for powder rooms with minimal exposure.
 - **Quartzite:** $600–$2,500. Harder than granite, resists etching better than marble. Stunning but the price is real.
@@ -94,7 +94,7 @@ Going with custom granite or [quartz](/blog/quartz-countertop-installation-prici
 4. Fabrication takes 5–10 business days
 5. Fabricator returns with the finished piece and installs it — usually 1–2 hours
 
-The templating step is critical. The fabricator creates an exact pattern of your vanity dimensions, wall angles, and sink/faucet locations. The vanity must be fully installed and level before they template.
+The templating step is critical. The fabricator creates an exact pattern of your vanity dimensions, wall angles, and sink/faucet locations. The vanity must be [fully installed](/blog/bathroom-vanity-installation-cost/) and level before they template.
 
 Stone is heavy — a 48-inch granite vanity top weighs 50–80 pounds. Getting it through doorways without chipping an edge requires two people. Also check that the cabinet can handle the weight, especially floating vanities and open-shelf designs.
 

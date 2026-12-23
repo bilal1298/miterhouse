@@ -1,5 +1,5 @@
 ---
-title: "Water Heater Pipe Size: What Homeowners Should Know"
+title: "Water Heater Pipe Size: When 3/4 Inch Isn't Enough"
 description: "Most homes use 3/4-inch water heater pipes correctly. Tankless conversions, long runs, and old galvanized lines are three cases where sizing matters."
 author: daniel-ware
 category: plumbing-electrical
@@ -26,7 +26,7 @@ Here is the complete picture on water heater pipe sizing, when it matters, and w
 
 ## Standard Water Heater Pipe Sizes
 
-Residential water heaters typically have two connections on top: a cold water inlet and a hot water outlet. The factory-installed nipples on these connections determine the starting pipe size.
+Residential water heaters usually have two connections on top: a cold water inlet and a hot water outlet. The factory-installed nipples on these connections determine the starting pipe size.
 
 **Most tank water heaters (40-80 gallon)** come with 3/4-inch threaded connections. This is the standard for the vast majority of homes and handles typical residential demand without issues.
 
@@ -62,7 +62,7 @@ Several situations call for larger-than-standard piping.
 
 **Tankless water heater installations.** Tankless units need adequate flow to activate. If the incoming pipe is too small, the unit may not fire at all for low-flow fixtures, or it may short-cycle. Check the manufacturer's minimum flow rate and ensure your piping supports it.
 
-**Recirculation systems.** If you are installing a hot water recirculation pump (to eliminate the wait for hot water), the return line is typically 1/2-inch, but the supply lines should remain at 3/4-inch or larger to avoid restricting the pump's performance.
+**Recirculation systems.** If you are installing a hot water recirculation pump (to eliminate the wait for hot water), the return line is usually 1/2-inch, but the supply lines should remain at 3/4-inch or larger to avoid restricting the pump's performance.
 
 ## When Pipe Size Does Not Matter Much
 
@@ -72,7 +72,7 @@ Not every situation calls for oversizing.
 
 **Single-fixture connections.** The final branch to an individual faucet or toilet is almost always 1/2-inch, regardless of what the trunk line size is. This is standard practice and perfectly adequate.
 
-**Replacement with identical equipment.** If you are swapping a 50-gallon tank for another 50-gallon tank and the existing plumbing worked fine, there is no reason to change pipe sizes. The new unit will perform identically.
+**Replacement with identical equipment.** If you are [swapping a 50-gallon tank](/blog/installing-tank-water-heater-what-to-know-first/) for another 50-gallon tank and the existing plumbing worked fine, there is no reason to change pipe sizes. The new unit will perform identically.
 
 ## Pipe Material Options
 
@@ -84,7 +84,7 @@ The pipe size conversation is incomplete without discussing material, since diff
 
 **PEX.** Cross-linked polyethylene tubing. Flexible, easy to install, and freeze-resistant. PEX-A (expansion type) has the largest interior diameter of the PEX varieties. Costs $0.40 to $1.00 per foot. The flexibility means fewer fittings, which means fewer potential leak points.
 
-**Galvanized steel.** Found in older homes. If your home has galvanized supply lines, they are likely corroded internally, reducing the effective diameter. A 3/4-inch galvanized pipe with 40 years of mineral buildup may function like a 1/2-inch pipe. Replacement is usually worthwhile during a water heater swap.
+**Galvanized steel.** Found in older homes. If your home has galvanized supply lines, they are likely corroded internally, reducing the effective diameter. A 3/4-inch galvanized pipe with 40 years of mineral buildup may function like a 1/2-inch pipe. [Replacement](/blog/how-much-does-pex-repipe-really-cost/) is usually worthwhile during a water heater swap.
 
 ## How to Check Your Current Pipe Size
 
@@ -107,11 +107,11 @@ If you have a gas water heater, the gas supply line is a separate sizing conside
 
 **Tankless water heaters** can demand 150,000 to 200,000 BTU/h. They almost always need a dedicated 3/4-inch or 1-inch gas line. This is one of the hidden costs of tankless conversion --- the existing gas line is often too small.
 
-Never attempt to resize gas piping yourself unless you are a licensed plumber. Gas work requires pressure testing and inspection. A leak in a water line makes a mess; a leak in a gas line can level a house.
+Never attempt to resize gas piping yourself unless you are a licensed plumber. Gas work requires [pressure testing and inspection](/blog/gas-valve-replacement-cost-breakdown-real-numbers/). A leak in a water line makes a mess; a leak in a gas line can level a house.
 
 ## Cost to Repipe Water Heater Connections
 
-If you do need to change pipe sizes, here is what the project typically costs:
+If you do need to change pipe sizes, here is what the project costs:
 
 | Scope | DIY Cost | Pro Cost |
 |---|---|---|
@@ -122,7 +122,7 @@ If you do need to change pipe sizes, here is what the project typically costs:
 
 For the water connections at the heater itself, this is a manageable DIY project if you are comfortable with soldering copper or crimping PEX. The connections on top of the heater are the most accessible plumbing joints in the house.
 
-For more context on water heater issues and related repairs, check our guides on [blow-off valve leaking](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/) and [pop-off valve problems](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/). If your system is older and showing multiple issues, our [24-hour water heater repair guide](/blog/24-hour-water-heater-repair-diy-or-call-a-pro/) covers the full diagnostic process.
+For more context on water heater issues and related repairs, check our guides on [blow-off valve leaking](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/) and pop-off valve problems. If your system is older and showing multiple issues, our [24-hour water heater repair guide](/blog/24-hour-water-heater-repair-diy-or-call-a-pro/) covers the full diagnostic process.
 
 ## The Practical Takeaway
 

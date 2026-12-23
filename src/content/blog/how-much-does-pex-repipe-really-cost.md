@@ -130,14 +130,14 @@ A whole-house repipe is a different matter. It involves:
 - Pressure testing the entire system before closing walls
 - Passing a plumbing inspection
 
-If you're experienced with plumbing and comfortable with the scope, you could save $3,000 to $6,000 in labor. If this is your first plumbing project, hire a pro and focus your DIY energy on the [drywall repair and patching](/blog/plumbing-repair-diy-or-call-a-pro/) afterward — that's $500 to $2,500 in savings that requires no plumbing knowledge.
+If you're experienced with plumbing and comfortable with the scope, you could save $3,000 to $6,000 in labor. If this is your first plumbing project, hire a pro and focus your DIY energy on the [drywall repair and patching](/blog/drywall-repair-diy-or-call-a-pro/) afterward — that's $500 to $2,500 in savings that requires no plumbing knowledge.
 
 The [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/) has information on home improvement financing if a whole-house repipe exceeds your cash reserves. A plumbing failure is an emergency; a planned repipe is a controlled investment — and financing a planned project is always cheaper than financing [an emergency repair](/blog/emergency-plumbing-repairs-a-homeowners-guide/).
 
 ## How to Save Money on a PEX Repipe
 
 - **Do your own drywall repair.** This is $500 to $2,500 of the total that requires no plumbing knowledge.
-- **Bundle with other work.** If you're already [renovating a bathroom](/blog/plumbing-water-leak-repair-guide-what-to-know/) or kitchen, adding pipe replacement to the open walls saves the plumber from cutting access holes separately.
+- **Bundle with other work.** If you're already [renovating a bathroom](/blog/bathroom-remodel-cost-estimate/) or kitchen, adding pipe replacement to the open walls saves the plumber from cutting access holes separately.
 - **Choose PEX-B over PEX-A** unless your plumber recommends PEX-A for your application. The material cost difference is real, and for most residential repipes, PEX-B performs identically.
 - **Get a manifold system.** It costs slightly more upfront but eliminates fittings inside walls, reducing potential leak points and simplifying future repairs.
 - **Schedule in the off-season.** Plumbers are busiest in summer and during freeze events. Scheduling a repipe in early spring or late fall may get you better pricing and faster scheduling.

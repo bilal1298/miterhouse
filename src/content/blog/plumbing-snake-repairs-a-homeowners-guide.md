@@ -1,5 +1,5 @@
 ---
-title: "Plumbing Snake Repairs: A Homeowner's Guide"
+title: "How to Use a Plumbing Snake, and When It Won't Help"
 description: "A $25–$40 hand drum auger handles most clogs that plungers can't clear, saving $150–$350 per service call. Here's how to use one correctly and when it won't work."
 author: daniel-ware
 category: plumbing-electrical
@@ -30,9 +30,9 @@ Not all snakes are created equal. The right tool depends on the drain size and c
 
 ### Hand Crank Drum Auger (The One to Buy First)
 
-This is the standard homeowner snake. A 25-foot cable coiled inside a drum housing with a hand crank. The cable is typically 1/4-inch diameter, which fits through sink, tub, and shower drains. Cost: $25 to $50.
+This is the standard homeowner snake. A 25-foot cable coiled inside a drum housing with a hand crank. The cable is usually 1/4-inch diameter, which fits through sink, tub, and shower drains. Cost: $25 to $50.
 
-Best for: bathroom sink clogs, tub drain hair clogs, shower drain backups, and kitchen sink clogs that are in the branch line (between the sink and the main stack).
+Best for: bathroom sink clogs, tub drain hair clogs, shower drain backups, and kitchen sink clogs that are in the branch line (between the sink and the [main stack](/blog/plumbing-stack-repairs-a-homeowners-guide/)).
 
 ### Toilet Auger (Closet Auger)
 
@@ -68,7 +68,7 @@ A flat, flexible metal tape (not a round cable) used for longer runs and larger 
 
 1. **Insert the toilet auger.** Feed the cable end into the bowl with the rubber boot resting against the porcelain at the drain opening. The bend in the auger housing guides the cable into the toilet's internal trap.
 
-2. **Crank through the trap.** Turn the handle clockwise while pushing down. The cable navigates the S-shaped trap inside the toilet. Most toilet clogs are within this trap — usually 12 to 18 inches from the bowl opening.
+2. **Crank through the trap.** Turn the handle clockwise while pushing down. The cable works through the S-shaped trap inside the toilet. Most toilet clogs are within this trap — usually 12 to 18 inches from the bowl opening.
 
 3. **Push through or hook the obstruction.** You will feel when the cable contacts the clog. Continue cranking to either push it into the wider drain line or hook it for extraction.
 
@@ -94,7 +94,7 @@ For main line issues that keep coming back, you may want to explore [trenchless 
 
 **Using the wrong size cable.** A 1/2-inch cable in a 1-1/4-inch sink drain pipe can tangle and get stuck. Match the cable diameter to the pipe: 1/4-inch for 1-1/4 to 2-inch drains, 3/8-inch for 2 to 3-inch drains, 1/2-inch for 3-inch and larger.
 
-**Running a power snake without gloves.** The spinning cable will remove skin instantly if it catches your hand. Wear heavy work gloves every time. Follow [OSHA safety guidelines](https://www.ul.com/) — this is not a theoretical risk.
+**Running a power snake without gloves.** The spinning cable will remove skin instantly if it catches your hand. Wear heavy work gloves every time. Follow OSHA safety guidelines — this is not a theoretical risk.
 
 **Skipping the P-trap removal on sinks.** Feeding a snake through the P-trap works but risks pushing the clog deeper or snagging the cable in the trap. The extra two minutes to remove the trap makes the whole job easier.
 
@@ -132,4 +132,4 @@ In a healthy plumbing system, you should rarely need a snake. If you are snaking
 
 For kitchen drains, running hot water for 30 seconds after each use and avoiding pouring grease down the drain prevents most clogs. For bathroom drains, a $3 mesh drain screen catches the hair before it enters the pipe. These simple habits make the snake a tool you own for emergencies rather than regular maintenance.
 
-Our guide to [water leak repair](/blog/plumbing-water-leak-repair-guide-what-to-know/) covers what to do if your drain issues are accompanied by leaks, and our [water filter guide](/blog/how-to-install-xwfe-water-filter-the-right-way/) addresses the supply side of your plumbing system.
+The guide to [water leak repair](/blog/plumbing-water-leak-repair-guide-what-to-know/) covers what to do if your drain issues are accompanied by leaks.

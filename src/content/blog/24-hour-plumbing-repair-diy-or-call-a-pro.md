@@ -63,7 +63,7 @@ Once the water is off, dry the pipe surface with a towel and look at the damage.
 
 **Option 1 — Pipe repair clamp** ($8–$15 at Home Depot or Lowe's, and you should already have one): Center the rubber gasket over the split, position the metal housing, and tighten the bolts until snug. Turn the water back on slowly and check for drips. This holds for days to weeks at household water pressure.
 
-**Option 2 — SharkBite push-fit coupling** ($10–$18): Cut out the damaged section with a pipe cutter, deburr both ends, and push on the coupling. No solder, no primer, no torch. This is a legitimate permanent repair on copper, PEX, and CPVC — not just a stopgap. I've used SharkBite couplings on my own copper supply lines and never had one fail.
+**Option 2 — SharkBite push-fit coupling** ($10–$18): Cut out the damaged section with a pipe cutter, deburr both ends, and push on the coupling. No solder, no primer, no torch. This is a legitimate permanent repair on copper, PEX, and CPVC — not just a stopgap.
 
 If the pipe is galvanized steel and the metal crumbles when you clamp it, that's a different problem — the whole section needs replacing and that's a morning call to a plumber.
 
@@ -101,7 +101,7 @@ If you smell rotten egg anywhere near your water heater or gas appliances, that'
 
 If a pipe is frozen but intact, the temptation is to thaw it yourself with a heat gun. Don't. Steam pressure inside a frozen pipe section can cause it to burst violently, and open flame near pipe insulation causes house fires. This happens every winter. A plumber uses electric heat tape or warm forced air applied slowly from the faucet end back toward the freeze point — the right technique matters.
 
-If the frozen pipe has already burst, shut off the water and use the repair clamp method above. That you can handle yourself.
+If the frozen pipe has already burst, shut off the water and use the repair clamp method above. That you can handle yourself, and the [burst pipe repair breakdown](/blog/plumbing-burst-pipe-repair-diy-or-call-a-pro/) walks through the permanent fix by pipe material.
 
 ### Water Heater Failures
 

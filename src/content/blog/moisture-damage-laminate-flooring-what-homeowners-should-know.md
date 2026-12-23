@@ -1,5 +1,5 @@
 ---
-title: "Moisture Damage Laminate Flooring: What Homeowners Should Know"
+title: "Water-Damaged Laminate Can't Be Repaired. Fix the Source"
 description: "Moisture-damaged laminate cannot be repaired — it must be replaced. The real cost is fixing the water source first, or you'll be replacing the new floor too."
 author: daniel-ware
 category: flooring-tile
@@ -26,7 +26,7 @@ If your laminate is buckling, swelling at the joints, or showing soft spots, her
 
 ## How Moisture Destroys Laminate
 
-Laminate flooring is built in layers: a decorative photograph layer on top, a clear wear layer above that, and a fiberboard core (HDF or MDF) that gives the plank its structure. That fiberboard core is essentially compressed wood fiber — and wood fiber absorbs water aggressively.
+Laminate flooring is built in layers: a decorative photograph layer on top, a clear wear layer above that, and a fiberboard core (HDF or MDF) that gives the plank its structure. That fiberboard core is compressed wood fiber — and wood fiber absorbs water aggressively.
 
 When moisture reaches the core:
 
@@ -36,7 +36,7 @@ When moisture reaches the core:
 
 **Stage 3 — Delamination.** The decorative surface layer separates from the core. The plank feels soft, spongy, or crumbly when pressed. This is the point of no return — the plank is structurally failed.
 
-**Stage 4 — Mold growth.** Moisture trapped between the laminate and the subfloor creates ideal conditions for mold, especially if the problem goes undetected for weeks or months. You may notice a musty smell before you see visible damage.
+**Stage 4 — Mold growth.** Moisture trapped between the laminate and the subfloor creates ideal conditions for [mold](/blog/mold-damage-repairs-a-homeowners-guide/), especially if the problem goes undetected for weeks or months. You may notice a musty smell before you see visible damage.
 
 ## Identifying the Moisture Source
 
@@ -83,7 +83,7 @@ Pull up a damaged plank and inspect both the plank underside and the subfloor be
 - Damp subfloor with no mold: The moisture event was moderate — dry the subfloor completely before reinstalling
 - Moldy or rotted subfloor: The moisture event was prolonged or ongoing — subfloor repair is needed before any new flooring goes down
 
-If you find mold on the subfloor, check the [EPA's mold cleanup guidelines](https://www.epa.gov/lead) for proper handling. Small areas (under 10 square feet) can be cleaned with detergent solution. Larger areas may need professional remediation.
+If you find mold on the subfloor, check the EPA's mold cleanup guidelines for proper handling. Small areas (under 10 square feet) can be cleaned with detergent solution. Larger areas may need professional remediation.
 
 ## Repair Options
 
@@ -104,7 +104,7 @@ This works well for damage near a wall. For damage in the middle of a large room
 
 ### Full Room Replacement
 
-If damage extends across a large area, or if the subfloor requires extensive work, replacing the entire room's flooring is often more practical and produces a better result.
+If damage extends across a large area, or if the subfloor requires extensive work, [replacing the entire room's flooring](/blog/laminate-flooring-replacement-cost-breakdown-real-numbers/) is often more practical and produces a better result.
 
 **Cost to replace a full room:**
 - Materials (laminate + underlayment): $1.50 to $4/sf
@@ -117,9 +117,9 @@ For a 200-square-foot room, that is $800 to $2,300.
 
 ### Switching to a Water-Resistant Product
 
-If moisture was the problem, consider whether laminate is the right replacement. Waterproof luxury vinyl plank (LVP) costs similarly to mid-range laminate and handles moisture infinitely better.
+If moisture was the problem, consider whether laminate is the right replacement. Waterproof [luxury vinyl plank (LVP)](/blog/lvp-flooring-installation-pricing-guide-for-homeowners/) costs similarly to mid-range laminate and handles moisture infinitely better.
 
-For rooms with known moisture risks — basements, kitchens, bathrooms, laundry rooms — LVP is the smarter choice. The [installation costs for vinyl flooring](/blog/install-vinyl-flooring-pricing-guide-for-homeowners/) are comparable, and you eliminate the risk of repeating the same moisture damage cycle.
+For rooms with known moisture risks — basements, kitchens, bathrooms, laundry rooms — LVP is the smarter choice. The installation costs for vinyl flooring are comparable, and you eliminate the risk of repeating the same moisture damage cycle.
 
 Some manufacturers now sell "waterproof laminate" with plastic or stone composite cores instead of fiberboard. These products cost $3 to $6 per square foot and offer genuine moisture resistance while maintaining the look and feel of traditional laminate. They are worth the premium for any room with moisture exposure.
 
@@ -128,7 +128,7 @@ Some manufacturers now sell "waterproof laminate" with plastic or stone composit
 ### During Installation
 
 - Always install a vapor barrier over concrete subfloors (6-mil poly or the underlayment product specified by the manufacturer)
-- Leave the required expansion gap (typically 1/4 to 3/8 inch) around all walls and fixed objects — a constrained floor buckles under even minor moisture expansion
+- Leave the required expansion gap (usually 1/4 to 3/8 inch) around all walls and fixed objects — a constrained floor buckles under even minor moisture expansion
 - Acclimate the laminate in the room for 48 hours before installation
 - Do not install laminate in rooms with floor drains, sump pits, or active moisture problems
 
@@ -145,7 +145,7 @@ Some manufacturers now sell "waterproof laminate" with plastic or stone composit
 - Maintain indoor relative humidity between 35% and 55% year-round
 - Use a dehumidifier in basements and poorly ventilated spaces
 - Ensure bathroom and kitchen exhaust fans vent to the outside, not into the attic or crawl space
-- Address any standing water or grading issues around the foundation that could create [basement moisture problems](/blog/install-vinyl-flooring-pricing-guide-for-homeowners/)
+- Address any standing water or grading issues around the foundation that could create basement moisture problems
 
 The [TCNA (Tile Council of North America)](https://www.tcnatile.com/) and various flooring industry groups publish moisture testing standards that apply to all flooring types. Following these standards — particularly moisture testing before installation — prevents the vast majority of moisture-related flooring failures.
 

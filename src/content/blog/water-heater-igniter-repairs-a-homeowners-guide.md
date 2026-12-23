@@ -1,6 +1,6 @@
 ---
-title: "Water Heater Igniter Repairs: A Homeowner's Guide"
-description: "A failed igniter causes 60% of water heater no-light calls. A piezo element costs $8–$20 and swaps in 30 minutes. Here's how to diagnose which part you need."
+title: "Water Heater Won't Light? Test the $8–$20 Igniter First"
+description: "When a gas water heater won't light, the igniter is the first suspect. A piezo element costs $8–$20 and swaps in 30 minutes. How to diagnose which part you need."
 author: daniel-ware
 category: plumbing-electrical
 tags:
@@ -21,7 +21,7 @@ faq:
 draft: false
 ---
 
-When your gas water heater will not light, the igniter is the first suspect — and in about 60% of cases, it is the actual culprit. A failed igniter means no hot water, and while the repair is often straightforward enough for a handy homeowner, understanding what is actually broken and what it takes to fix it saves you from unnecessary part purchases and potential safety mistakes.
+When your gas water heater will not light, the igniter is the first suspect — and in about 60% of cases, it is the actual culprit. A failed igniter means no hot water, and while the repair is often simple enough for a handy homeowner, understanding what is actually broken and what it takes to fix it saves you from unnecessary part purchases and potential safety mistakes.
 
 Replacing a water heater igniter yourself costs $15 to $50 for the part and takes 30 to 60 minutes. A professional service call runs $150 to $300 including the part. Either way, this is one of the cheaper water heater repairs compared to a full unit replacement at $800 to $2,000.
 
@@ -59,7 +59,7 @@ Before ordering parts, confirm that the igniter is actually the issue. Work thro
 - **No click, no spark:** The piezo element has failed, or the electronic ignition module has lost power. Check the wiring connections and the power source (some systems use batteries or a 120V outlet).
 - **Click but no spark visible:** The spark electrode may be cracked, corroded, or positioned too far from the pilot orifice. Inspect it visually.
 - **Spark but no ignition:** The gas is not reaching the pilot orifice. The pilot tube may be clogged (common in dusty environments), or the gas control valve may be faulty.
-- **Ignition followed by immediate flame-out:** This is typically a thermocouple or thermopile issue, not an igniter problem. The flame sensor is not detecting the pilot flame, so the gas valve closes as a safety measure.
+- **Ignition followed by immediate flame-out:** This is usually a thermocouple or thermopile issue, not an igniter problem. The flame sensor is not detecting the pilot flame, so the gas valve closes as a safety measure.
 
 **4. Test the thermocouple/thermopile.** If the pilot lights but goes out when you release the control knob, the thermocouple (on older units) or thermopile (on newer units) needs replacement. This is the most commonly misdiagnosed "igniter" problem. A thermocouple costs $10 to $25 and takes 15 minutes to replace.
 
@@ -73,7 +73,7 @@ This is the most common DIY igniter repair.
 2. Remove the burner access panel at the bottom of the heater.
 3. Locate the piezo igniter — it is a small wire running from the igniter button to a spark electrode near the pilot assembly.
 4. Disconnect the wire from the old electrode. On most models, it pulls straight off or has a small clip.
-5. Remove the old electrode — it is typically held by a single screw or a friction fit.
+5. Remove the old electrode — it is usually held by a single screw or a friction fit.
 6. Install the new electrode in the same position, ensuring the spark gap matches the original (usually 3/16 to 1/4 inch from the pilot orifice).
 7. Reconnect the wire. Replace the access panel.
 8. Open the gas supply, set the control to "pilot," hold the knob down, and press the igniter. You should see a spark and the pilot should light within 2 to 3 clicks.
@@ -97,7 +97,7 @@ HSI replacement requires slightly more care due to the fragility of the element.
 Igniter replacement is DIY-appropriate in many cases, but call a [licensed plumber or HVAC tech](/blog/plumbing-repair-diy-or-call-a-pro/) when:
 
 - You smell gas at any point during diagnosis or repair. Leave the area, do not flip any switches, and call your gas utility's emergency line.
-- The problem persists after replacing the igniter. The gas control valve itself may be faulty, and this is not a DIY-safe replacement on most models.
+- The problem persists after replacing the igniter. The [gas control valve](/blog/gas-valve-replacement-cost-breakdown-real-numbers/) itself may be faulty, and this is not a DIY-safe replacement on most models.
 - Your water heater uses a sealed combustion chamber that requires special tools to access the burner assembly.
 - You are not confident working around gas connections. This is not a judgment — it is a legitimate safety boundary.
 

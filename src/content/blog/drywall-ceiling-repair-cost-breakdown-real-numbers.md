@@ -75,7 +75,7 @@ If your ceiling has knockdown, orange peel, or popcorn texture, matching it on a
 
 - **Knockdown:** Spray thinned compound from a hopper gun, then flatten with a wide knife after a brief set time. The timing window is about 10 minutes — too soon and it smears, too late and it won't flatten.
 - **Orange peel:** Sprayed in a fine splatter pattern. Nozzle size, air pressure, distance, and compound consistency all have to match.
-- **Popcorn:** If your home was built before 1980, [test for asbestos](https://www.osha.gov/) before touching it. A test kit costs $25–$40.
+- **Popcorn:** If your home was built before 1980, test for asbestos before touching it. A test kit costs $25–$40.
 
 Many pros suggest retexturing the entire ceiling rather than spot-matching — the only way to guarantee uniformity. That adds $200–$800 for an average room.
 
@@ -108,10 +108,10 @@ If water caused the damage, the source fix is a separate line item. A pipe repai
 
 **Do demo and prep yourself, hire the finishing.** If you can cut out the damaged section and clean up the cavity, a [drywall contractor](/blog/drywall-repair-diy-or-call-a-pro/) can come in for just the taping, mudding, and texturing — cutting labor costs by 30–40%.
 
-**Bundle with other drywall work.** If you're already having [wall repairs done elsewhere](/blog/drywall-professional-repairs-a-homeowners-guide/) in the house, adding a ceiling patch costs far less than a standalone service call against that $200–$350 minimum.
+**Bundle with other drywall work.** If you're already having wall repairs done elsewhere in the house, adding a ceiling patch costs far less than a standalone service call against that $200–$350 minimum.
 
 ## When to Walk Away From DIY
 
-Hire a pro if the damage spans more than a few square feet, drywall is sagging away from joists, you suspect mold behind the panel, the ceiling has asbestos-containing texture, or the repair is in a high-visibility room where recessed lighting will expose every imperfection.
+Hire a pro if the damage spans more than a few square feet, drywall is sagging away from joists, you suspect [mold behind the panel](/blog/mold-damage-repairs-a-homeowners-guide/), the ceiling has asbestos-containing texture, or the repair is in a high-visibility room where recessed lighting will expose every imperfection.
 
 The [Consumer Product Safety Commission](https://www.cpsc.gov/) recommends eye protection and an N95 respirator for overhead drywall work — falling dust and compound are guaranteed, and drywall dust contains trace crystalline silica.

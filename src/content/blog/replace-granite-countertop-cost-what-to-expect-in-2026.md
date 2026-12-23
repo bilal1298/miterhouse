@@ -1,5 +1,5 @@
 ---
-title: "Replace Granite Countertop Cost: What to Expect in 2026"
+title: "Replacing Granite Countertops: $2,500–$8,000 With Removal"
 description: "Replacing granite countertops costs $2,500–$8,000 for most kitchens in 2026, including removal. Here's what drives the number and what hides under old slabs."
 author: daniel-ware
 category: kitchen-bath-remodeling
@@ -21,9 +21,9 @@ faq:
 draft: false
 ---
 
-Replacing an existing granite countertop costs between $2,500 and $8,000 for most kitchens in 2026, including removal of the old slab, new material, fabrication, and professional installation. The extra step of removing existing granite — which is heavier and more tightly bonded than laminate — adds $300 to $800 to what a fresh installation would cost.
+Replacing an existing granite countertop costs between $2,500 and $8,000 for most kitchens in 2026, including removal of the old slab, new material, fabrication, and professional installation. The extra step of [removing existing granite](/blog/countertop-removal-cost-what-to-expect-in-2026/) — which is heavier and more tightly bonded than laminate — adds $300 to $800 to what a fresh installation would cost.
 
-If your granite is cracked, badly stained, or just dated, replacement makes more sense than repair once the damage exceeds a single cosmetic chip. Here is a thorough look at what drives the cost and how to navigate the process without overspending.
+If your granite is cracked, badly stained, or just dated, replacement makes more sense than repair once the damage exceeds a single cosmetic chip. Here is a thorough look at what drives the cost and how to handle the process without overspending.
 
 ## Why Replace Rather Than Repair?
 
@@ -48,29 +48,29 @@ Replacement involves two phases that new installations skip: removal and potenti
 | Plumbing disconnect | $100–$250 |
 | Subtop repair or replacement | $75–$200 |
 
-Granite removal is tricky because the slabs are typically adhered with silicone to a plywood subtop and clipped to undermount sinks. A careful removal crew can sometimes preserve the sink, but plan to replace it — especially if it is an older model that may not fit new cutout dimensions.
+Granite removal is tricky because the slabs are usually adhered with silicone to a plywood subtop and clipped to undermount sinks. A careful removal crew can sometimes preserve the sink, but plan to replace it — especially if it is an older model that may not fit new cutout dimensions.
 
 ### Phase 2: New Installation Costs
 
-New granite runs the same rates as a first-time installation: $50 to $130 per square foot fully installed, depending on grade. But replacement projects have two unique cost factors.
+New granite runs the same rates as a [first-time installation](/blog/granite-countertop-installation-pricing-guide-for-homeowners/): $50 to $130 per square foot fully installed, depending on grade. But replacement projects have two unique cost factors.
 
-First, if your cabinets have suffered any water damage, sagging, or structural fatigue under the old granite, they need repair before the new stone goes on. I have seen cabinet repair add $200 to $500 to replacement projects — it is not glamorous spending, but skipping it means your new countertop sits on a compromised base.
+First, if your cabinets have suffered any water damage, sagging, or structural fatigue under the old granite, they need repair before the new stone goes on. Cabinet repair can add $200 to $500 to replacement projects — it is not glamorous spending, but skipping it means your new countertop sits on a compromised base.
 
-Second, your backsplash will almost certainly need attention. Granite countertops are typically installed tight against the backsplash with caulk, and removing the countertop damages the bottom row of tile or the drywall behind it. Budget $200 to $800 for backsplash repairs, or use this as an opportunity to upgrade the backsplash entirely.
+Second, your backsplash will almost certainly need attention. Granite countertops are usually installed tight against the backsplash with caulk, and removing the countertop damages the bottom row of tile or the drywall behind it. Budget $200 to $800 for backsplash repairs, or use this as an opportunity to upgrade the backsplash entirely.
 
 ## Replacement Material Options
 
 You are not limited to granite-for-granite. Many homeowners replacing dated granite switch materials entirely.
 
-**Granite to granite:** Straightforward swap. Your fabricator can often reuse the same template dimensions if you are keeping the same sink and layout. Cost stays in the $50 to $130 per square foot range.
+**Granite to granite:** Simple swap. Your fabricator can often reuse the same template dimensions if you are keeping the same sink and layout. Cost stays in the $50 to $130 per square foot range.
 
-**Granite to quartz:** A popular upgrade path. Quartz runs $55 to $150 per square foot installed, never needs sealing, and offers more consistent coloring. The trade-off is that quartz cannot handle direct heat from pots — you need trivets.
+**Granite to quartz:** A [popular upgrade path](/blog/quartz-countertop-vs-granite-pricing-guide-for-homeowners/). Quartz runs $55 to $150 per square foot installed, never needs sealing, and offers more consistent coloring. The trade-off is that quartz cannot handle direct heat from pots — you need trivets.
 
 **Granite to quartzite:** Natural stone with quartz-like durability. Runs $70 to $200 per square foot installed. It is harder than granite and resists etching better than marble, making it a strong option for heavy-use kitchens.
 
 **Granite to butcher block:** A dramatic aesthetic change. Costs $40 to $80 per square foot installed. Works best on islands or supplementary counter sections rather than full-kitchen coverage because of maintenance requirements.
 
-If your replacement is part of a [broader kitchen renovation](/blog/home-additions-and-renovations-what-homeowners-should-know/), coordinate the countertop timeline with cabinet and flooring work. Countertops should go in after cabinets are set and leveled but before the final backsplash installation.
+If your replacement is part of a [broader kitchen renovation](/blog/kitchen-remodel-services-a-practical-guide/), coordinate the countertop timeline with cabinet and flooring work. Countertops should go in after cabinets are set and leveled but before the final backsplash installation.
 
 ## The Removal Process: What Actually Happens
 
@@ -102,7 +102,7 @@ You can reduce replacement costs by reusing components that are still in good co
 
 ## Timing and Planning
 
-The total timeline from decision to finished replacement is typically 3 to 5 weeks:
+The total timeline from decision to finished replacement is usually 3 to 5 weeks:
 
 - **Week 1:** Get quotes, visit slab yards, select material
 - **Week 2:** Templating visit (after you have chosen your fabricator)

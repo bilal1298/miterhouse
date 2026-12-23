@@ -1,5 +1,5 @@
 ---
-title: "The Real Deal on Why is Water Heater Making Noise"
+title: "Why Is My Water Heater Making Noise? Every Sound Decoded"
 description: "Popping and rumbling mean sediment — a free 15-minute tank flush usually fixes it. Screeching points to a closed valve. Here's how to read every water heater noise."
 author: daniel-ware
 category: plumbing-electrical
@@ -48,7 +48,7 @@ A deep rumble during heating cycles is closely related to popping --- it is sedi
 
 ## Screeching, Screaming, or High-Pitched Whining
 
-A high-pitched noise, especially one that occurs when a hot water tap is opened somewhere in the house, typically points to a restricted valve.
+A high-pitched noise, especially one that occurs when a hot water tap is opened somewhere in the house, usually points to a restricted valve.
 
 The most common culprit is the inlet valve on top of the water heater not being fully open. When a valve is partially closed, water forces through the narrow gap at high velocity, creating that screech. Think of it like partially covering a garden hose nozzle with your thumb.
 
@@ -82,7 +82,7 @@ A hissing sound from a gas water heater during heating is often normal --- it is
 
 - A small leak at a fitting, dripping onto the burner
 - A crack in the tank itself
-- A failing [T&P valve](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/) slowly releasing steam
+- A failing T&P valve slowly releasing steam
 
 **The fix:** For condensation hissing, nothing needs to be done. For persistent hissing, inspect every connection and the tank surface for moisture. If you find a leak at a fitting, tightening or replacing the fitting may solve it. If the tank itself is leaking, replacement is the only option.
 

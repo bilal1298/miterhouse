@@ -39,7 +39,7 @@ Collection bags ($2–$5 each, with a typical attic filling 15–30 bags), trans
 
 This creates the widest gap between quotes:
 - **Contamination treatment:** $300–$1,000 for sanitization after animal infestation
-- **Mold remediation:** $500–$2,000 depending on extent
+- **Mold remediation:** $500–$2,000 depending on extent (see [how mold damage repairs work](/blog/mold-damage-repairs-a-homeowners-guide/))
 - **Asbestos abatement:** Multiplies the entire project cost 3–10×
 - **Pest exclusion:** $200–$800 to seal animal entry points
 
@@ -104,7 +104,7 @@ Even when hiring for the removal itself, you save money by:
 - Clearing stored items from the attic before the crew arrives
 - Removing your own attic hatch cover or pull-down stair trim
 - Doing air sealing yourself after removal and before new insulation
-- Installing soffit baffles yourself ($1–$3 each, straightforward work)
+- Installing soffit baffles yourself ($1–$3 each, simple work)
 
 ### Hire Insulation Specialists
 
@@ -130,7 +130,7 @@ Watch for:
 - Condensation on rafters during cold weather
 - Musty smell in the attic
 
-Fix the source first. Redirect bathroom exhaust fans outdoors (not into the attic), improve soffit and ridge ventilation, and repair roof leaks. Removing insulation from a wet attic without fixing the moisture problem means the replacement insulation fails the same way.
+Fix the source first. Redirect bathroom exhaust fans outdoors (not into the attic), improve soffit and ridge ventilation, and repair roof leaks — [tracing water damage in the attic](/blog/water-damage-in-attic-a-diyers-honest-take/) back to its source comes first. Removing insulation from a wet attic without fixing the moisture problem means the replacement insulation fails the same way.
 
 ## After Removal: Don't Waste the Empty Attic
 
@@ -141,7 +141,7 @@ An exposed attic floor is a rare opportunity. Before new insulation goes in:
 3. Have an electrician inspect visible wiring
 4. Seal pest entry points
 5. Install soffit baffles at every rafter bay along the eaves
-6. Then — and only then — install new insulation to the recommended R-value
+6. Then — and only then — install [new attic insulation](/blog/attic-insulation-cost-what-to-expect-in-2026/) to the recommended R-value
 
 The [Department of Energy's insulation guide](https://www.energy.gov/energysaver/insulation) provides R-value targets by climate zone. Blown cellulose remains the best value for most attic floor applications in 2026.
 

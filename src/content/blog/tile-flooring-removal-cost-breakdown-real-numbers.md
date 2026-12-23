@@ -1,5 +1,5 @@
 ---
-title: "Tile Flooring Removal Cost Breakdown: Real Numbers"
+title: "Tile Floor Removal: $2–$6/SF, and Disposal Is the Catch"
 description: "Tile flooring removal costs $2–$6 per sq ft professionally, or $200–$600 DIY for a 200-sq-ft room. Disposal and thinset grinding are the costs most guides skip."
 author: daniel-ware
 category: flooring-tile
@@ -29,7 +29,7 @@ The cost spread depends on the type of tile, what it is bonded to, whether you n
 
 ### Tile Type Matters
 
-**Ceramic tile on thinset over concrete** is the most common and the easiest to remove. The tiles typically break away in pieces with a floor scraper or demolition hammer, and the remaining thinset can be ground off the concrete. This is the low end of the cost range.
+**Ceramic tile on thinset over concrete** is the most common and the easiest to remove. The tiles usually break away in pieces with a floor scraper or demolition hammer, and the remaining thinset can be ground off the concrete. This is the low end of the cost range.
 
 **Porcelain tile** is denser and harder than ceramic. It bonds more aggressively to thinset and takes longer to remove. Expect labor costs at the higher end of the range.
 
@@ -114,7 +114,7 @@ Hire a professional when:
 - You need the subfloor preserved in perfect condition for the next installation
 - Access is difficult (second floors with narrow stairways, finished basements with low ceilings)
 
-For flooring projects that follow removal, check our [ceramic flooring installation pricing guide](/blog/ceramic-flooring-installation-cost-what-to-expect-in-2026/) and our [laminate hardwood flooring cost guide](/blog/laminate-flooring-installation-cost-breakdown-real-numbers/) to plan the next phase.
+For flooring projects that follow removal, check the [ceramic flooring installation pricing guide](/blog/ceramic-flooring-installation-cost-what-to-expect-in-2026/) and the [laminate hardwood flooring cost guide](/blog/laminate-flooring-installation-cost-breakdown-real-numbers/) to plan the next phase.
 
 ## Timeline Expectations
 
@@ -125,7 +125,7 @@ For flooring projects that follow removal, check our [ceramic flooring installat
 - Total: 1 to 2 full days
 
 **Professional removal of 200 square feet:**
-- Typically completed in 4 to 6 hours by a two-person crew
+- Usually completed in 4 to 6 hours by a two-person crew
 
 **Mud bed removal** adds 50% to 100% more time regardless of who does the work.
 
@@ -139,7 +139,7 @@ For flooring projects that follow removal, check our [ceramic flooring installat
 
 **Check for rebates.** Some areas offer reduced disposal rates for construction debris that can be recycled. Concrete and unglazed ceramic tiles are recyclable at some facilities.
 
-For insights on how tile inspections factor into broader roof maintenance, our [roof tile inspection guide](/blog/roof-tile-inspection-honest-advice-for-your-home/) walks through a similar assessment process for a different part of the house.
+For removing a different floor type, the [vinyl floor removal guide](/blog/vinyl-flooring-removal-pricing-guide-for-homeowners/) walks through a similar assessment process.
 
 ## What Comes After Removal
 

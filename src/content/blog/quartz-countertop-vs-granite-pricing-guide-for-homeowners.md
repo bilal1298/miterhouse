@@ -1,5 +1,5 @@
 ---
-title: "Quartz Countertop vs Granite Pricing Guide for Homeowners"
+title: "Quartz vs. Granite: The Prices Overlap. Here's What Doesn't"
 description: "Granite runs $50–$120/sq ft installed; quartz runs $55–$150. The prices overlap — so the real decision is heat tolerance, maintenance, and how you use your kitchen."
 author: daniel-ware
 category: kitchen-bath-remodeling
@@ -42,17 +42,17 @@ At the entry level, granite is about 10 percent cheaper than quartz. At the prem
 
 ### Granite Pricing Explained
 
-Granite is a natural stone, quarried in slabs. The price is driven by:
+Granite is a [natural stone, quarried in slabs](/blog/granite-countertop-installation-pricing-guide-for-homeowners/). The price is driven by:
 
 **Color rarity.** Granite is graded into levels (sometimes 1 through 5, sometimes labeled by origin). Level 1 includes abundant colors like Uba Tuba (dark green-black), Caledonia (gray speckled), and New Venetian Gold (warm tan). Level 3+ includes rare colors, dramatic veining, and exotic origins. The stone itself has identical physical properties across levels — you are paying for aesthetics, not performance.
 
 **Slab thickness.** Standard is 3cm (about 1.25 inches). Thinner slabs (2cm) cost 15 to 20 percent less but require plywood substrate backing and are less durable.
 
-**Origin.** Brazilian and Indian granites are generally less expensive than Italian or African varieties. Shipping distance affects the price.
+**Origin.** Brazilian and Indian granites are usually less expensive than Italian or African varieties. Shipping distance affects the price.
 
 ### Quartz Pricing Explained
 
-Quartz (the countertop product) is an engineered material — roughly 90 percent ground natural quartz bound with polymer resins and pigments. The price is driven by:
+[Quartz (the countertop product)](/blog/quartz-countertop-installation-pricing-guide-for-homeowners/) is an engineered material — roughly 90 percent ground natural quartz bound with polymer resins and pigments. The price is driven by:
 
 **Brand.** Cambria (made in the US) and Caesarstone (Israel) command premium prices. MSI and Viatera offer competitive products at lower price points. The brand premium is partly quality, partly marketing — compare specific products rather than just brand names.
 
@@ -106,7 +106,7 @@ This is where the decision usually gets made.
 
 ## Total Cost of Ownership Over 15 Years
 
-Cost is not just the installation price. Factor in maintenance and potential replacement.
+Cost is not just the installation price. Factor in maintenance and [potential replacement](/blog/replace-granite-countertop-cost-what-to-expect-in-2026/).
 
 | Cost Factor | Granite | Quartz |
 |---|---|---|
@@ -143,4 +143,4 @@ If you are renovating specifically for sale, choose the material and color that 
 - You plan to stay in the home 5+ years.
 - You want a durable, attractive surface that holds up to daily use.
 
-For a broader comparison including other materials, see our [countertop pricing guide](/blog/countertop-pricing-guide-for-homeowners/) and [how much countertops really cost](/blog/countertop-pricing-guide-for-homeowners/). If you need help budgeting the full project including removal and installation, our [countertop cost calculator](/blog/countertop-pricing-guide-for-homeowners/) breaks down every line item, and our [countertop removal guide](/blog/countertop-removal-cost-what-to-expect-in-2026/) covers the first step.
+For a broader comparison including other materials, see the [countertop pricing guide](/blog/countertop-pricing-guide-for-homeowners/) and how much countertops really cost. If you need help budgeting the full project including removal and installation, the countertop cost calculator breaks down every line item, and the [countertop removal guide](/blog/countertop-removal-cost-what-to-expect-in-2026/) covers the first step.

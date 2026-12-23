@@ -55,7 +55,7 @@ Day 2 is rough work — any subfloor repairs, rough plumbing if needed, rough el
 
 Once your rough inspection passes, cement board goes up. In a wet area — shower walls, tub surround — you're not taping and mudding drywall. You're installing fiber cement board (or a sheet membrane system like Schluter Kerdi) and sealing every seam. This is the waterproofing layer that keeps your framing dry for the next twenty years.
 
-This phase takes one day with a contractor, possibly two if you're DIYing and still learning the Kerdi system. Don't rush it. A pinhole failure in your waterproofing membrane means water behind your tile, and that means mold, rot, and doing this whole project again in five years. Get the seams, the corners, and the penetrations right.
+This phase takes one day with a contractor, possibly two if you're DIYing and still learning the Kerdi system. Don't rush it. A pinhole failure in your waterproofing membrane means [water behind your tile](/blog/the-real-deal-on-water-damage-in-bathroom-walls/), and that means mold, rot, and doing this whole project again in five years. Get the seams, the corners, and the penetrations right.
 
 ## Days 4–6: Floor Tile
 

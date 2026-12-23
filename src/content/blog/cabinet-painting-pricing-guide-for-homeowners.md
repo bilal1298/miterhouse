@@ -37,7 +37,7 @@ Per-piece pricing runs $50–$100 per door or drawer front. Pantry doors cost mo
 
 ### Cabinet Condition
 
-Smooth, intact finishes are straightforward. Peeling veneer, grease buildup, or previous bad paint jobs add $500–$1,500 for extra prep: stripping old paint, repairing veneer delamination, filling gouges, and re-profiling damaged door details.
+Smooth, intact finishes are easy. Peeling veneer, grease buildup, or previous bad paint jobs add $500–$1,500 for extra prep: stripping old paint, [repairing veneer delamination](/blog/the-real-deal-on-water-damaged-cabinets/), filling gouges, and re-profiling damaged door details.
 
 ### Paint Quality
 
@@ -49,7 +49,7 @@ Smooth, intact finishes are straightforward. Peeling veneer, grease buildup, or 
 
 ### Regional Variation
 
-Major metros (NYC, LA, SF, Chicago): 20–40% above national average. Mid-size cities and suburbs: roughly average. Rural areas: 10–20% below average but fewer specialists. Materials cost the same everywhere — labor drives the gap.
+Major metros (NYC, LA, SF, Chicago): 20–40% above national average. Mid-size cities and suburbs: roughly average. Rural areas: 10–20% below average but fewer specialists. Materials cost the same everywhere — [labor drives the gap](/blog/labor-painting-cost-breakdown-real-numbers/).
 
 ## DIY vs. Professional vs. Hybrid
 
@@ -113,7 +113,7 @@ During the project, your kitchen is functional but unpleasant — no doors on ca
 
 ## Bathroom Cabinets
 
-Bathroom vanities are simpler — 2–6 doors and 2–4 drawers. But moisture adds a wrinkle:
+[Bathroom vanities](/blog/bathroom-vanity-installation-cost/) are simpler — 2–6 doors and 2–4 drawers. But moisture adds a wrinkle:
 
 - Use moisture-resistant primer
 - Semi-gloss or high-gloss finish (better moisture resistance than satin)

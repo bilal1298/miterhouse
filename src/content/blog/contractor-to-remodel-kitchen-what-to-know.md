@@ -99,7 +99,7 @@ Never pay ahead of progress. If a contractor asks for the next draw before the c
 
 The number-one cause of schedule overruns on kitchen remodels is homeowners who haven't made decisions. Not bad contractors. Homeowners who change the tile selection after demolition is done, or pick a countertop material after the cabinet install is underway, or add a window after rough electrical is roughed in.
 
-Finalize every selection before demo day: cabinet door style, finish, and hardware; countertop material and edge profile; backsplash tile; flooring; lighting fixtures; faucet. If you're not sure about something, decide quickly — delay costs money in two directions, your contractor's time and their subcontractors' rescheduling fees.
+Finalize every selection before demo day: cabinet door style, finish, and hardware; countertop material ([quartz or granite](/blog/quartz-countertop-vs-granite-pricing-guide-for-homeowners/)) and edge profile; backsplash tile; flooring; lighting fixtures; faucet. If you're not sure about something, decide quickly — delay costs money in two directions, your contractor's time and their subcontractors' rescheduling fees.
 
 Set a weekly walkthrough with your contractor. Thirty minutes, same time each week, review progress against the schedule and surface any issues before they compound. Document everything with photos. Communicate through one channel — email creates the best paper trail — and go through the GC for everything. Giving instructions directly to subcontractors undermines the GC's authority and creates contradictory direction on the job site.
 
@@ -124,7 +124,7 @@ You can save $1,500–$3,500 by handling a few tasks yourself without touching a
 
 **Hardware installation.** Cabinet pulls, knobs, and outlet/switch covers after everything's installed.
 
-**Appliance shopping.** Buying appliances directly through a retailer instead of through the contractor typically saves 10–15%. Coordinate delivery to align with the installation week so you're not storing a refrigerator in the garage for three weeks.
+**Appliance shopping.** Buying appliances directly through a retailer instead of through the contractor usually saves 10–15%. Coordinate delivery to align with the installation week so you're not storing a refrigerator in the garage for three weeks.
 
 Do not DIY plumbing, electrical, gas connections, or anything structural. Our guide on [when to call a plumber vs. DIY](/blog/when-to-call-a-plumber-vs-diy/) draws that line clearly if you're uncertain where it falls.
 

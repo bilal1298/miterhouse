@@ -140,6 +140,6 @@ For a standard 30-square-foot kitchen countertop with a single sink cutout and e
 
 Add 10 to 15% as a contingency. Unexpected issues with leveling, plumbing, or substructure repairs pop up more often than you'd think, and having the buffer prevents project delays while you scramble for additional funds.
 
-For comparison with other countertop materials, our [Formica countertop guide](/blog/formica-countertop-installation-pricing-guide-for-homeowners/) and [butcher block countertop guide](/blog/butcher-block-countertop-installation-pricing-guide-for/) cover the budget and mid-range alternatives.
+For comparison with other countertop materials, the [Formica countertop guide](/blog/formica-countertop-installation-pricing-guide-for-homeowners/) and [butcher block countertop guide](/blog/butcher-block-countertop-installation-pricing-guide-for/) cover the budget and mid-range alternatives.
 
 Granite countertops are a sound investment for most kitchens — they look great, last decades, and hold value well at resale. The key is picking the right grade for your situation, vetting your fabricator carefully, and budgeting for the full scope of work rather than just the stone price.

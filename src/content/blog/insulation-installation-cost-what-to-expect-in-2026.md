@@ -1,6 +1,6 @@
 ---
-title: "Insulation Installation Cost: What to Expect in 2026"
-description: "Considering insulation installation cost? Here's what it actually takes — costs, permits, and the decisions that matter most."
+title: "Insulation Installation Costs in 2026, Type by Type"
+description: "Insulation runs $1,500–$5,000 for a typical attic and $3,000–$12,000 for a whole house in 2026. Prices by type, what changed this year, and how to get a fair quote."
 author: daniel-ware
 category: basement-attic
 tags:
@@ -33,14 +33,14 @@ Material costs have remained relatively stable, but labor rates have climbed in 
 ### Blown-In Cellulose
 **$1.00 to $2.50 per square foot installed**
 
-Still the best value for attic insulation projects. Cellulose prices have held steady because the raw material (recycled paper) remains abundant. Labor is the variable — in hot markets like the Pacific Northwest and Mountain West, rates are at the top of the range. In the Southeast and Midwest, you are closer to the bottom.
+Still the best value for [attic insulation projects](/blog/attic-insulation-cost-what-to-expect-in-2026/). Cellulose prices have held steady because the raw material (recycled paper) remains abundant. Labor is the variable — in hot markets like the Pacific Northwest and Mountain West, rates are at the top of the range. In the Southeast and Midwest, you are closer to the bottom.
 
 For a 1,200-square-foot attic targeting R-49: $1,200 to $3,000 installed.
 
 ### Blown-In Fiberglass
 **$1.25 to $3.00 per square foot installed**
 
-A slight premium over cellulose. Fiberglass manufacturers have kept prices competitive, and the lighter weight makes installation slightly faster in some configurations.
+A [slight premium over cellulose](/blog/blown-in-insulation-per-square-foot-cost-what-to-expect-in-2026/). Fiberglass manufacturers have kept prices competitive, and the lighter weight makes installation slightly faster in some configurations.
 
 For a 1,200-square-foot attic targeting R-49: $1,500 to $3,600 installed.
 
@@ -79,7 +79,7 @@ High-efficiency home rebate programs (part of the same federal legislation) prov
 Several states have adopted more stringent insulation requirements for 2026, increasing the minimum R-values for new construction and major renovations. This does not directly affect voluntary upgrades to existing homes, but it sets the market expectation for what constitutes adequate insulation.
 
 ### Material Availability
-Supply chain issues that affected spray foam availability in 2022-2024 have largely resolved. All insulation types are readily available with normal lead times. Blown-in cellulose and fiberglass are typically in stock at major retailers. Spray foam contractors maintain their own supply chains and can usually schedule within 2 to 4 weeks.
+Supply chain issues that affected spray foam availability in 2022-2024 have largely resolved. All insulation types are readily available with normal lead times. Blown-in cellulose and fiberglass are usually in stock at major retailers. Spray foam contractors maintain their own supply chains and can usually schedule within 2 to 4 weeks.
 
 ## Getting the Best Price in 2026
 
@@ -87,7 +87,7 @@ Supply chain issues that affected spray foam availability in 2022-2024 have larg
 Insulation contractors are busiest in fall (before heating season) and spring (before cooling season). Schedule your project for the off-season — late winter or early summer — for better availability and sometimes lower pricing. The savings can be 10% to 15% compared to peak-season rates.
 
 ### Bundle Air Sealing
-Air sealing before insulating maximizes the energy savings from your investment. Many contractors offer a discounted rate when air sealing and insulation are combined in one project. As a standalone service, air sealing typically costs $500 to $1,500. Bundled with insulation, it may add only $300 to $800.
+Air sealing before insulating maximizes the energy savings from your investment. Many contractors offer a discounted rate when air sealing and insulation are combined in one project. As a standalone service, air sealing costs $500 to $1,500. Bundled with insulation, it may add only $300 to $800.
 
 ### Get an Energy Audit First
 A professional energy audit ($200 to $500, often rebated by utilities) tells you exactly where your home is losing energy and what improvements will have the biggest impact. This prevents over-insulating areas that are already adequate while under-insulating the real problem spots.
@@ -99,11 +99,11 @@ Some rebate programs require pre-approval before work begins. File your applicat
 
 ## Choosing a Contractor in the Current Market
 
-The insulation contractor market in 2026 has stabilized after the surge of demand driven by federal incentive programs. Here is how to navigate it.
+The insulation contractor market in 2026 has stabilized after the surge of demand driven by federal incentive programs. Here is how to hire well in it.
 
 **Verify credentials for incentive compliance.** If you are claiming tax credits or rebates, the contractor may need specific certifications. Some programs require BPI (Building Performance Institute) certification. Others require that the installation meets ENERGY STAR specifications. Confirm this before hiring.
 
-**Ask about their schedule.** Good insulation contractors are typically booking 2 to 6 weeks out. A contractor who can start tomorrow either has availability gaps (which may indicate quality issues) or is just entering the market.
+**Ask about their schedule.** Good insulation contractors are usually booking 2 to 6 weeks out. A contractor who can start tomorrow either has availability gaps (which may indicate quality issues) or is just entering the market.
 
 **Request a detailed scope of work.** The proposal should specify: insulation type and manufacturer, target R-value, areas to be insulated, whether air sealing is included, what preparation is included (moving stored items in the attic, for instance), and post-installation cleanup.
 
@@ -122,4 +122,4 @@ The [Energy Star program](https://www.energystar.gov/) provides a directory of c
 
 Professional timelines assume the prep work (clearing the attic, protecting the home) has been done. Add 2 to 4 hours for setup and cleanup.
 
-For homeowners planning insulation as part of a larger project, our [basement finishing guide](/blog/the-real-deal-on-finishing-basement/) integrates insulation into the full renovation scope, and the [basement finishing costs overview](/blog/cost-to-finish-a-basement/) breaks down how insulation fits into the total budget.
+For homeowners planning insulation as part of a larger project, the [basement finishing guide](/blog/the-real-deal-on-finishing-basement/) integrates insulation into the full renovation scope, and the [basement finishing costs overview](/blog/cost-to-finish-a-basement/) breaks down how insulation fits into the total budget.

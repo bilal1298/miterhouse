@@ -1,5 +1,5 @@
 ---
-title: "Poured Concrete Walls Pricing Guide for Homeowners"
+title: "Poured Concrete Walls Cost $12–$25/SF. Worth It Over Block?"
 description: "Poured concrete foundation walls cost $12–$25 per square foot installed — 20–30% more than block. Here's what you get for the premium and when it's worth it."
 author: daniel-ware
 category: painting-walls
@@ -51,7 +51,7 @@ Poured concrete retaining walls cost more per linear foot than foundation walls 
 - **Medium retaining wall (4–6 feet tall):** $100–$200 per linear foot
 - **Tall retaining wall (6–10 feet tall):** $200–$500+ per linear foot
 
-Walls over 4 feet tall typically require engineering and permits in most jurisdictions. A structural engineer's design fee runs $500–$2,000 depending on complexity.
+Walls over 4 feet tall require engineering and permits in most jurisdictions. A structural engineer's design fee runs $500–$2,000 depending on complexity.
 
 ### Above-Grade Concrete Walls
 
@@ -97,13 +97,13 @@ A typical 8-foot, 8-inch-thick wall uses approximately 0.20 cubic yards of concr
 
 ### Formwork
 
-Formwork is the largest single variable in poured concrete wall pricing. Contractors with their own aluminum or steel form systems have lower per-job costs than those renting forms. Form rental runs $0.50–$1.50 per square foot of wall per day, and the forms are typically in use for 2–3 days (setup, pour, strip).
+Formwork is the largest single variable in poured concrete wall pricing. Contractors with their own aluminum or steel form systems have lower per-job costs than those renting forms. Form rental runs $0.50–$1.50 per square foot of wall per day, and the forms are usually in use for 2–3 days (setup, pour, strip).
 
 Specialty form requirements — curved walls, tall walls, or architectural form liners — increase both rental and labor costs significantly.
 
 ### Rebar and Reinforcement
 
-Standard residential foundation walls require horizontal and vertical rebar, typically #4 or #5 bars at 12–24 inch spacing. Heavily loaded walls, tall walls, or seismically active areas require more reinforcement per engineering design.
+Standard residential foundation walls require horizontal and vertical rebar, usually #4 or #5 bars at 12–24 inch spacing. Heavily loaded walls, tall walls, or seismically active areas require more reinforcement per engineering design.
 
 Rebar material costs $0.70–$1.20 per pound installed. A typical foundation wall uses 1–2 pounds of rebar per square foot of wall area. Fiber-reinforced concrete (synthetic or steel fibers mixed into the concrete) is used as supplemental reinforcement in some applications — it adds $2–$5 per cubic yard.
 
@@ -111,7 +111,7 @@ Rebar material costs $0.70–$1.20 per pound installed. A typical foundation wal
 
 Understanding the timeline helps you plan around the disruption and coordinate with other trades.
 
-**Day 1: Footing pour.** The concrete footing is poured into trenches at the base of the wall location. Footings are typically 20–24 inches wide and 8–12 inches deep for standard residential construction. Keyways (grooves) or rebar dowels are placed in the top of the footing to lock the wall to it.
+**Day 1: Footing pour.** The [concrete footing](/blog/concrete-foundation-installation-guide-diy-or-hire-out/) is poured into trenches at the base of the wall location. Footings are usually 20–24 inches wide and 8–12 inches deep for standard residential construction. Keyways (grooves) or rebar dowels are placed in the top of the footing to lock the wall to it.
 
 **Days 2–3: Footing cure.** The footing needs to reach sufficient strength before wall forms go up. In warm weather, this is 24–48 hours minimum. Cold weather extends this.
 
@@ -147,7 +147,7 @@ Poured concrete walls are durable, but not immune to issues:
 
 **Honeycombing:** Voids in the concrete surface caused by poor consolidation during the pour. Cosmetic repair with patching mortar: $5–$15/sq ft. If structural, may require engineering evaluation.
 
-For related structural and repair guides, see our [outdoor painting cost breakdown](/blog/exterior-house-painting-pricing-guide-for-homeowners/) and [labor painting cost breakdown](/blog/labor-painting-cost-breakdown-real-numbers/) for more project pricing context.
+For related structural and repair guides, see our [foundation underpinning guide](/blog/underpinning-foundation-repairs-a-homeowners-guide/) and [waterproofing services guide](/blog/water-proofing-services-a-diyers-honest-take/) for more project pricing context.
 
 ## The Bottom Line
 

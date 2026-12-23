@@ -52,7 +52,7 @@ The solution is always the same first step, regardless of the emergency type.
 
 **Can it wait until morning?** Once the water is off, yes. The pipe isn't going anywhere. But start drying the area immediately — mold begins growing in 24–48 hours.
 
-**Repair cost:** $150–$500 for an accessible burst pipe. Add $500–$2,000 if it's behind a wall or under a slab.
+**Repair cost:** $150–$500 for an [accessible burst pipe](/blog/plumbing-burst-pipe-repair-diy-or-call-a-pro/). Add $500–$2,000 if it's behind a wall or under a slab.
 
 ### Sewage Backup
 
@@ -77,7 +77,7 @@ The solution is always the same first step, regardless of the emergency type.
 2. Shut off the cold water inlet valve at the top of the heater
 3. If the tank is actively flooding, connect a hose to the drain valve at the bottom and route it outside or to a floor drain
 
-**Can it wait until morning?** Once you've stopped the leak and killed the fuel, yes. You'll just be without hot water. See our guide on [water heater installation](/blog/installing-tank-water-heater-what-to-know-first/) for replacement options.
+**Can it wait until morning?** Once you've stopped the leak and killed the fuel, yes. You'll just be without hot water. See the guide on [water heater installation](/blog/installing-tank-water-heater-what-to-know-first/) for replacement options.
 
 **Repair cost:** $150–$400 for valve or element repairs. $800–$2,500 for full replacement with installation.
 
@@ -148,6 +148,6 @@ Once the immediate crisis is handled, document everything for insurance. Photos 
 
 Contact your homeowner's insurance within 24 hours if there's significant water damage. Most policies cover sudden and accidental water damage from burst pipes but don't cover gradual leaks or sewer backups unless you have specific endorsements.
 
-For any emergency involving your home's [water supply lines](/blog/plumbing-pipe-repair-diy-or-call-a-pro/) or work that must comply with [building codes](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/), verify the permanent repair is done to code. Emergency patches are temporary. Schedule a proper repair and, if needed, get the permits and inspections.
+For any emergency involving your home's water supply lines or work that must comply with [building codes](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/), verify the permanent repair is done to code. Emergency patches are temporary. Schedule a proper repair and, if needed, get the permits and inspections.
 
 The best emergency plan is one you never use. But when that pipe does burst at 2 a.m., you'll be glad you knew exactly where the shutoff was and had the right supplies within reach.

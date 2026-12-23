@@ -78,7 +78,7 @@ These maintenance tasks keep your heat pump running efficiently and catch proble
 
 **Keep the outdoor unit clear.** Maintain at least 2 feet of clearance around the condenser. Trim bushes, remove leaves and debris, and clean the fins annually with a garden hose.
 
-**Check the condensate drain.** Heat pumps produce condensation. The drain line can clog with algae, causing water to back up. Pouring a cup of white vinegar into the drain access every few months prevents this.
+**Check the condensate drain.** Heat pumps produce condensation. The drain line can clog with algae, causing [water to back up](/blog/the-real-deal-on-water-leaking-from-ac-vent-in-ceiling/). Pouring a cup of white vinegar into the drain access every few months prevents this.
 
 **Listen and observe.** Pay attention to how your system sounds and performs when it's working correctly. Changes in sound, cycling patterns, or temperature output are early warnings.
 
@@ -108,13 +108,13 @@ Most HVAC companies offer maintenance plans that include one or two visits per y
 - Safety control testing
 - Drain line clearing
 
-Is it worth it? In most cases, yes. A maintained heat pump lasts 15 to 20 years. A neglected one may fail in 8 to 12. The annual cost of maintenance is a fraction of early replacement.
+Is it worth it? Usually, yes. A maintained heat pump lasts 15 to 20 years. A neglected one may fail in 8 to 12. The annual cost of maintenance is a fraction of early replacement.
 
 ## Repair vs. Replace: The Decision Framework
 
 The general rule: if a repair costs more than half the price of a new system and your unit is over 10 years old, replacement is the better investment. New heat pumps are significantly more efficient than models from even 10 years ago, and the energy savings offset part of the replacement cost.
 
-Current replacement costs for a complete heat pump system (equipment plus installation) range from $4,500 to $9,000 for a standard residential system. High-efficiency or variable-speed models can run $8,000 to $15,000.
+Current [replacement costs](/blog/ac-condenser-installation-cost-breakdown-real-numbers/) for a complete heat pump system (equipment plus installation) range from $4,500 to $9,000 for a standard residential system. High-efficiency or variable-speed models can run $8,000 to $15,000.
 
 Federal tax credits and utility rebates can reduce the effective cost of a new high-efficiency heat pump by $2,000 to $8,000 depending on your location and the system you choose.
 
@@ -122,6 +122,6 @@ Federal tax credits and utility rebates can reduce the effective cost of a new h
 
 A malfunctioning heat pump can cause secondary damage if ignored. Refrigerant leaks can lead to frozen coils, which thaw and create [water damage](/blog/preventing-water-damage-a-practical-guide/). A failed condensate drain can flood areas around the air handler. Ice buildup on outdoor units in winter can damage the coils and surrounding structures.
 
-If you discover water damage from a heat pump failure, act quickly. Our [preventing water damage guide](/blog/preventing-water-damage-a-practical-guide/) covers immediate steps. For serious incidents, [finding water damage remediation contractors](/blog/finding-good-water-damage-remediation-contractors-near-you/) explains how to get qualified help.
+If you discover water damage from a heat pump failure, act quickly. The preventing water damage guide covers immediate steps. For serious incidents, [finding water damage remediation contractors](/blog/finding-good-water-damage-remediation-contractors-near-you/) explains how to get qualified help.
 
 Building codes from the [International Code Council](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) govern HVAC installations and set minimum standards for safety and efficiency. When hiring contractors, verify they're familiar with current codes and will obtain necessary permits for major work.

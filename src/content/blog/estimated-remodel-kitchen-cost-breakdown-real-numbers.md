@@ -142,4 +142,4 @@ Three quotes is the minimum. Five is better for projects over $25,000. When comp
 
 If a quote comes in well below the others for the same scope, ask what's excluded. Common omissions in low bids: electrical work, plumbing modifications, drywall repair, painting, and debris hauling. A low bid with hidden exclusions isn't a deal — it's a change-order machine.
 
-For more specific cost breakdowns on finish materials, check our guide on [interior design finishes](/blog/finishes-in-interior-design-honest-advice-for-your-home/) and [surround sound installation](/blog/install-surround-sound-cost-breakdown-real-numbers/) — a common upgrade that pairs well with an open-concept kitchen renovation.
+For more specific cost breakdowns on finish materials, check the guide on interior design finishes and [surround sound installation](/blog/install-surround-sound-cost-breakdown-real-numbers/) — a common upgrade that pairs well with an open-concept kitchen renovation.

@@ -55,7 +55,7 @@ Mobile home interior walls are thin paneling over 2x2 or 2x3 studs — sometimes
 
 **Anchoring is tricky.** A towel bar or new mirror needs to hit a stud. With 2x2 framing, you have less margin for error, and toggle bolts in thin paneling aren't reliable for anything load-bearing. Use a stud finder, mark carefully, and drive into solid wood.
 
-**The surround seams matter more.** Where the tub surround meets the wall and floor, any gap becomes a water entry point fast. Caulk these seams with 100% silicone — not latex, not sanded grout. Silicone stays flexible as the home shifts seasonally. [GE Sealants Advanced Silicone 2](https://www.gesealants.com) is what I use; it doesn't shrink.
+**The surround seams matter more.** Where the tub surround meets the wall and floor, any gap becomes a water entry point fast. Caulk these seams with 100% silicone — not latex, not sanded grout. Silicone stays flexible as the home shifts seasonally. [GE Sealants Advanced Silicone 2](https://www.gesealants.com) is a solid pick; it doesn't shrink.
 
 ### ABS Plumbing Doesn't Play Nice With PVC
 
@@ -91,7 +91,7 @@ For a smaller mobile home bathroom — and most of them are small — your mater
 
 A cosmetic refresh is genuinely DIY-able if you're comfortable with basic plumbing connections and have done flooring before. Replacing a toilet, swapping a vanity, installing LVP, and painting — none of that is beyond a careful weekend warrior. The [DIY bathroom remodel cost guide](/blog/diy-bathroom-remodel-cost/) breaks down what you actually save by doing it yourself versus what gets expensive fast.
 
-Where I'd hire a pro: anything involving the subfloor, moving drain lines, or working in the belly. Not because it's technically impossible to DIY, but because errors in those areas create moisture problems that compound for years. And when you hire for manufactured home plumbing work, ask specifically whether they've worked on manufactured homes before. A contractor who's never dealt with ABS systems or belly access may charge you for learning on the job.
+Where to hire a pro: anything involving the subfloor, moving drain lines, or working in the belly. Not because it's technically impossible to DIY, but because errors in those areas create moisture problems that compound for years. And when you hire for manufactured home plumbing work, ask specifically whether they've worked on manufactured homes before. A contractor who's never dealt with ABS systems or belly access may charge you for learning on the job.
 
 If money is the constraint, the smarter move is to phase the project. Fix the subfloor first — that's not optional. Then do the cosmetic work yourself. Check the [budget bathroom remodel ideas post](/blog/budget-bathroom-remodel-ideas/) for a practical sequencing guide.
 
@@ -105,7 +105,7 @@ Don't touch a fixture until you've done these five things:
 2. **Measure the tub alcove** in all three dimensions and write it down.
 3. **Measure the toilet rough-in** — center of drain to finished wall. Most are 12 inches, but confirm.
 4. **Identify your drain material** — black pipe is ABS, white is PVC. Buy the right cement.
-5. **Check the tub surround seams.** Any gap or discoloration means water got behind it; pull and inspect before tiling over anything.
+5. **Check the tub surround seams.** Any gap or discoloration means [water got behind it](/blog/the-real-deal-on-water-damage-in-bathroom-walls/); pull and inspect before tiling over anything.
 
 That assessment takes 30 minutes and saves you from the most common version of the mid-project spiral: buying the wrong fixtures, or discovering subfloor damage after you've already committed to a budget that didn't include it.
 

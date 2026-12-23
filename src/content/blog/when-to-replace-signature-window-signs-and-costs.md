@@ -1,6 +1,6 @@
 ---
-title: "When to Replace Signature Window: Signs and Costs"
-description: "Replacing a signature window costs $800–$3,500. Arched tops and bay windows need custom orders with 4–8 week lead times — here's when repair makes more sense."
+title: "Arched, Bay and Picture Windows: When to Replace Them"
+description: "Replacing a large statement window — arched, bay, or picture — costs $800–$3,500, with 4–8 week lead times on custom orders. Signs it's time, and when repair wins."
 author: daniel-ware
 category: outdoor-landscaping
 tags:
@@ -22,7 +22,7 @@ draft: false
 
 Signature windows — those oversized, architecturally prominent windows that define a room's character — do not fail quietly. When they start going, you notice it in your energy bills, your comfort, and eventually the condition of the surrounding wall. Knowing when replacement is necessary versus when repair is sufficient can save you thousands of dollars or prevent you from pouring money into a losing cause.
 
-Replacing a signature window typically costs between $800 and $3,500 per unit installed, depending on size, configuration, glass options, and whether the opening needs structural modifications. Large picture windows, arched tops, or multi-panel configurations push costs toward the higher end.
+Replacing a signature window costs between $800 and $3,500 per unit installed, depending on size, configuration, glass options, and whether the opening needs structural modifications. Large picture windows, arched tops, or multi-panel configurations push costs toward the higher end.
 
 ## Clear Signs Your Signature Window Needs Replacement
 
@@ -54,7 +54,7 @@ Signature windows come in various configurations, and the replacement cost varie
 
 **Large picture windows (48" x 60" and up):** $600 to $2,000 for the window unit; $200 to $600 for installation. These are the simplest signature windows since they have no moving parts.
 
-**Arched or radius-top windows:** $900 to $3,000+ for the unit; $300 to $800 for installation. The curved glass and custom frame add substantial cost. These almost always require custom ordering with 4 to 8 week lead times.
+**Arched or radius-top windows:** $900 to $3,000+ for the unit; $300 to $800 for installation. The curved glass and custom frame add substantial cost. These almost always require [custom ordering](/blog/custom-made-windows-and-doors-honest-advice-for-your-home/) with 4 to 8 week lead times.
 
 **Bay and bow windows:** $1,500 to $4,500 for the complete assembly; $500 to $1,500 for installation. The seat, head board, roof, and structural support add complexity beyond the glass itself.
 
@@ -85,7 +85,7 @@ The frame material decision affects both upfront cost and long-term maintenance:
 
 **Vinyl** is the most common choice at $250 to $800 per window. It requires virtually no maintenance, never needs painting, and provides decent thermal performance. The limitation is color selection (mostly white, tan, and a few dark options) and the fact that it cannot be refinished if it fades.
 
-**Fiberglass** costs $400 to $1,200 per window. It is stronger than vinyl, handles temperature extremes without expanding or contracting noticeably, and can be painted any color. This is my preferred material for signature windows because it holds up to the larger sizes without flexing.
+**Fiberglass** costs $400 to $1,200 per window. It is stronger than vinyl, handles temperature extremes without expanding or contracting noticeably, and can be painted any color. This is the best pick for signature windows because it holds up to the larger sizes without flexing.
 
 **Wood** runs $600 to $2,000+ per window. It provides the best aesthetic for period homes and the best thermal performance, but it demands regular maintenance — painting or staining every 3 to 7 years. Wood-clad options (wood interior, aluminum or fiberglass exterior) offer a compromise at $500 to $1,500.
 
@@ -95,7 +95,7 @@ The frame material decision affects both upfront cost and long-term maintenance:
 
 The glass matters at least as much as the frame for signature windows, given their large surface area.
 
-**Low-E coatings** reflect infrared heat while allowing visible light through. Low-E glass costs about $30 to $60 more per window than clear glass and typically pays for itself in energy savings within 3 to 5 years. For south and west-facing signature windows, this is not optional — it is essential.
+**Low-E coatings** reflect infrared heat while allowing visible light through. Low-E glass costs about $30 to $60 more per window than clear glass and usually pays for itself in energy savings within 3 to 5 years. For south and west-facing signature windows, this is not optional — it is essential.
 
 **Argon gas fill** between panes adds $25 to $50 per window and improves the U-factor (thermal performance) by about 15% over air-filled units. Krypton gas fill performs slightly better but costs $50 to $100 more.
 
@@ -119,7 +119,7 @@ Large signature windows require more planning than standard replacements. Here i
 
 ## Energy Savings After Replacement
 
-Replacing single-pane signature windows with modern double-pane Low-E units typically reduces heating and cooling costs by $100 to $400 per year for a home with 5 to 8 large windows, according to [Department of Energy guidelines](https://www.epa.gov/watersense). The payback period depends on your climate, energy costs, and the condition of your old windows, but 5 to 12 years is a realistic range.
+Replacing single-pane signature windows with modern double-pane Low-E units usually reduces heating and cooling costs by $100 to $400 per year for a home with 5 to 8 large windows, according to Department of Energy guidelines. The payback period depends on your climate, energy costs, and the condition of your old windows, but 5 to 12 years is a realistic range.
 
 The energy savings alone rarely justify the full project cost. But combined with improved comfort (no more cold drafts near the window wall), reduced UV fading of furniture and flooring, better sound insulation, and increased home value, the investment makes sense for most homeowners planning to stay in their home for 5+ years.
 

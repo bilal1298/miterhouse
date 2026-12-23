@@ -36,7 +36,7 @@ These ranges reflect contractor pricing in mid-cost-of-living US markets — Mid
 
 ### Demo and Disposal
 
-**$300–$800** for a standard full bathroom demo. That's pulling old tile, ripping out the tub surround, disconnecting and removing the vanity and toilet. If you haul the debris yourself — rent a pickup for the afternoon, drop it at a transfer station — your demo cost drops to near zero. Doing your own demo on a $14,000 project is the single highest-leverage DIY move you can make. Just turn off the water supply first.
+**$300–$800** for a standard full bathroom demo. That's pulling old tile, ripping out the tub surround, disconnecting and removing the vanity and toilet. If you haul the debris yourself — rent a pickup for the afternoon, drop it at a transfer station — your demo cost drops to near zero. Doing your own demo on a $14,000 project is the single highest-payoff DIY move you can make. Just turn off the water supply first.
 
 ### Shower and Tub — Where Budgets Go
 
@@ -65,11 +65,11 @@ One thing most people don't account for: moving the vanity even a foot to center
 
 **$350–$900 installed.** A solid elongated comfort-height toilet — Kohler Cimarron, American Standard Cadet 3, or the entry-level TOTO Drake — runs $200–$450 at retail. Swap-out installation (same flange location, same rough-in) costs $150–$250 in labor. If the flange is cracked or the subfloor around it is soft, add $200–$600 to fix that before the new toilet goes in.
 
-My honest take: you don't need to spend more than $300 on a toilet. The Kohler Cimarron at $220 performs identically to premium models for 99% of households. Spend the difference on waterproofing or tile.
+The honest take: you don't need to spend more than $300 on a toilet. The Kohler Cimarron at $220 performs identically to premium models for 99% of households. Spend the difference on waterproofing or tile.
 
 ### Floor Tile
 
-**$600–$2,500 installed** for a standard full bath floor. Porcelain tile materials run $1.50–$8 per square foot; a full bathroom floor is typically 50–80 square feet, so materials are $75–$640. The labor is what costs — floor tile requires a properly prepped, flat, deflection-free substrate or the grout cracks within a year.
+**$600–$2,500 installed** for a standard full bath floor. Porcelain tile materials run $1.50–$8 per square foot; a full bathroom floor is usually 50–80 square feet, so materials are $75–$640. The labor is what costs — floor tile requires a properly prepped, flat, deflection-free substrate or the grout cracks within a year.
 
 If you want heated floors (a legitimate luxury), electric mat systems like the Nuheat or Schluter DITRA-HEAT add $400–$900 in materials and a few hundred more in electrician time. On a cold tile floor in winter, it's worth every dollar.
 
@@ -77,7 +77,7 @@ For a detailed look at material choices and labor by tile type, see the [bathroo
 
 ### Plumbing
 
-Straightforward fixture swaps — toilet, faucet, showerhead — cost $200–$600 in plumber's labor if you're not moving anything. Moving lines is a completely different category:
+Simple fixture swaps — toilet, faucet, showerhead — cost $200–$600 in plumber's labor if you're not moving anything. Moving lines is a completely different category:
 
 - Relocate toilet: $800–$2,500
 - Move or add a shower drain: $600–$1,800
@@ -88,7 +88,7 @@ If you're opening walls anyway, have your plumber look at the supply lines. Galv
 
 ### Electrical
 
-A bathroom electrical update — new GFCI outlets, vanity light fixture, exhaust fan — runs $300–$700. Adding a dedicated circuit for a heated floor mat or towel warmer adds $400–$800 depending on how far your panel is. Most jurisdictions require a permit for electrical work in a bathroom; that's typically $75–$150 and you should absolutely pull one. Don't let a contractor skip it.
+A bathroom electrical update — new GFCI outlets, vanity light fixture, exhaust fan — runs $300–$700. Adding a dedicated circuit for a heated floor mat or towel warmer adds $400–$800 depending on how far your panel is. Most jurisdictions require a permit for electrical work in a bathroom; that's usually $75–$150 and you should absolutely pull one. Don't let a contractor skip it.
 
 ### Exhaust Fan
 
@@ -129,7 +129,7 @@ Most bathroom remodel overruns trace back to three discoveries made after demo s
 
 **Subfloor rot.** Old vinyl and linoleum floors hide water damage. When contractors pull them up, they find soft spots — sometimes just around the toilet flange, sometimes under the whole floor. Subfloor repair runs $300–$900 for a standard bathroom and must happen before any new flooring goes down. There's no way to know it's there until you open the floor.
 
-**Moisture damage behind tile.** Grout in shower surrounds slowly fails over 10–15 years. By the time you're remodeling, the drywall behind the tile is often soft with mold, and sometimes the framing members are involved too. Light mold remediation: $300–$600. Mold in studs or spreading beyond the shower wall: $800–$2,000.
+**Moisture damage behind tile.** Grout in shower surrounds slowly fails over 10–15 years. By the time you're remodeling, the [drywall behind the tile](/blog/the-real-deal-on-water-damage-in-bathroom-walls/) is often soft with mold, and sometimes the framing members are involved too. Light mold remediation: $300–$600. Mold in studs or spreading beyond the shower wall: $800–$2,000.
 
 **Permitting surprises.** Some jurisdictions require permits for like-for-like plumbing and electrical replacements, not just new installations. Others require permits for any renovation over a certain dollar value. Check with your municipality before demo starts — unpermitted work creates real problems at resale.
 
@@ -197,10 +197,10 @@ Once you know your number, understand [what you'll get back at resale](/blog/bat
 - **[Small Bathroom Remodel Cost](/blog/small-bathroom-remodel-cost/)** — 5×8 baths, half baths, powder rooms
 - **[Master Bathroom Remodel Cost](/blog/master-bathroom-remodel-cost/)** — costs by project tier for larger spaces
 - **[Walk-In Shower Remodel Cost](/blog/walk-in-shower-remodel-cost/)** — tub conversions and custom tile
-- **[Bathroom Vanity Installation Cost](/blog/bathroom-vanity-installation-cost/)** — what installation actually involves
-- **[Bathroom Tile Installation Cost](/blog/bathroom-tile-installation-cost/)** — materials and labor by tile type
-- **[DIY Bathroom Remodel Cost](/blog/diy-bathroom-remodel-cost/)** — what you'll spend doing it yourself
-- **[How to Finance a Bathroom Remodel](/blog/bathroom-remodel-financing-options/)** — 6 options compared
-- **[Bathroom Remodel ROI](/blog/bathroom-remodel-return-on-investment/)** — what you get back at resale
+- **Bathroom Vanity Installation Cost** — what installation actually involves
+- **Bathroom Tile Installation Cost** — materials and labor by tile type
+- **DIY Bathroom Remodel Cost** — what you'll spend doing it yourself
+- **How to Finance a Bathroom Remodel** — 6 options compared
+- **Bathroom Remodel ROI** — what you get back at resale
 - **[Bathroom Remodel Timeline](/blog/bathroom-remodel-timeline/)** — realistic schedules by project scope
-- **[Budget Bathroom Remodel Ideas](/blog/budget-bathroom-remodel-ideas/)** — high-impact updates under $3,000
+- **Budget Bathroom Remodel Ideas** — high-impact updates under $3,000

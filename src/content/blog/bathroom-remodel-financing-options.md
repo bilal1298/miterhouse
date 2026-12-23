@@ -64,7 +64,7 @@ Answer those two questions and your realistic options drop from six to two or th
 
 If you've got 20%+ equity and a firm project budget, a home equity loan is usually the right call. You borrow a fixed lump sum at a fixed rate, repay over a set term, and your monthly payment never changes.
 
-**What to expect:** Rates run 7–10% APR for borrowers with 700+ credit scores. Terms typically run 10–15 years for remodel-sized loans ($15,000–$60,000). Closing costs range from 1–4% of the loan amount — Discover's home equity loan charges no closing costs at all, which is worth noting when you're comparing offers. Figure.com offers an entirely online application that closes in as little as 5 days, which is unusually fast for a secured product.
+**What to expect:** Rates run 7–10% APR for borrowers with 700+ credit scores. Terms usually run 10–15 years for remodel-sized loans ($15,000–$60,000). Closing costs range from 1–4% of the loan amount — Discover's home equity loan charges no closing costs at all, which matters when you're comparing offers. Figure.com offers an entirely online application that closes in as little as 5 days, which is unusually fast for a secured product.
 
 **The case against it:** Your home is collateral. Miss payments, and you're in foreclosure territory — not credit damage. That's a meaningful risk distinction from a personal loan.
 
@@ -142,7 +142,7 @@ A cash-out refinance replaces your entire mortgage with a larger loan and gives 
 
 ## How to Actually Shop These Options
 
-Don't take the first offer from any lender. The [effective APR differences between competing offers for the same product type](/blog/bathroom-remodel-cost-breakdown/) can easily translate to $3,000–$8,000 in total interest over a mid-size remodel loan.
+Don't take the first offer from any lender. The effective APR differences between competing offers for the same product type can easily translate to $3,000–$8,000 in total interest over a mid-size remodel loan.
 
 **Your minimum shopping checklist:**
 1. Check your credit score before applying anywhere (hard inquiries affect your score; rate-shopping within a 14-day window usually counts as one inquiry)

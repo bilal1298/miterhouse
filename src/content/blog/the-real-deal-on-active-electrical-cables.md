@@ -1,5 +1,5 @@
 ---
-title: "The Real Deal on Active Electrical Cables"
+title: "Is That Cable Live? Test Before You Drill or Cut"
 description: "Never assume a cable is dead based on appearance. A $15–$30 non-contact voltage tester is the most critical electrical safety tool you own — here's how to use it."
 author: daniel-ware
 category: plumbing-electrical
@@ -22,7 +22,7 @@ draft: false
 
 Active electrical cables are any cables in your home that are carrying live current — connected to a breaker that is switched on, energized, and potentially dangerous to touch. Before you drill into a wall, hang a picture, cut into drywall for a renovation, or do any work near wiring, you need to know which cables are active and where they run. Getting this wrong does not just trip a breaker — it can cause serious injury, start a fire, or damage your home's electrical system.
 
-This is one of those topics where the stakes are genuinely high, so let me be direct about what homeowners can and should handle versus what requires a licensed electrician.
+This is one of those topics where the stakes are genuinely high, so here's a direct take on what homeowners can and should handle versus what requires a licensed electrician.
 
 ## Understanding Active vs. Dead Cables
 
@@ -52,7 +52,7 @@ You need at least two of these tools to work safely around electrical cables in 
 
 Understanding how electricians route cables helps you predict where active wiring lives in your walls:
 
-**Vertical runs** typically go straight up or down from outlets and switches to the attic or basement, following a stud cavity. An outlet on an interior wall usually has a cable running straight up to the attic or down to the basement where it connects to other circuits.
+**Vertical runs** go straight up or down from outlets and switches to the attic or basement, following a stud cavity. An outlet on an interior wall usually has a cable running straight up to the attic or down to the basement where it connects to other circuits.
 
 **Horizontal runs** travel through holes drilled in studs, usually at a consistent height — often about 12 inches above the floor for outlets. Code requires that holes through studs be at least 1-1/4 inches from the nearest edge, and cables closer than that must have a metal plate protecting them.
 
@@ -75,7 +75,7 @@ If you do drill into an active cable, do not pull the drill bit out. Turn off th
 
 ### Renovations and Demolition
 
-When opening walls for remodeling, turn off all breakers that might feed cables in the demolition zone. Then test with a non-contact voltage tester before cutting into drywall. During [kitchen remodeling](/blog/kitchen-plumbing-remodel-a-diyers-honest-take/) or [bathroom remodels](/blog/the-real-deal-on-water-damaged-cabinets/), you will encounter active cables running to outlets, lighting, and hardwired appliances.
+When opening walls for remodeling, turn off all breakers that might feed cables in the demolition zone. Then test with a non-contact voltage tester before cutting into drywall. During [kitchen remodeling](/blog/kitchen-plumbing-remodel-a-diyers-honest-take/) or [bathroom remodels](/blog/diy-bathroom-remodel-cost/), you will encounter active cables running to outlets, lighting, and hardwired appliances.
 
 The challenge during renovations is that cables from multiple circuits may pass through the same wall cavity. Turning off one breaker does not guarantee every cable in that wall is dead. Test each cable individually.
 
@@ -115,7 +115,7 @@ All of these situations require a licensed electrician to properly resolve. The 
 
 The cables you encounter vary by age:
 
-**NM-B (Romex), white or yellow sheathing:** Modern non-metallic sheathed cable. White sheathing typically indicates 14-gauge wire (15-amp circuits), yellow is 12-gauge (20-amp circuits), orange is 10-gauge (30-amp), and black is 6- or 8-gauge (40-50 amp). Used in most homes built after 1970.
+**NM-B (Romex), white or yellow sheathing:** Modern non-metallic sheathed cable. White sheathing indicates 14-gauge wire (15-amp circuits), yellow is 12-gauge (20-amp circuits), orange is 10-gauge (30-amp), and black is 6- or 8-gauge (40-50 amp). Used in most homes built after 1970.
 
 **BX/MC cable (armored cable):** Metal-clad flexible cable, common in older homes and commercial construction. The metal sheathing provides additional protection but can be cut by a Sawzall or similar tool during demolition — always test before cutting.
 
@@ -128,14 +128,14 @@ The cables you encounter vary by age:
 If you find any of the following during a home project, stop work and call a licensed electrician:
 
 - Cables with damaged or melted insulation
-- Burn marks or discoloration on outlets, switches, or junction boxes
+- [Burn marks or discoloration](/blog/electrical-burning-smell-in-house-a-practical-guide/) on outlets, switches, or junction boxes
 - Warm or hot spots on walls near electrical devices
 - Cables spliced outside of junction boxes (wire-nutted connections hanging loose in walls)
 - Unlabeled or mystery cables that you cannot trace to a source
 - Any aluminum wiring or knob and tube that is still active
 - Double-tapped breakers (two cables on one breaker terminal)
 
-These are not cosmetic issues. Each one represents a potential fire hazard or electrocution risk. The cost of a licensed electrician diagnosing and fixing these problems — typically $150 to $500 for most residential issues — is trivial compared to the potential consequences.
+These are not cosmetic issues. Each one represents a potential fire hazard or electrocution risk. The cost of a licensed electrician diagnosing and fixing these problems — usually $150 to $500 for most residential issues — is trivial compared to the potential consequences.
 
 The [EPA's WaterSense program](https://www.epa.gov/watersense) is not directly related to electrical work, but if your active cable investigation leads you to discover plumbing issues alongside electrical ones (common in older homes where everything was done at the same time), address both systems during the same renovation to avoid opening walls twice.
 

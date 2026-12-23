@@ -118,11 +118,11 @@ The mistakes that ruin DIY chain link jobs:
 
 **Skipping the bottom tension wire.** A tension wire running 1–2 inches above grade along the bottom of the mesh keeps it from being pushed up by dogs, kicked out by kids, or sagging under its own weight over time. It takes 30 minutes to add on a 200-foot fence. Do it.
 
-This is a different project from, say, [building a deck on a budget](/blog/how-to-build-a-diy-deck-on-a-budget/) — the tool learning curve is steeper, but the physical labor is more straightforward once you're set up.
+This is a different project from, say, [building a deck on a budget](/blog/how-to-build-a-diy-deck-on-a-budget/) — the tool learning curve is steeper, but the physical labor is simpler once you're set up.
 
 ## Adding Privacy Without Replacing the Fence
 
-If the see-through look bothers you after installation, you have options short of building a new fence:
+If the see-through look bothers you after installation, you have options short of [building a new privacy fence](/blog/privacy-fence-installation-costs-and-tips/):
 
 **Privacy slats** — vertical or diagonal slats woven through the mesh, providing 70–90% coverage. Budget $3–$7 per linear foot in materials. Important: slats increase wind load significantly. If you're planning to add slats, use 9-gauge mesh and tighten post spacing to 8 feet instead of 10.
 
@@ -132,7 +132,7 @@ If the see-through look bothers you after installation, you have options short o
 
 ## Permits: Skipping Them Isn't Worth It
 
-Most jurisdictions require a fence permit for anything over 3–4 feet. The process is usually straightforward: submit a site plan showing fence location relative to property lines, pay $25–$150, and schedule two inspections — one after post holes are dug (before concrete) and a final.
+Most jurisdictions require a fence permit for anything over 3–4 feet. The process is usually simple: submit a site plan showing fence location relative to property lines, pay $25–$150, and schedule two inspections — one after post holes are dug (before concrete) and a final.
 
 Setback rules vary by municipality. Some require the fence to sit 6 inches to 2 feet inside your property line. Some require the "finished side" to face outward, though with chain link both sides look the same so this rarely matters.
 

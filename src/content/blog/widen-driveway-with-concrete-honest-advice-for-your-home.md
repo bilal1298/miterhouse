@@ -1,5 +1,5 @@
 ---
-title: "Widen Driveway with Concrete: Honest Advice for Your Home"
+title: "Widening a Concrete Driveway: $2,000–$4,500 for 3 Feet"
 description: "Widening a driveway 3x40 feet costs $2,000–$4,500 installed or $450–$850 DIY. Call 811 before you dig — utilities are common in that strip."
 author: daniel-ware
 category: outdoor-landscaping
@@ -20,7 +20,7 @@ faq:
 draft: false
 ---
 
-Widening a driveway with concrete costs $6 to $12 per square foot for a basic extension, putting a typical 3-foot-wide, 40-foot-long addition at $720 to $1,440 in materials and $2,000 to $4,500 fully installed by a contractor. It is one of the more straightforward concrete projects — manageable as a DIY effort for someone comfortable with basic concrete work — and the payoff in daily convenience is immediate.
+Widening a driveway with concrete costs $6 to $12 per square foot for a basic extension, putting a typical 3-foot-wide, 40-foot-long addition at $720 to $1,440 in materials and $2,000 to $4,500 fully installed by a contractor. It is one of the simpler concrete projects — manageable as a DIY effort for someone comfortable with basic concrete work — and the payoff in daily convenience is immediate.
 
 If you are tired of one car hanging over the grass, struggling to pull in alongside another vehicle, or just want a cleaner look at the front of your house, here is exactly what widening your driveway involves.
 
@@ -37,11 +37,11 @@ Most driveway widening projects add 2 to 4 feet on one or both sides. Adding 3 f
 
 **Before you finalize your width:**
 
-Check your property line. Driveways have setback requirements — typically 3 to 5 feet from the property line, depending on your municipality. Encroaching on an easement or setback means the city can require you to remove it.
+Check your property line. Driveways have setback requirements — usually 3 to 5 feet from the property line, depending on your municipality. Encroaching on an easement or setback means the city can require you to remove it.
 
 Look for underground utilities. Call 811 (the national dig line) at least 3 business days before any excavation. Gas lines, water mains, cable, and electrical conduits are common in the area between your existing driveway and the property line.
 
-Check for drainage implications. Concrete is impermeable. Adding more concrete changes where water goes during rain. If the new section directs runoff toward a neighbor's property or toward your foundation, you need to address drainage before pouring. Some municipalities require a [stormwater management plan](https://www.epa.gov/watersense) for impervious surface additions above a certain square footage.
+Check for drainage implications. Concrete is impermeable. Adding more concrete changes where water goes during rain. If the new section directs runoff toward a neighbor's property or toward your foundation, you need to address drainage before pouring. Some municipalities require a stormwater management plan for impervious surface additions above a certain square footage.
 
 ## Cost Breakdown
 
@@ -84,9 +84,9 @@ The biggest aesthetic challenge with driveway widening is making the new concret
 
 ## The Expansion Joint: Critical Detail
 
-Where the new concrete meets the existing driveway, you need an expansion joint — a compressible material (typically 1/2-inch closed-cell foam board or asphalt-impregnated fiberboard) placed between the two slabs.
+Where the new concrete meets the existing driveway, you need an expansion joint — a compressible material (usually 1/2-inch closed-cell foam board or asphalt-impregnated fiberboard) placed between the two slabs.
 
-This joint is not optional. Concrete expands and contracts with temperature changes. Without a joint, the new slab will push against the old one, and one or both will crack.
+This joint is not optional. Concrete expands and contracts with temperature changes. Without a joint, the new slab will push against the old one, and [one or both will crack](/blog/replace-concrete-slab-cost-breakdown-real-numbers/).
 
 Install the expansion joint material against the edge of the existing slab before you pour. It should extend the full depth of the slab (4 inches minimum). After the pour, the joint can be sealed with a flexible polyurethane sealant to prevent water infiltration and weed growth.
 
@@ -100,7 +100,7 @@ Excavate 8 to 10 inches deep — 4 inches for gravel sub-base and 4 inches for c
 
 ### 2. Sub-Base
 
-Fill the excavation with 4 inches of compactable gravel (often called "road base" or "3/4-minus" at the aggregate yard). Compact it thoroughly with a plate compactor (rental: $60 to $90 per day). The sub-base must be flat, firm, and at the correct grade.
+Fill the excavation with 4 inches of compactable gravel (often called "road base" or "3/4-minus" at the aggregate yard). Compact it thoroughly with a plate compactor (rental: $60 to $90 per day). The sub-base must be flat, firm, and at the correct grade — [soil that moves under concrete](/blog/concrete-foundation-installation-guide-diy-or-hire-out/) is what cracks it.
 
 ### 3. Formwork
 
@@ -133,7 +133,7 @@ Keep the surface moist for 7 days. Spray with a curing compound immediately afte
 
 ## Permits and Regulations
 
-Many municipalities require a permit for driveway modifications, even extensions. The fee is typically $50 to $200. The permit ensures your project:
+Many municipalities require a permit for driveway modifications, even extensions. The fee usually runs $50 to $200. The permit ensures your project:
 
 - Meets setback requirements
 - Does not exceed impervious surface limits
@@ -153,4 +153,4 @@ If you need more space but want to keep costs down or reduce impervious surface:
 
 Each of these options works well alongside a [deck or patio project](/blog/the-real-deal-on-custom-deck-building/) that complements your driveway improvements. The best choice depends on your budget, aesthetic preference, and how frequently the extension will bear vehicle weight.
 
-A straightforward concrete widening remains the most durable option. Done properly, a 4-inch concrete driveway extension lasts 25 to 30 years with minimal maintenance — just periodic sealing every 2 to 3 years and prompt repair of any cracks that develop.
+A plain concrete widening remains the most durable option. Done properly, a 4-inch concrete driveway extension lasts 25 to 30 years with minimal maintenance — just periodic sealing every 2 to 3 years and prompt repair of any cracks that develop.

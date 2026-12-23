@@ -1,6 +1,6 @@
 ---
-title: "Laminate Countertop Replacement Cost Breakdown: Real Numbers"
-description: "Considering laminate countertop replacement cost? Here are the actual numbers, common pitfalls, and what most guides leave out."
+title: "Laminate Countertop Replacement: $400–$2,000 Like for Like"
+description: "Replacing laminate countertops costs $400–$2,000 like for like, or $2,000–$6,000+ to upgrade to stone. Costs by layout, resurfacing, and mistakes that add cost."
 author: daniel-ware
 category: kitchen-bath-remodeling
 tags:
@@ -22,7 +22,7 @@ faq:
 draft: false
 ---
 
-Replacing a laminate countertop runs $400–$2,000 if you're staying with laminate, or $2,000–$6,000+ if upgrading to stone or quartz. The project is one of the fastest and most impactful kitchen upgrades you can make — most replacements take less than a day. Here's a line-by-line breakdown of every cost you'll encounter so there are no surprises on project day.
+Replacing a laminate countertop runs $400–$2,000 if you're staying with laminate, or $2,000–$6,000+ if upgrading to [stone or quartz](/blog/quartz-countertop-vs-granite-pricing-guide-for-homeowners/). The project is one of the fastest and most impactful kitchen upgrades you can make — most replacements take less than a day. Here's a line-by-line breakdown of every cost you'll encounter so there are no surprises on project day.
 
 ## Cost by Kitchen Layout
 
@@ -49,7 +49,7 @@ Here's a complete budget worksheet for a typical L-shaped kitchen (28 sq ft of c
 | Old countertop removal | $0 (1–2 hours labor) | $100–$200 |
 | Disposal/dump fee | $25–$50 | Usually included |
 
-Laminate countertops are lightweight and easy to remove. Unscrew mounting clips from below, pry up with a flat bar (they're usually caulked to the wall), and haul out in sections. One person can handle a 6-foot section. The old particleboard substrate goes in the regular trash if cut into manageable pieces, or take it to the dump for $25–$50.
+Laminate countertops are lightweight and [easy to remove](/blog/countertop-removal-cost-what-to-expect-in-2026/). Unscrew mounting clips from below, pry up with a flat bar (they're usually caulked to the wall), and haul out in sections. One person can handle a 6-foot section. The old particleboard substrate goes in the regular trash if cut into manageable pieces, or take it to the dump for $25–$50.
 
 ### New Countertop Materials
 
@@ -169,4 +169,4 @@ The difference between standard and premium in daily residential use is marginal
 
 **Reusing old plumbing supply lines.** The braided stainless steel supply lines under your sink ($5–$10 each) should be replaced every 10 years — they're a leading cause of water damage when they fail. New countertop installation is the ideal time to swap them.
 
-For more countertop guides, see our posts on [marble flooring installation](/blog/marble-flooring-installation-pricing-guide-for-homeowners/) and [butcher block countertop installation](/blog/butcher-block-countertop-installation-pricing-guide-for/). If your laminate replacement is part of a larger renovation, our [replace laminate countertop guide](/blog/laminate-countertop-replacement-cost-breakdown-real-numbers/) covers the upgrade paths in detail. The [EPA lead guidelines](https://www.epa.gov/lead) apply if your home was built before 1978 and the project disturbs painted surfaces. [WaterSense-certified](https://www.epa.gov/watersense) faucets can reduce water use when upgrading during your countertop swap.
+For more countertop guides, see our posts on [Formica countertop installation](/blog/formica-countertop-installation-pricing-guide-for-homeowners/) and [butcher block countertop installation](/blog/butcher-block-countertop-installation-pricing-guide-for/). If your laminate replacement is part of a larger renovation, our [kitchen countertop pricing guide](/blog/kitchen-countertop-installation-pricing-guide-for-homeowners/) covers the upgrade paths in detail. The [EPA lead guidelines](https://www.epa.gov/lead) apply if your home was built before 1978 and the project disturbs painted surfaces. [WaterSense-certified](https://www.epa.gov/watersense) faucets can reduce water use when upgrading during your countertop swap.

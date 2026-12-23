@@ -1,5 +1,5 @@
 ---
-title: "Installing Professional Gutter: What to Know First"
+title: "Seamless Gutter Installation Costs $6–$15 per Foot"
 description: "Professional gutter installation costs $6–$15/ft for aluminum seamless gutters — $1,000–$2,500 for a typical home. Here's what determines your price."
 author: daniel-ware
 category: outdoor-landscaping
@@ -22,7 +22,7 @@ draft: false
 
 Professional gutter installation costs between $6 and $15 per linear foot for standard aluminum seamless gutters, putting the total for an average home (150 to 200 linear feet) at $1,000 to $2,500 installed. That price includes materials, hangers, downspouts, and labor. Upgrading to copper or steel pushes costs to $15 to $40 per linear foot.
 
-Gutters are not glamorous, but they protect your foundation, siding, and landscaping from thousands of gallons of water every year. Getting them installed correctly matters more than most homeowners realize.
+Gutters are not glamorous, but they protect your foundation, [siding](/blog/how-to-install-board-and-batten-siding-the-right-way/), and landscaping from thousands of gallons of water every year. Getting them installed correctly matters more than most homeowners realize.
 
 ## Why Professional Installation Over DIY
 
@@ -100,7 +100,7 @@ End caps are riveted and sealed with gutter sealant. Inside and outside corners 
 
 Standard residential gutters are 5 inches wide (known as K-style). In areas with heavy rainfall, steep roof pitches, or large roof areas draining to a single run, 6-inch gutters are worth the upgrade.
 
-The cost difference between 5-inch and 6-inch is typically $1 to $3 per linear foot — a modest premium for 40% more water capacity. If your existing 5-inch gutters overflow during heavy rain, 6-inch replacements solve the problem.
+The cost difference between 5-inch and 6-inch is usually $1 to $3 per linear foot — a modest premium for 40% more water capacity. If your existing 5-inch gutters overflow during heavy rain, 6-inch replacements solve the problem.
 
 Downspout sizing should match: 2x3-inch downspouts for 5-inch gutters, 3x4-inch for 6-inch gutters. Undersized downspouts negate the benefit of larger gutters.
 
@@ -118,15 +118,15 @@ For a typical single-story home with 150 linear feet of gutter and 4 to 6 downsp
 | **Total (without guards)** | **$1,200–$2,250** |
 | **Total (with guards)** | **$1,800–$4,250** |
 
-For a two-story home, add 15% to 25% for the additional height-related labor.
+For a two-story home, add 15% to 25% for the additional height-related labor, and [price gutter guards per linear foot](/blog/gutter-guard-installation-per-linear-foot-cost-what-to/) as a separate line.
 
 ## Water Management Beyond Gutters
 
 Gutters are one piece of the water management puzzle. The [EPA's WaterSense program](https://www.epa.gov/watersense) provides resources on efficient water management around homes, including drainage considerations that connect to your gutter system.
 
-Downspouts should discharge onto splash blocks, into drainage tiles, or into a rain barrel system — anywhere that moves water away from the foundation. Discharging downspouts directly against the house is as damaging as having no gutters at all.
+Downspouts should discharge onto splash blocks, into drainage tiles, or into a rain barrel system — anywhere that [moves water away from the foundation](/blog/preventing-water-damage-a-practical-guide/). Discharging downspouts directly against the house is as damaging as having no gutters at all.
 
-If you are also considering fencing that intersects with your drainage paths, planning gutter discharge before fencing goes up avoids conflicts. Our [chain link fence installation guide](/blog/chain-link-fence-installation-costs-and-tips/) and [cedar fence installation guide](/blog/cedar-fence-installation-guide-diy-or-hire-out/) cover installation considerations that overlap with drainage planning.
+If you are also considering fencing that intersects with your drainage paths, planning gutter discharge before fencing goes up avoids conflicts. The [chain link fence installation guide](/blog/chain-link-fence-installation-costs-and-tips/) and [cedar fence installation guide](/blog/cedar-fence-installation-guide-diy-or-hire-out/) cover installation considerations that overlap with drainage planning.
 
 ## When to Replace vs. Repair
 

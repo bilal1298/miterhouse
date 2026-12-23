@@ -1,5 +1,5 @@
 ---
-title: "Mold Damage Repairs: A Homeowner's Guide"
+title: "Mold Damage Repair: Fix the Moisture or Pay Twice"
 description: "Mold damage repair costs $500–$6,000, but the moisture source must be fixed first or it returns. Here's how to assess scope and when to call a remediator."
 author: daniel-ware
 category: basement-attic
@@ -42,7 +42,7 @@ Mold covering a wall section, a significant portion of a basement wall, or disco
 
 ### Large-Scale (Over 100 Square Feet)
 
-Widespread mold from chronic water intrusion — a failed roof, ongoing [foundation leak](/blog/underpinning-foundation-repairs-a-homeowners-guide/), or flooding that was not properly dried. Multiple rooms affected, structural materials compromised.
+Widespread mold from chronic water intrusion — a failed roof, ongoing [foundation leak](/blog/water-proofing-services-a-diyers-honest-take/), or flooding that was not properly dried. Multiple rooms affected, structural materials compromised.
 
 **Cost to address:** $5,000 to $30,000+, almost always requiring professional remediation.
 
@@ -131,9 +131,9 @@ The mold remediation industry has its share of companies that oversell the probl
 
 Homeowners insurance covers mold damage in some circumstances but not others:
 
-**Typically covered:** Mold resulting from a sudden, covered event — a burst pipe, storm damage, or appliance failure. The key word is "sudden."
+**Usually covered:** Mold resulting from a sudden, covered event — a burst pipe, storm damage, or appliance failure. The key word is "sudden."
 
-**Typically not covered:** Mold from ongoing maintenance issues — a slow leak you failed to repair, chronic condensation, or gradual foundation seepage. Insurers consider these preventable.
+**Usually not covered:** Mold from ongoing maintenance issues — a slow leak you failed to repair, chronic condensation, or gradual foundation seepage. Insurers consider these preventable.
 
 **The typical claim process:**
 1. Document the damage with photos and video before any cleanup

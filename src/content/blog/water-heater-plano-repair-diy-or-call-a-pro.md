@@ -1,5 +1,5 @@
 ---
-title: "Water Heater Plano Repair: DIY or Call a Pro?"
+title: "Water Heater Repair in Plano: Hard Water Changes the Rules"
 description: "Plano's water is 15–22 grains per gallon — among the hardest in DFW. That means flushing every 6 months, not annually, and replacing anode rods every 2–3 years."
 author: daniel-ware
 category: plumbing-electrical
@@ -23,7 +23,7 @@ draft: false
 
 Water heater problems in Plano, Texas, hit differently than in most cities. The combination of extremely hard water (Plano consistently tests at 15 to 22 grains per gallon), North Texas temperature swings, and the region's expansive clay soils create water heater issues that homeowners in other markets rarely see. Knowing which repairs are safe to tackle yourself and which demand a licensed Plano plumber saves money on the easy fixes and prevents costly mistakes on the complex ones.
 
-Professional water heater repair in the Plano area typically runs $150 to $500 for common fixes, while a full replacement costs $900 to $2,500 installed. DIY repairs on the simpler items can bring that down to $15 to $75 in parts.
+Professional water heater repair in the Plano area runs $150 to $500 for common fixes, while a full replacement costs $900 to $2,500 installed. DIY repairs on the simpler items can bring that down to $15 to $75 in parts.
 
 ## Plano-Specific Water Heater Challenges
 
@@ -52,7 +52,7 @@ Plano follows the Texas Uniform Plumbing Code, which includes specific requireme
 - An expansion tank is required on closed-loop plumbing systems (which includes most Plano homes with a pressure-reducing valve)
 - A sediment trap is required on the gas supply line
 - A drain pan with a routed discharge is required for indoor and garage installations
-- A permit is required for new installations and replacements in most cases
+- A permit is required for nearly all new installations and replacements
 
 If your existing installation does not meet these requirements, a repair visit is an opportunity to bring things up to code. A licensed Plano plumber will flag these deficiencies; a handyman may not.
 
@@ -62,7 +62,7 @@ These repairs are within reach for a reasonably handy homeowner. The hard water 
 
 ### Flushing Sediment
 
-The most impactful maintenance you can do. In Plano's hard water, a heater that has not been flushed in a year can have an inch or more of calcium scale on the tank bottom. The [full flushing procedure](/blog/how-often-should-i-flush-my-water-heater-honest-guide/) takes 20 to 30 minutes and costs nothing.
+The most impactful maintenance you can do. In Plano's hard water, a heater that has not been flushed in a year can have an inch or more of calcium scale on the tank bottom. The full flushing procedure takes 20 to 30 minutes and costs nothing.
 
 For severe buildup, add a quart of white vinegar through the anode rod port, let it sit for 4 to 6 hours, then flush. The acid dissolves calcium scale that water alone cannot dislodge.
 

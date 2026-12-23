@@ -69,7 +69,7 @@ These are installed costs. Labor is a bigger line item than most people expect â
 
 ## Tile: Where Your Money Actually Goes
 
-The tile material math trips people up. Here's the reality: a 12x24 porcelain tile at $3/sq ft and the same format at $8/sq ft looks nearly identical in a photo. The difference is thickness, absorption rating (crucial for wet areas), and how it holds up over a decade of daily use. Don't go below a PEI rating of 4 for shower floors.
+The tile material math trips people up. Here's the reality: a 12x24 porcelain tile at $3/sq ft and the same format at $8/sq ft looks nearly identical in a photo. The difference is thickness, absorption rating (it matters in wet areas), and how it holds up over a decade of daily use. Don't go below a PEI rating of 4 for shower floors.
 
 A typical 36x60 shower has roughly 100 to 120 square feet of wall and floor surface to cover. Do that math:
 

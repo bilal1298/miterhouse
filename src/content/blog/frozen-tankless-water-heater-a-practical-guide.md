@@ -100,7 +100,7 @@ A small uninterruptible power supply (UPS) keeps the unit's freeze protection ru
 
 ### Drain the Unit During Extended Absences
 
-If you're leaving the home during cold weather, drain the tankless unit according to the manufacturer's procedure. This involves closing the isolation valves, opening the hot and cold service ports, and letting the water drain into a bucket. On most units, this takes 5 to 10 minutes and completely eliminates freeze risk. Follow our guide on [shutting off water heaters properly](/blog/how-to-shut-off-water-heater-without-wrecking-anything/) for safe shutdown procedures.
+If you're leaving the home during cold weather, drain the tankless unit according to the manufacturer's procedure. This involves closing the isolation valves, opening the hot and cold service ports, and letting the water drain into a bucket. On most units, this takes 5 to 10 minutes and completely eliminates freeze risk. Follow the guide on [shutting off water heaters properly](/blog/how-to-shut-off-water-heater-without-wrecking-anything/) for safe shutdown procedures.
 
 ## Repair Costs After Freeze Damage
 
@@ -118,12 +118,12 @@ When the heat exchanger cracks, the repair cost often approaches 50% to 75% of a
 
 ## Insurance Coverage
 
-Homeowner's insurance covers water damage caused by a frozen pipe burst, but coverage for the tankless unit itself depends on your policy and whether the freeze resulted from a "sudden and accidental" event or from "lack of maintenance."
+Homeowner's insurance covers water damage caused by a [frozen pipe burst](/blog/plumbing-burst-pipe-repair-diy-or-call-a-pro/), but coverage for the tankless unit itself depends on your policy and whether the freeze resulted from a "sudden and accidental" event or from "lack of maintenance."
 
 If you file a claim, document everything: photos of the frozen unit, the ambient temperature at the time, any power outage records, and the technician's written assessment of the cause. If the freeze occurred despite proper installation and maintenance, your claim is stronger. If the unit was improperly installed for your climate zone or lacking recommended freeze protection, the insurer may deny the claim.
 
 The [International Residential Code](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) includes provisions for protecting water heating equipment from freezing. Your installation should comply with these requirements, which your installer should know. If they didn't follow code during installation and freeze damage results, you may have recourse against the installer.
 
-For related water heater issues, our guides on [water heater troubleshooting](/blog/water-heater-constantly-running-a-diyers-honest-take/) and [plumbing repair decisions](/blog/plumbing-pipe-repair-diy-or-call-a-pro/) cover adjacent problems that often surface during cold weather.
+For related water heater issues, the guides on [water heater troubleshooting](/blog/water-heater-constantly-running-a-diyers-honest-take/) and [plumbing repair decisions](/blog/plumbing-pipe-repair-diy-or-call-a-pro/) cover adjacent problems that often surface during cold weather.
 
 Tankless water heaters and freezing temperatures are a bad combination, but the damage is almost entirely preventable. Proper installation location, pipe insulation, and a backup power strategy cover 95% of freeze scenarios. If you're already dealing with a frozen unit, thaw it slowly, check for damage before running it, and call a [professional plumber](/blog/plumbing-repair-diy-or-call-a-pro/) if anything looks off. The cost of prevention is measured in tens of dollars; the cost of a cracked heat exchanger is measured in thousands.

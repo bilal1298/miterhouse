@@ -50,7 +50,7 @@ If the pilot is out, try relighting it:
 - Continue holding the knob for 60 to 90 seconds (this gives the thermopile time to heat up and generate voltage)
 - Release the knob slowly — if the pilot stays lit, turn the knob to your desired temperature
 
-If the pilot lights but the status LED stays dark, the gas control valve's electronics may be faulty. If the pilot won't light at all, see our [igniter repair guide](/blog/water-heater-igniter-repairs-a-homeowners-guide/) for troubleshooting.
+If the pilot lights but the status LED stays dark, the gas control valve's electronics may be faulty. If the pilot won't light at all, see the [igniter repair guide](/blog/water-heater-igniter-repairs-a-homeowners-guide/) for troubleshooting.
 
 ### 2. Check the Thermopile Connection
 
@@ -133,4 +133,4 @@ Per [NFPA fire safety codes](https://www.nfpa.org/codes-and-standards/nfpa-70-st
 - Ensure adequate combustion air supply to the water heater area — a gas appliance in a sealed closet is a carbon monoxide risk
 - Install a CO detector near the water heater if you don't already have one
 
-A dark status light is frustrating but almost always fixable. Start with the simple checks — is the pilot lit? Is the connection tight? — before assuming the worst. A $25 thermopile and 45 minutes of your afternoon is all it takes to get that [status light blinking normally](/blog/plumbing-repair-diy-or-call-a-pro/) again.
+A dark status light is frustrating but almost always fixable. Start with the simple checks — is the pilot lit? Is the connection tight? — before assuming the worst. A $25 thermopile and 45 minutes of your afternoon is all it takes to get that status light blinking normally again.

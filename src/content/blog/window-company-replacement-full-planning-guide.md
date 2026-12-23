@@ -1,5 +1,5 @@
 ---
-title: "Window Company Replacement: Full Planning Guide"
+title: "Choosing a Window Replacement Company Without the Hard Sell"
 description: "A mid-grade window installed perfectly outperforms a premium window done poorly. Here's how to vet window companies and spot high-pressure sales tactics."
 author: daniel-ware
 category: outdoor-landscaping
@@ -22,7 +22,7 @@ draft: false
 
 Choosing a window replacement company is a decision that affects your home's comfort, energy efficiency, and appearance for the next 20 to 30 years. The average cost to replace a single window runs $300 to $1,200 installed, depending on window type, size, and the company you hire. For a whole-house project (15 to 20 windows), expect $6,000 to $20,000 total.
 
-The challenge is not finding a window replacement company -- they are everywhere. The challenge is finding one that will install quality windows correctly at a fair price without the high-pressure sales tactics that plague this industry.
+The challenge is not finding a window replacement company -- they are everywhere. The challenge is finding one that will [install quality windows correctly](/blog/installing-replacement-window-companies-what-to-know-first/) at a fair price without the high-pressure sales tactics that plague this industry.
 
 ## How Window Replacement Companies Work
 
@@ -76,7 +76,7 @@ Read the fine print. Some lifetime product warranties become prorated after 10 o
 
 ### Licensing and Insurance
 
-Verify the company holds a current contractor's license for your state. Window installation typically requires a general contractor or home improvement contractor license. Ask for a certificate of insurance showing general liability and workers' compensation.
+Verify the company holds a current contractor's license for your state. Window installation usually requires a general contractor or home improvement contractor license. Ask for a certificate of insurance showing general liability and workers' compensation.
 
 ## Getting Accurate Quotes
 
@@ -121,7 +121,7 @@ This industry has a well-deserved reputation for high-pressure sales. Watch for:
 
 **Proprietary windows with no brand name.** Some companies install unbranded windows manufactured to their specifications. This makes comparison shopping impossible by design.
 
-**Energy savings claims without data.** "These windows will save you 40% on your energy bills" is almost never accurate. Realistic energy savings from window replacement are 5% to 15% of total heating and cooling costs. Check the [WaterSense and EnergyStar labels](https://www.epa.gov/watersense) from the [AWC](https://www.awc.org/) for verified performance ratings.
+**Energy savings claims without data.** "These windows will save you 40% on your energy bills" is almost never accurate. Realistic energy savings from window replacement are 5% to 15% of total heating and cooling costs. Check the WaterSense and EnergyStar labels from the AWC for verified performance ratings.
 
 ## Cost Expectations
 
@@ -135,14 +135,14 @@ This industry has a well-deserved reputation for high-pressure sales. Watch for:
 
 For a typical 15-window house with vinyl double-hung replacements: $5,000 to $10,000 total with an independent company, $8,000 to $18,000 with a manufacturer-affiliated dealer.
 
-Full-frame replacement (removing the entire old window including the frame) adds 20% to 40% over insert replacement. It is necessary when the existing frame is rotted or damaged, but adds cost and complexity when the frame is sound.
+[Full-frame replacement](/blog/replacing-full-service-window-what-it-costs-and-takes/) (removing the entire old window including the frame) adds 20% to 40% over insert replacement. It is necessary when the existing frame is rotted or damaged, but adds cost and complexity when the frame is sound.
 
 ## Timeline and Scheduling
 
 Once you sign a contract, expect 4 to 8 weeks for window manufacturing (custom sizes for your openings) and 1 to 3 days for installation of a full house. Most companies can do 6 to 10 windows per day with a two-person crew.
 
-Schedule installation during mild weather if possible. The windows are open to the elements briefly during the swap, and extreme cold or rain makes the process more difficult and messy.
+Schedule installation during mild weather if possible. The windows are open to the elements briefly during the swap, and [extreme cold](/blog/vermont-window-replacement-full-planning-guide/) or rain makes the process more difficult and messy.
 
-For related home improvement projects, see our guides on [basement finishing costs](/blog/cost-to-finish-a-basement/) and [hiring basement contractors](/blog/hiring-a-basement-finishing-contractor-red-flags-and-tips/). A window replacement often pairs well with other exterior projects like siding or trim work, and bundling can sometimes yield better contractor pricing.
+A window replacement often pairs well with other exterior projects like siding or trim work, and bundling can sometimes yield better contractor pricing.
 
 Choose a window company the same way you would choose any contractor: verify credentials, compare detailed quotes, check references, and trust your instincts about the people who will be working in your home.

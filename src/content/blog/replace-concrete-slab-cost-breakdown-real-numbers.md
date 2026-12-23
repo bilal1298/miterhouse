@@ -1,5 +1,5 @@
 ---
-title: "Replace Concrete Slab Cost Breakdown: Real Numbers"
+title: "Concrete Slab Replacement Costs $6–$16 per Square Foot"
 description: "Concrete slab replacement costs $6–$16 per square foot, or $2,400–$6,400 for a 400 sq ft area. Here's the full breakdown and when repair is enough."
 author: daniel-ware
 category: budget-planning
@@ -42,7 +42,7 @@ Not every cracked or settled slab needs replacement. Understanding the differenc
 - The slab is too thin for its load (a 2-inch slab under a garage, for example)
 - Plumbing or utility lines beneath the slab need replacement
 
-If you are dealing with water issues around a slab, our [waterproofing services guide](/blog/water-proofing-services-a-diyers-honest-take/) covers drainage solutions that often need to be addressed before or during slab replacement.
+If you are dealing with water issues around a slab, the [waterproofing services guide](/blog/water-proofing-services-a-diyers-honest-take/) covers drainage solutions that often need to be addressed before or during slab replacement.
 
 ## Complete Cost Breakdown
 
@@ -70,7 +70,7 @@ Reinforced concrete (with rebar or wire mesh) takes 30-50% longer to demolish an
 | Vapor barrier (for interior slabs) | $0.15-$0.50 per sq ft |
 | Form construction | $1-$2.50 per linear ft |
 
-Proper site preparation is where cheap concrete jobs reveal themselves. The subgrade needs to be compacted to at least 95% density, and a gravel base (typically 4-6 inches of compacted crushed stone) provides drainage and a stable foundation. Skipping the gravel or under-compacting the soil leads to the same settling and cracking that caused the original failure.
+Proper site preparation is where cheap concrete jobs reveal themselves. The subgrade needs to be compacted to at least 95% density, and a gravel base (usually 4-6 inches of compacted crushed stone) provides drainage and a stable foundation. Skipping the gravel or under-compacting the soil leads to the same settling and cracking that caused the original failure.
 
 For interior slabs (basements, garages), a 6-mil polyethylene vapor barrier between the gravel and concrete prevents moisture migration. It costs almost nothing and prevents significant problems.
 
@@ -85,9 +85,9 @@ For interior slabs (basements, garages), a 6-mil polyethylene vapor barrier betw
 | Pump truck (if needed) | $300-$800 |
 | Concrete delivery (short load fee) | $50-$100 per yard under minimum |
 
-A 400 sq ft slab at 4 inches thick requires approximately 5 cubic yards of concrete. At $150 per yard, that is $750 for the material alone. Most ready-mix companies have a minimum delivery (typically 3-5 yards), and they charge a short-load fee if you order less.
+A 400 sq ft slab at 4 inches thick requires approximately 5 cubic yards of concrete. At $150 per yard, that is $750 for the material alone. Most ready-mix companies have a minimum delivery (usually 3-5 yards), and they charge a short-load fee if you order less.
 
-Reinforcement adds cost but dramatically extends slab life. At minimum, use fiber mesh reinforcement mixed into the concrete. For driveways and garages, wire mesh or rebar on chairs provides significantly better crack resistance, especially in freeze-thaw climates.
+Reinforcement adds cost but dramatically extends slab life. At minimum, use fiber mesh reinforcement mixed into the concrete. For driveways and garages, wire mesh or rebar on chairs provides significantly better crack resistance, especially in freeze-thaw climates. The same applies if you're [widening a driveway](/blog/widen-driveway-with-concrete-honest-advice-for-your-home/) rather than replacing it.
 
 ### Labor
 
@@ -97,7 +97,7 @@ Reinforcement adds cost but dramatically extends slab life. At minimum, use fibe
 | Experienced finisher (per hour) | $35-$65 |
 | Helper/laborer (per hour) | $18-$30 |
 
-Labor is typically the single largest cost component. A crew of 3-4 can pour, screed, float, and finish a 400 sq ft slab in one day, but the labor cost for that day runs $1,200-$3,200 depending on your market.
+Labor is the single largest cost component. A crew of 3-4 can pour, screed, float, and finish a 400 sq ft slab in one day, but the labor cost for that day runs $1,200-$3,200 depending on your market.
 
 Finishing quality matters enormously. A poorly finished slab shows trowel marks, has inconsistent texture, cracks at uncut control joints, and traps water in low spots. Experienced concrete finishers are worth every dollar.
 
@@ -144,13 +144,13 @@ Concrete work is one of those projects where the DIY savings are real but the ri
 
 The window for finishing concrete is unforgiving. Once the truck arrives, you have 60-90 minutes to place, screed, and begin finishing before the concrete sets beyond workability. An inexperienced person finishing a 400 sq ft slab alone will almost certainly end up with a poor result.
 
-If you are comfortable with other hands-on projects, check our [DIY bathroom remodel cost](/blog/diy-bathroom-remodel-cost/) guide for perspective on when DIY savings justify the learning curve and when they do not.
+If you are comfortable with other hands-on projects, check the [DIY bathroom remodel cost](/blog/diy-bathroom-remodel-cost/) guide for perspective on when DIY savings justify the learning curve and when they do not.
 
 ## Financing a Slab Replacement
 
 A $3,000-$7,000 concrete project falls in an awkward range: too expensive to ignore, too small for most home equity products to make sense. The [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/) recommends comparing personal loans, home equity lines, and contractor financing.
 
-Our [bathroom remodel financing options](/blog/bathroom-remodel-financing-options/) guide covers these financing approaches in detail. The same principles apply to concrete work: avoid high-interest contractor financing, compare at least three lenders, and never finance a home improvement for longer than its useful life.
+The [bathroom remodel financing options](/blog/bathroom-remodel-financing-options/) guide covers these financing approaches in detail. The same principles apply to concrete work: avoid high-interest contractor financing, compare at least three lenders, and never finance a home improvement for longer than its useful life.
 
 For context on how concrete work fits into your home's total renovation value, the [Remodeling Cost vs. Value report](https://www.remodeling.hw.net/cost-vs-value/2025/) provides annual data on project returns.
 
@@ -183,4 +183,4 @@ Weather affects every phase. Concrete should not be poured when temperatures are
 
 Concrete slab replacement is a significant but bounded expense. Budget $6-$16 per square foot for a standard replacement, add 10-20% for contingencies, and hire an experienced crew for anything larger than a small walkway section. The money you spend on proper subgrade preparation and quality finishing determines whether the new slab lasts 10 years or 40. That is not a place to cut corners.
 
-Review your project alongside your [overall renovation timeline](/blog/bathroom-remodel-timeline/) to coordinate slab work with any other outdoor or structural projects you have planned. Concrete trucks and equipment need access, and scheduling overlapping projects carefully avoids costly rework.
+Review your project alongside your overall renovation timeline to coordinate slab work with any other outdoor or structural projects you have planned. Concrete trucks and equipment need access, and scheduling overlapping projects carefully avoids costly rework.

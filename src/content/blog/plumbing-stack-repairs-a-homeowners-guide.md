@@ -1,5 +1,5 @@
 ---
-title: "Plumbing Stack Repairs: A Homeowner's Guide"
+title: "Plumbing Stack Problems: Gurgling, Slow Drains, Sewer Smell"
 description: "Plumbing stack problems hit multiple fixtures at once — gurgling, slow drains, sewer smell. Here's how to diagnose the cause and what repairs cost."
 author: daniel-ware
 category: plumbing-electrical
@@ -22,13 +22,13 @@ draft: false
 
 Your plumbing stack is the vertical backbone of your home's drain and vent system — a 3- or 4-inch pipe running from below the foundation up through the roof. Every toilet, shower, and sink connects to it. When the stack develops problems, you will notice them everywhere: slow drains in multiple fixtures, gurgling sounds, sewer odor in the house, or water stains on walls near the pipe chase.
 
-This guide covers how to identify stack problems, what repairs are realistic for homeowners, and when the job crosses into professional territory.
+Here's how to identify stack problems, what repairs are realistic for homeowners, and when the job crosses into professional territory.
 
 ## How the Stack System Works
 
 A residential plumbing stack serves two functions simultaneously. The lower portion carries wastewater down to the sewer main or septic tank. The upper portion — extending through the roof — acts as a vent, allowing air into the drainage system so water flows freely instead of creating a vacuum that stalls drains.
 
-Most homes built before the 1970s have cast iron stacks. Homes from the 1970s onward typically use ABS or PVC. The material matters enormously for repair options and costs.
+Most homes built before the 1970s have cast iron stacks. Homes from the 1970s onward usually use ABS or PVC. The material matters enormously for repair options and costs.
 
 Cast iron lasts roughly 50 to 75 years before interior corrosion thins the walls enough to cause problems. If your home is approaching that age range and you are seeing issues, expect that the problem will only get worse.
 
@@ -44,7 +44,7 @@ Stack failures announce themselves in predictable ways:
 
 **Wet spots on walls or ceilings.** The stack runs vertically through the house, usually hidden in a wall chase or closet. Leaks show up as damp drywall, peeling paint, or stains near the pipe run.
 
-**Foundation or basement water.** Below-grade stack failures can saturate the soil under your slab or leak into the basement. You might notice standing water, a persistent damp smell, or patches of unusually green grass in the yard over the sewer line.
+**Foundation or basement water.** Below-grade stack failures can saturate the soil under your slab or leak into the basement. You might notice standing water, a persistent damp smell, or patches of unusually green grass in the yard over the [sewer line](/blog/sewer-plumbing-repair-guide-what-to-know/).
 
 ## Diagnosing the Specific Problem
 
@@ -62,7 +62,7 @@ Some stack-related fixes are within reach for a handy homeowner.
 
 ### Clearing a Vent Blockage
 
-If the vent pipe exit on the roof is blocked, you can usually clear it with a garden hose or a plumbing snake fed from the top. Wear non-slip shoes, use a roof ladder properly, and have someone on the ground watching. This is a straightforward fix that resolves many gurgling and slow-drain complaints.
+If the vent pipe exit on the roof is blocked, you can usually clear it with a garden hose or a plumbing snake fed from the top. Wear non-slip shoes, use a roof ladder properly, and have someone on the ground watching. This is a simple fix that resolves many gurgling and slow-drain complaints.
 
 ### Replacing a PVC or ABS Section
 

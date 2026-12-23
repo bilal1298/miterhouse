@@ -1,6 +1,6 @@
 ---
-title: "Ceramic Flooring Installation Cost: What to Expect in 2026"
-description: "From subfloor prep to final trim — a practical guide to ceramic flooring installation cost with real costs and pro tips."
+title: "Ceramic Floor Tile Installation: $5–$15/SF, Line by Line"
+description: "Ceramic floor tile costs $5–$15 per square foot installed, with most jobs at $7–$10. What labor, subfloor prep, and extras add, with room-by-room examples."
 author: daniel-ware
 category: flooring-tile
 tags:
@@ -39,7 +39,7 @@ The [Tile Council of North America](https://www.tcnatile.com/) publishes detaile
 
 ## Labor Costs: Why Tile Installation Isn't Cheap
 
-Professional tile installation runs $4 to $8 per square foot for straightforward floor work. That labor cost reflects several realities:
+Professional tile installation runs $4 to $8 per square foot for simple floor work. That labor cost reflects several realities:
 
 **It's skilled work.** Setting tile that's flat, evenly spaced, and properly bonded requires experience. A tiler who charges $6/sq ft and has 10 years of experience will produce a dramatically better result than someone charging $3/sq ft who started last year.
 
@@ -56,13 +56,13 @@ For tile over plywood, you need cement backer board (Durock, HardieBacker, or eq
 Mixing and spreading thinset mortar, setting each tile, maintaining consistent spacing, cutting tiles around obstacles, and checking level constantly. Larger tiles (12x24 and bigger) require more care because any lippage (height difference between adjacent tiles) is immediately visible.
 
 ### Grouting: $1–$2/sq ft
-After thinset cures (typically 24 hours), grout fills the joints. This includes mixing, applying, cleaning excess, and shaping the grout lines. Sanded grout for joints 1/8 inch and wider, unsanded for narrower joints.
+After thinset cures (usually 24 hours), grout fills the joints. This includes mixing, applying, cleaning excess, and shaping the grout lines. Sanded grout for joints 1/8 inch and wider, unsanded for narrower joints.
 
 ## The Extras That Inflate Your Quote
 
 Beyond the per-square-foot basics, these additions commonly appear on tile installation estimates:
 
-**Demolition of existing flooring**: $2–$4/sq ft. Removing old tile is loud, dusty, and labor-intensive. Old mortar beds need scraping or grinding. If your home was built before 1980, [old flooring may contain asbestos](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/), requiring professional testing before removal.
+**Demolition of existing flooring**: $2–$4/sq ft. Removing old tile is loud, dusty, and labor-intensive. Old mortar beds need scraping or grinding. If your home was built before 1980, old flooring may contain asbestos, requiring professional testing before removal.
 
 **Backer board installation**: $2–$3/sq ft if not included in the base labor quote. Some installers include it; others list it separately.
 
@@ -97,7 +97,7 @@ Entryways take extreme abuse — wet shoes, tracked dirt, salt in winter. Porcel
 
 ## DIY Ceramic Tile Installation: Realistic Assessment
 
-I've tiled three floors and two shower surrounds myself. Here's my honest take.
+Here's an honest take on what a first-timer can and can't handle.
 
 **What's genuinely manageable:**
 - A bathroom floor in a standard rectangular room with minimal cuts
@@ -137,7 +137,7 @@ Tile is a long-term investment — quality ceramic and porcelain floors last 20 
 
 **For resale value:** Neutral colors (grays, warm whites, light beiges) in mid-to-large formats have the broadest appeal. Trendy patterns and bold colors can date quickly. This matters if you're thinking about your [bathroom remodel's return on investment](/blog/bathroom-remodel-return-on-investment/).
 
-**For comfort:** Tile is hard and cold. If this bothers you, radiant heat (during installation) or quality area rugs (after) are the only real solutions. Budget LVP that mimics tile gives you the look without the cold feet, if comfort is your priority.
+**For comfort:** Tile is hard and cold. If this bothers you, radiant heat (during installation) or quality area rugs (after) are the only real solutions. Budget [LVP that mimics tile](/blog/lvp-flooring-installation-pricing-guide-for-homeowners/) gives you the look without the cold feet, if comfort is your priority.
 
 ## Getting the Best Price on Ceramic Tile
 

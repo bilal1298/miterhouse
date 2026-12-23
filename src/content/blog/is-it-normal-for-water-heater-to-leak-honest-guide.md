@@ -1,5 +1,5 @@
 ---
-title: "Is It Normal for Water Heater to Leak: Honest Guide"
+title: "Water Heater Leaking? Tell Condensation From Real Failure"
 description: "Not all water around a heater means it's failing. A 10-minute inspection with a flashlight distinguishes harmless condensation from leaks that demand action."
 author: daniel-ware
 category: plumbing-electrical
@@ -56,7 +56,7 @@ The cold water inlet and hot water outlet at the top of the heater connect via t
 
 The TPR valve is a safety device on the side or top of the tank that opens automatically if temperature or pressure exceeds safe limits. It has a discharge pipe that routes water to the floor or exterior.
 
-**Normal TPR discharge** happens rarely — only when actual over-temperature or over-pressure conditions occur. If your TPR is dripping constantly, something is wrong:
+**Normal TPR discharge** happens rarely — only when actual over-temperature or over-pressure conditions occur. If your [TPR is dripping constantly](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/), something is wrong:
 
 - The water temperature is too high (thermostat set above 150 degrees or thermostat malfunction)
 - The incoming water pressure exceeds 80 psi (check with a $10 pressure gauge on a hose bib)
@@ -77,7 +77,7 @@ The drain valve at the bottom of the tank is used for [flushing sediment](/blog/
 
 The anode rod screws into the top of the tank. If the threads have corroded or the anode rod was not properly tightened during installation, water can seep around the port.
 
-**The fix:** Tighten the anode rod with a 1-1/16 inch socket. If the threads are too corroded to seal, apply Teflon tape or pipe thread sealant and retighten. While you have access, check the [condition of the anode rod itself](/blog/how-often-should-i-flush-my-water-heater-honest-guide/) — if it is depleted, replace it.
+**The fix:** Tighten the anode rod with a 1-1/16 inch socket. If the threads are too corroded to seal, apply Teflon tape or pipe thread sealant and retighten. While you have access, check the condition of the anode rod itself — if it is depleted, replace it.
 
 ### 5. Internal Tank (Bottom or Sides)
 
@@ -85,13 +85,13 @@ This is the one you do not want. When the glass lining inside the tank cracks an
 
 **What you see:** Water pooling under the tank with no identifiable source from fittings, valves, or the TPR. The water appears at the base or along a seam.
 
-**The fix:** There is no fix. A leaking tank cannot be repaired. The lining has failed, the steel is corroding, and the problem will only get worse. Shut off the fuel source and cold water supply, drain the tank, and [replace the unit](/blog/installing-tank-water-heater-what-to-know-first/).
+**The fix:** There is no fix. A leaking tank cannot be repaired. The lining has failed, the steel is corroding, and the problem will only get worse. Shut off the fuel source and cold water supply, drain the tank, and replace the unit.
 
 Average tank life is 8 to 12 years. If your tank is in that range and leaking from the body, replacement is the only option.
 
 ### 6. Internal Condensation Dripping onto the Burner Tray (Gas Only)
 
-On gas water heaters, internal condensation can drip onto the burner assembly and sizzle, creating the sound and smell of a leak. Water may pool on the burner tray and drip out of the access panel.
+On gas water heaters, internal condensation can drip onto the burner assembly and sizzle, creating the sound and smell of a leak (one of several [noises a water heater makes](/blog/the-real-deal-on-why-is-water-heater-making-noise/)). Water may pool on the burner tray and drip out of the access panel.
 
 **Is this serious?** Usually not, if it happens during heavy recovery (heating a full tank of cold water). If it happens constantly, excessive condensation may indicate a vent draft problem or oversized flue, which reduces efficiency and can create carbon monoxide risks.
 
@@ -109,7 +109,7 @@ This process eliminates guesswork and prevents you from replacing a perfectly go
 ## When to Act vs. When to Watch
 
 **Act immediately:**
-- Water is leaking from the tank body — this will get worse, and a sudden failure can dump 40 to 50 gallons onto your floor
+- Water is leaking from the tank body — this will get worse, and a sudden failure can dump 40 to 50 gallons onto your floor, so [shut the heater off](/blog/how-to-shut-off-water-heater-without-wrecking-anything/) now
 - The TPR valve is discharging continuously — this indicates a dangerous temperature or pressure condition
 - Water is near any electrical connections or the electrical panel
 
@@ -127,7 +127,7 @@ According to [EPA WaterSense guidelines](https://www.epa.gov/watersense), a smal
 
 Annual maintenance dramatically reduces leak risk:
 
-- Flush sediment to prevent [internal corrosion](/blog/how-often-should-i-flush-my-water-heater-honest-guide/)
+- Flush sediment to prevent internal corrosion
 - Check the anode rod every 3 to 5 years and replace when depleted
 - Test the TPR valve annually by lifting the lever briefly — water should flow freely, then stop when you release it
 - Inspect all fittings and connections for signs of corrosion or mineral buildup

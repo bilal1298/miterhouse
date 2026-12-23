@@ -1,5 +1,5 @@
 ---
-title: "The Real Deal on Water Damaged Cabinets"
+title: "Water-Damaged Cabinets: When Repair Beats Replacement"
 description: "Solid wood cabinets caught early can be repaired for $20–$75. Swollen particleboard needs replacing. Here's how to tell the difference."
 author: daniel-ware
 category: plumbing-electrical
@@ -27,7 +27,7 @@ Water damaged cabinets are one of the most common kitchen and bathroom problems 
 
 Before deciding on a repair approach, you need to understand the extent of the damage. Open all cabinet doors and drawers in the affected area and examine:
 
-**The cabinet floor (bottom panel).** This is typically the first surface to show damage from a under-sink leak or dishwasher failure. Press firmly with your finger. If the material gives, feels spongy, or has delaminated (layers separating), that panel needs replacement. If it is damp but still firm, drying may save it.
+**The cabinet floor (bottom panel).** This is usually the first surface to show damage from a under-sink leak or dishwasher failure. Press firmly with your finger. If the material gives, feels spongy, or has delaminated (layers separating), that panel needs replacement. If it is damp but still firm, drying may save it.
 
 **The side panels and kick plate.** Water wicks upward through particleboard and MDF. Check how high the moisture has traveled by pressing the material at various heights. Staining without softness is cosmetic. Softness, swelling, or delamination is structural.
 
@@ -65,7 +65,7 @@ If the damage is limited to surface staining and the structural material is soun
 
 4. **Address staining.** Water stains on wood can be treated with oxalic acid (wood bleach), available at hardware stores for $10 to $15. Mix according to directions, apply to the stain, let it work for 30 minutes, then neutralize and rinse. This removes most water marks from bare wood.
 
-5. **Sand and refinish.** Lightly sand the affected areas with 120-grit sandpaper, then apply matching stain (if needed) and at least two coats of polyurethane or the original finish type. For painted cabinets, prime with a stain-blocking primer and repaint.
+5. **Sand and refinish.** Lightly sand the affected areas with 120-grit sandpaper, then apply matching stain (if needed) and at least two coats of polyurethane or the original finish type. For [painted cabinets](/blog/cabinet-painting-pricing-guide-for-homeowners/), prime with a stain-blocking primer and repaint.
 
 **Cost: $20–$75 in materials per cabinet section.** Most of that is finish product.
 
@@ -77,7 +77,7 @@ When some parts of the cabinet are damaged but the basic box structure is sound,
 
 **Replacing the cabinet floor panel:**
 1. Remove the cabinet contents, shelves, and any plumbing connections
-2. Cut out the damaged floor panel with a circular saw set to the panel thickness (typically 1/2 inch or 3/4 inch)
+2. Cut out the damaged floor panel with a circular saw set to the panel thickness (usually 1/2 inch or 3/4 inch)
 3. Cut a new panel from exterior-grade plywood (better water resistance than standard plywood)
 4. Install the new panel, securing it with screws and construction adhesive to the cabinet sides
 5. Seal all edges with polyurethane or waterproof sealant
@@ -111,7 +111,7 @@ Mold in water-damaged cabinets is common and requires prompt attention.
 
 **Mold on the wall behind cabinets** requires removing the cabinet to access the wall. Cut out any moldy drywall, treat the framing, dry completely, and install new drywall before reinstalling the cabinet.
 
-If mold covers more than 10 square feet, or if you see mold and also notice musty odors in other rooms, professional mold assessment is recommended.
+If mold covers more than 10 square feet, or if you see mold and also notice musty odors in other rooms, [professional mold assessment](/blog/mold-damage-repairs-a-homeowners-guide/) is recommended.
 
 ## Prevention After Repair
 
@@ -121,7 +121,7 @@ Once your cabinets are repaired or replaced, take these steps to prevent a repea
 
 **Use braided stainless steel supply lines.** Replace any rubber or plastic supply connections under the sink with braided stainless steel ($8–$15 each). They are more durable and less likely to fail.
 
-**Fix leaks immediately.** A drip that seems minor — a slow faucet leak, a damp spot at a drain connection — is the beginning of cabinet damage. Address it the day you notice it.
+**Fix leaks immediately.** A [drip that seems minor](/blog/plumbing-water-leak-repair-guide-what-to-know/) — a slow faucet leak, a damp spot at a drain connection — is the beginning of cabinet damage. Address it the day you notice it.
 
 **Seal cabinet interiors.** Apply a coat of polyurethane or waterproof sealant to the floor and lower 6 inches of the inside of under-sink cabinets. This creates a moisture barrier that buys you time to notice and fix a leak before it damages the structure.
 

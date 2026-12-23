@@ -1,5 +1,5 @@
 ---
-title: "Master Plumbing Repair: DIY or Call a Pro?"
+title: "Main Water and Sewer Line Repairs: $500 to $5,000+"
 description: "Master plumbing repairs — main lines, sewer, water heater — cost $500–$5,000+. Here's what homeowners can safely tackle vs. what requires a licensed plumber."
 author: daniel-ware
 category: plumbing-electrical
@@ -42,17 +42,17 @@ Not all plumbing repairs are equal. Here is how to distinguish fixture-level wor
 - Water heater replacement (especially gas-powered)
 - Main shutoff valve replacement
 - Repipe of major branch lines (supply or drain)
-- Vent stack repair or modification
+- [Vent stack repair](/blog/plumbing-stack-repairs-a-homeowners-guide/) or modification
 - Sump pump installation or replacement
 - Backflow preventer installation
 - Gas line work of any kind
 
-The distinction matters because master plumbing work typically requires a permit, must meet specific code requirements, and involves systems where a mistake can cause flooding, sewage backup, or in the case of gas lines, a serious safety hazard. The [NFPA electrical and fire codes](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70) intersect with plumbing in areas where water heaters, gas lines, and electrical connections meet.
+The distinction matters because master plumbing work usually requires a permit, must meet specific code requirements, and involves systems where a mistake can cause flooding, sewage backup, or in the case of gas lines, a serious safety hazard. The [NFPA electrical and fire codes](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70) intersect with plumbing in areas where water heaters, gas lines, and electrical connections meet.
 
 ## Common Master Plumbing Problems and Their Costs
 
 ### Main Water Line Issues
-The main water supply from the street to your house is typically copper, galvanized steel, or (in newer homes) PEX or CPVC. When it fails, water pressure drops throughout the house or you see wet spots in the yard.
+The main water supply from the street to your house is usually copper, galvanized steel, or (in newer homes) PEX or CPVC. When it fails, water pressure drops throughout the house or you see wet spots in the yard.
 
 - **Pinhole leak repair:** $200-$600 for a spot repair
 - **Section replacement:** $500-$1,500 depending on length and material
@@ -77,7 +77,7 @@ When a water heater fails, it affects every hot water fixture in the house. Repl
 - **Expansion tank (often now required by code):** $100-$300 added to any water heater install
 
 ### Main Shutoff Valve Replacement
-The main shutoff valve controls all water entering the house. When it fails (cannot close fully, leaks at the stem, or seizes), it needs replacement. This requires shutting off water at the street (which may require the water utility), so it is typically a professional job.
+The main shutoff valve controls all water entering the house. When it fails (cannot close fully, leaks at the stem, or seizes), it needs replacement. This requires shutting off water at the street (which may require the water utility), so it is usually a professional job.
 
 - **Gate valve to ball valve replacement:** $200-$500
 - **If the street-side shutoff also needs work:** $300-$600 additional
@@ -86,7 +86,7 @@ The main shutoff valve controls all water entering the house. When it fails (can
 
 Even within the master plumbing category, there are tasks a prepared homeowner can manage.
 
-**Replacing supply line shut-off valves under sinks and toilets.** These are the small valves on the supply lines to individual fixtures. Turn off the main water supply, drain the line, and swap the old valve for a new quarter-turn ball valve. Materials cost $10-$20 per valve. These fail frequently and replacing them is straightforward compression fitting or soldering work.
+**Replacing supply line shut-off valves under sinks and toilets.** These are the small valves on the supply lines to individual fixtures. Turn off the main water supply, drain the line, and swap the old valve for a new quarter-turn ball valve. Materials cost $10-$20 per valve. These fail frequently and replacing them is simple compression fitting or soldering work.
 
 **Clearing a main drain with a rental snake.** A 50-foot or 100-foot power drain snake, rented from a home improvement store for $40-$75 per day, can clear many main line blockages. Feed the cable through a cleanout access point (a capped pipe, usually in the basement or outside near the foundation). This is messy work and there is a learning curve to operating the snake, but it is a legitimate DIY option for accessible drain clogs.
 
@@ -124,7 +124,7 @@ Certain situations are non-negotiable -- call a professional:
 
 ## Emergency vs. Scheduled Plumbing Work
 
-Emergency plumbing rates are typically 1.5 to 2 times standard rates. Before calling for emergency service, determine if you can safely stop the problem temporarily:
+Emergency plumbing rates run 1.5 to 2 times standard rates. Before calling for emergency service, determine if you can safely stop the problem temporarily:
 
 - **Main water line leak:** Shut off the main valve and schedule a normal appointment
 - **Sewer backup:** Stop using water and drains, clean up any overflow, and call during business hours if the situation is stable

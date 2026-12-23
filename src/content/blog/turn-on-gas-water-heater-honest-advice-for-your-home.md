@@ -1,5 +1,5 @@
 ---
-title: "Turn on Gas Water Heater: Honest Advice for Your Home"
+title: "How to Turn On a Gas Water Heater in 10 Minutes"
 description: "Lighting a gas water heater takes 10 minutes and no tools. Standing pilot and electronic ignition covered, plus what to do when it won't stay lit."
 author: daniel-ware
 category: plumbing-electrical
@@ -34,7 +34,7 @@ Run through these before touching the gas valve:
 
 **Check the vent pipe.** Make sure the metal exhaust vent above the water heater is connected at all joints and not disconnected or crushed. Exhaust gases must have a clear path out. Per [OSHA safety requirements](https://www.osha.gov/), proper ventilation is mandatory when operating gas appliances.
 
-**Verify the gas supply valve is open.** Follow the gas line from the wall to the water heater. There is a shutoff valve — typically a lever handle. Parallel to the pipe means open; perpendicular means closed. Turn it to the open position if it is not already.
+**Verify the gas supply valve is open.** Follow the gas line from the wall to the water heater. There is a shutoff valve — usually a lever handle. Parallel to the pipe means open; perpendicular means closed. Turn it to the open position if it is not already.
 
 ## Lighting a Standing Pilot Water Heater
 
@@ -42,7 +42,7 @@ Most water heaters manufactured before 2010 and many current economy models use 
 
 ### Step 1: Set the Gas Valve to Off
 
-The gas control valve is the large knob on the front or side of the water heater, typically at knee height. Turn it to the "OFF" position and wait a full 5 minutes. This allows any residual gas in the combustion chamber to dissipate. Do not skip this wait — it exists to prevent a flash ignition.
+The gas control valve is the large knob on the front or side of the water heater, usually at knee height. Turn it to the "OFF" position and wait a full 5 minutes. This allows any residual gas in the combustion chamber to dissipate. Do not skip this wait — it exists to prevent a flash ignition.
 
 ### Step 2: Set the Temperature Dial
 
@@ -74,7 +74,7 @@ Turn the gas valve from "PILOT" to "ON." You should hear the main burner ignite 
 
 Turn the temperature dial to your desired setting. The Department of Energy recommends 120 degrees Fahrenheit — hot enough for comfort, low enough to prevent scalding and reduce energy costs. Per the [Department of Energy's water heating guide](https://www.energy.gov/energysaver/water-heating), each 10-degree reduction saves 3–5% on water heating costs.
 
-Most dials are marked "A" through "E" or "warm" to "hot" rather than specific temperatures. "B" or the midpoint typically corresponds to approximately 120 degrees. You can verify by running hot water at a faucet for 2 minutes and checking with a cooking thermometer.
+Most dials are marked "A" through "E" or "warm" to "hot" rather than specific temperatures. "B" or the midpoint usually corresponds to approximately 120 degrees. You can verify by running hot water at a faucet for 2 minutes and checking with a cooking thermometer.
 
 ## Lighting an Electronic Ignition Water Heater
 
@@ -89,11 +89,11 @@ The process is simpler:
 
 If the electronic ignition fails to light, many units display error codes through an LED indicator on the gas valve. Check your manual for code meanings. Common causes of ignition failure include a dead igniter (replacement part: $30–$60) or a failed gas valve control module.
 
-For more on water heater status light issues, check our guide on [Honeywell water heater no status light](/blog/honeywell-hot-water-heater-no-status-light-a-practical-guide/).
+For more on water heater status light issues, check the guide on [Honeywell water heater no status light](/blog/honeywell-hot-water-heater-no-status-light-a-practical-guide/).
 
 ## How Long Until You Have Hot Water
 
-After the burner fires, a standard 40-gallon gas water heater takes 30–40 minutes to heat from cold to full temperature. A 50-gallon tank takes 40–50 minutes. Recovery rate (how fast the heater reheats after use) is typically 30–40 gallons per hour for gas units.
+After the burner fires, a standard 40-gallon gas water heater takes 30–40 minutes to heat from cold to full temperature. A 50-gallon tank takes 40–50 minutes. Recovery rate (how fast the heater reheats after use) runs 30–40 gallons per hour for gas units.
 
 If you are turning on the water heater after a long vacancy, run the hot water at a faucet for a minute first to flush any stale water from the lines.
 
@@ -105,7 +105,7 @@ This is the most common frustration homeowners face. The pilot lights, you hold 
 
 The thermocouple is a small copper tube that sits in the pilot flame. It generates a tiny electrical voltage when heated, telling the gas valve to stay open. When it fails, the gas valve shuts off as soon as you release the knob.
 
-**DIY replacement:** Turn off the gas. Unscrew the thermocouple from the gas valve (one nut, typically 7/16" wrench) and from the pilot assembly bracket. Take it to the hardware store to match the length. Universal thermocouples cost $10–$20. Install the replacement, making sure the tip sits squarely in the pilot flame path. Do not overtighten the connection — snug plus a quarter turn is sufficient.
+**DIY replacement:** Turn off the gas. Unscrew the thermocouple from the gas valve (one nut, usually 7/16" wrench) and from the pilot assembly bracket. Take it to the hardware store to match the length. Universal thermocouples cost $10–$20. Install the replacement, making sure the tip sits squarely in the pilot flame path. Do not overtighten the connection — snug plus a quarter turn is sufficient.
 
 ### Dirty Pilot Assembly
 
@@ -119,9 +119,9 @@ A strong draft in the room can blow out the pilot. Check for open windows, runni
 
 ### Failed Gas Valve
 
-If a new thermocouple does not solve the problem and the pilot assembly is clean, the gas control valve itself may be faulty. This is a professional repair — gas valve replacement runs $150–$300 for the part plus labor. On a water heater over 8–10 years old, it is worth comparing this cost to full replacement.
+If a new thermocouple does not solve the problem and the pilot assembly is clean, the gas control valve itself may be faulty. This is a professional repair — [gas valve replacement](/blog/gas-valve-replacement-cost-breakdown-real-numbers/) runs $150–$300 for the part plus labor. On a water heater over 8–10 years old, it is worth comparing this cost to full replacement.
 
-Check our guide on [gas smell without visible leaks](/blog/water-heater-smells-like-gas-but-no-leak-honest-guide/) for related diagnostic steps.
+Check the guide on [gas smell without visible leaks](/blog/water-heater-smells-like-gas-but-no-leak-honest-guide/) for related diagnostic steps.
 
 ## Situations Where You Should Not DIY
 
@@ -131,7 +131,7 @@ Call a licensed plumber or HVAC technician in these cases:
 - **The water heater is newly installed.** First-time gas hookup should be inspected by a professional to verify the gas connection, venting, and code compliance per the [International Residential Code](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/).
 - **The vent pipe is damaged, disconnected, or improperly routed.** Backdrafting is a carbon monoxide hazard.
 - **You see scorch marks or melted components.** These indicate past unsafe combustion events that need professional evaluation.
-- **The water heater is making banging, popping, or rumbling sounds.** Sediment buildup at the bottom of the tank can trap gas bubbles that pop violently — this tank needs flushing or replacement. See our guide on [water heater running constantly](/blog/water-heater-constantly-running-a-diyers-honest-take/).
+- **The water heater is making banging, popping, or rumbling sounds.** Sediment buildup at the bottom of the tank can trap gas bubbles that pop violently — this tank needs flushing or replacement. See the guide on [water heater running constantly](/blog/water-heater-constantly-running-a-diyers-honest-take/).
 
 ## Seasonal Startup Tips
 
@@ -145,6 +145,6 @@ If you have shut down the water heater for a vacation home or extended absence:
 3. Check all visible connections for drips after the tank is full and pressurized.
 4. Light using the steps above and monitor the first full heating cycle — listen for unusual sounds and check for leaks around the drain valve and connections.
 
-For ongoing water heater maintenance and leak issues, check our guides on [blow off valve leaking](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/) and [water heater repair options](/blog/water-heater-plano-repair-diy-or-call-a-pro/).
+For ongoing water heater maintenance and leak issues, check the guides on [blow off valve leaking](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/) and [water heater repair options](/blog/water-heater-plano-repair-diy-or-call-a-pro/).
 
 Turning on a gas water heater is a basic homeowner skill that saves you a $100+ service call every time you need it. Learn the process for your specific model, respect the safety steps, and keep a long-reach lighter in the utility closet.

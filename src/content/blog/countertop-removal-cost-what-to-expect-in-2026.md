@@ -33,7 +33,7 @@ The easiest removal. Laminate counters weigh less than 5 pounds per linear foot,
 
 **DIY process:** Turn off water, disconnect supply lines and drain. Remove the sink (or take the whole assembly out together). Find the screws driven up through corner blocks inside the cabinets — remove them. Slice the caulk along the backsplash with a utility knife. Lift straight up and out.
 
-Pre-formed laminate with an integrated backsplash usually comes out in one or two pieces. Save yourself the $150–$300 and do this one.
+[Pre-formed laminate](/blog/laminate-countertop-replacement-cost-breakdown-real-numbers/) with an integrated backsplash usually comes out in one or two pieces. Save yourself the $150–$300 and do this one.
 
 ### Tile
 
@@ -47,7 +47,7 @@ Disconnect plumbing, score the caulk line at the wall, remove screws from below.
 
 **Professional:** $300–$700 | **DIY:** $0–$50 (with helpers) | **Time:** 2–4 hours
 
-The hardest removal due to weight. A 10-foot granite slab at 1.25 inches thick weighs roughly 200 pounds and cracks if flexed — it must be lifted evenly, never pried from one end.
+The hardest removal due to weight. A [10-foot granite slab](/blog/replace-granite-countertop-cost-what-to-expect-in-2026/) at 1.25 inches thick weighs roughly 200 pounds and cracks if flexed — it must be lifted evenly, never pried from one end.
 
 **DIY process:** Disconnect plumbing. Cut the caulk seal between counter and wall, and between counter and cabinets. Check underneath for silicone adhesive pads or clips. Work a thin pry bar gently between the counter and cabinet top around the full perimeter to break the adhesive bond. Then lift straight up with at least two people (three for a long section).
 
@@ -93,7 +93,7 @@ If you're hiring removal, confirm whether disposal is included. Many charge $50�
 
 **Cabinet damage.** The most common issue, especially with stone counters silicone-mounted to cabinet tops. Go slow, use a thin pry bar, work evenly. A damaged face frame costs $50–$200 to repair; a damaged cabinet box runs $200–$500 to replace.
 
-**Hidden plumbing problems.** With the counter off, you have access to connections and the wall behind the backsplash. Inspect for leaks, corrosion, or outdated connections. Fixing a slow leak now is far cheaper than discovering it after new counters go in.
+**Hidden plumbing problems.** With the counter off, you have access to connections and the wall behind the backsplash. Inspect for leaks, corrosion, or [outdated connections](/blog/kitchen-plumbing-remodel-a-diyers-honest-take/). Fixing a slow leak now is far cheaper than discovering it after new counters go in.
 
 **Backsplash damage.** Removing the counter may pull the bottom row of backsplash tiles off the wall. If you're replacing the backsplash too, no problem. If you're keeping it, cut the caulk joint carefully and pry the counter away from the wall — not down.
 

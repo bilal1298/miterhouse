@@ -1,5 +1,5 @@
 ---
-title: "Westside Kitchen and Bath: What Homeowners Should Know"
+title: "Planning a Kitchen and Bath Remodel on One Budget"
 description: "A combined kitchen and bath remodel costs $15,000–$50,000, with kitchens taking 60–70% of the budget. Here's how to sequence it and avoid scope creep."
 author: daniel-ware
 category: kitchen-bath-remodeling
@@ -22,11 +22,11 @@ draft: false
 
 Kitchen and bath renovations are the two highest-impact home improvements you can make, both for daily livability and resale value. A combined kitchen and bathroom remodel runs $15,000 to $50,000 for most homeowners, depending on whether you are refreshing surfaces or gutting to the studs. The kitchen alone accounts for 60 to 70 percent of that budget because it involves more cabinetry, countertop space, and appliances.
 
-Whether you are working with a local showroom or managing the project yourself, this guide covers what drives costs, where to prioritize your budget, and the sequencing that keeps a dual renovation from turning into chaos.
+With a local showroom or on your own, here's what drives costs, where to prioritize your budget, and the sequencing that keeps a dual renovation from turning into chaos.
 
 ## Planning a Kitchen and Bath Together
 
-Renovating both rooms simultaneously has advantages if you manage it right. You get volume pricing on labor (contractors prefer larger jobs), coordinate trades efficiently (the plumber is already on site), and compress the overall disruption window into one painful period instead of two.
+[Renovating both rooms simultaneously](/blog/the-real-deal-on-remodel-kitchen-and-bath/) has advantages if you manage it right. You get volume pricing on labor (contractors prefer larger jobs), coordinate trades efficiently (the plumber is already on site), and compress the overall disruption window into one painful period instead of two.
 
 The flip side: you lose both your kitchen and a bathroom at the same time. For families, this means eating takeout and sharing one bathroom for 4 to 8 weeks. Plan for that reality before committing to a simultaneous timeline.
 
@@ -82,7 +82,7 @@ When you renovate a kitchen and bathroom together, you can create a cohesive loo
 
 ## Hiring for a Combined Project
 
-A general contractor who handles both rooms is typically more efficient than hiring separate specialists. They coordinate the plumber, electrician, tile installer, and other subs across both rooms and manage the schedule.
+A general contractor who handles both rooms is usually more efficient than hiring separate specialists. They coordinate the plumber, electrician, tile installer, and other subs across both rooms and manage the schedule.
 
 When evaluating contractors for a kitchen and bath project:
 
@@ -132,7 +132,7 @@ This 5-6 week timeline assumes a professional crew working full days. Add 2-3 we
 
 ## Where to Save Without Regret
 
-Having done this type of project, here are the savings that actually work:
+Here are the savings that actually work:
 
 **Do your own demolition.** Between two rooms, DIY demo saves $1,000 to $2,500 in labor. It is satisfying, requires no special skill, and only requires caution around plumbing and electrical connections. Rent a dumpster ($300-$500 for a week) rather than making countless trips to the dump.
 
@@ -146,7 +146,7 @@ Having done this type of project, here are the savings that actually work:
 
 ## Return on Investment
 
-Kitchen and bath renovations consistently rank among the highest-ROI projects. A mid-range kitchen remodel typically recoups 60 to 80 percent of its cost at resale, and a bathroom remodel returns 55 to 70 percent. The daily quality-of-life improvement during the years you live with the upgrade is the real payoff.
+Kitchen and bath renovations consistently rank among the highest-ROI projects. A mid-range kitchen remodel usually recoups 60 to 80 percent of its cost at resale, and a bathroom remodel returns 55 to 70 percent. The daily quality-of-life improvement during the years you live with the upgrade is the real payoff.
 
 Our [master bathroom remodel cost analysis](/blog/master-bathroom-remodel-cost/) breaks down the financial case for bathroom renovations specifically, including regional variations in ROI.
 

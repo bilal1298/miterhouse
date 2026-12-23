@@ -1,6 +1,6 @@
 ---
-title: "How to Install Water Shut Off Valve for Toilet the Right Way"
-description: "Considering how to install water shut off valve for toilet? Here are the actual numbers, common pitfalls, and what most guides leave out."
+title: "Replace a Toilet Shut-Off Valve in an Hour for Under $30"
+description: "A toilet shut-off valve swap takes 30–60 minutes and $10–$30 in parts, versus $100–$250 for a plumber. Valve types, the install, and when to call a pro."
 author: daniel-ware
 category: kitchen-bath-remodeling
 tags:
@@ -44,7 +44,7 @@ For most homeowners, a quarter-turn compression valve is the right choice. It is
 Gather everything before you start. Having to make a hardware store run with the water turned off is not fun.
 
 **Parts:**
-- Quarter-turn compression shut-off valve (match the inlet size to your supply pipe — typically 1/2-inch — and the outlet to your toilet supply line — typically 3/8-inch)
+- Quarter-turn compression shut-off valve (match the inlet size to your supply pipe — usually 1/2-inch — and the outlet to your toilet supply line — usually 3/8-inch)
 - New toilet supply line (stainless steel braided, $5-$10 — replace it while you are in there)
 - Teflon tape
 
@@ -93,7 +93,7 @@ Check that the pipe is round. Old copper supply stubs can get dented or out-of-r
 4. Hand-tighten the compression nut onto the valve body
 5. Hold the valve body with one wrench and tighten the compression nut with the other — one full turn past hand-tight is usually sufficient
 
-This is where most DIYers make the critical mistake: over-tightening. A compression fitting seals by deforming the brass ferrule around the pipe. Once it is deformed, you cannot undo or redo it. Over-tightening cracks the ferrule or distorts the valve seat, causing the leak you were trying to prevent.
+This is where most DIYers make the critical mistake: over-tightening. A [compression fitting](/blog/how-to-install-compression-fitting-the-right-way/) seals by deforming the brass ferrule around the pipe. Once it is deformed, you cannot undo or redo it. Over-tightening cracks the ferrule or distorts the valve seat, causing the leak you were trying to prevent.
 
 **For a push-fit valve:**
 
@@ -122,11 +122,11 @@ Let water run for a few minutes, then check again. Some very slow leaks only app
 
 ## When to Call a Plumber Instead
 
-This is a straightforward job for most homeowners, but a few situations warrant calling a professional:
+This is a manageable job for most homeowners, but a few situations warrant calling a professional:
 
 - **The supply pipe is galvanized steel.** Compression fittings do not work reliably on corroded galvanized pipe. A plumber can adapt the connection or replace the supply stub.
 - **The pipe is recessed too far into the wall.** If there is not enough pipe protruding (less than 1/2 inch), the valve cannot grip. A plumber can extend the pipe.
-- **You have polybutylene (gray/blue) pipe.** Standard compression fittings do not work on poly-B. You need specific adapters or a PEX transition.
+- **You have polybutylene (gray/blue) pipe.** Standard compression fittings do not work on poly-B. You need specific adapters or a [PEX transition](/blog/how-much-does-pex-repipe-really-cost/).
 - **The main shut-off valve does not work.** If you cannot stop water flow to the house, do not attempt any valve work. Get the main valve fixed first.
 
 For broader plumbing considerations, our [toilet repair guide](/blog/plumbing-toilet-repair-diy-or-call-a-pro/) covers when other bathroom plumbing jobs are DIY-appropriate versus pro territory.
@@ -149,6 +149,6 @@ Once your new valve is installed, a small amount of regular maintenance keeps it
 
 - **Exercise the valve every 6 months.** Turn it off and back on. Valves that sit in one position for years can seize up — which defeats the entire purpose of having a shut-off valve.
 - **Replace supply lines every 8-10 years.** Braided stainless steel lines can develop micro-cracks in the rubber liner over time. A $7 replacement is cheap insurance against a burst supply line.
-- **Check for drips during seasonal inspections.** A slow drip at a valve connection is an early warning sign. Catching it early means a simple tightening rather than water damage repair.
+- **Check for drips during seasonal inspections.** A slow drip at a valve connection is an early warning sign. Catching it early means a simple tightening rather than [water damage repair](/blog/water-damage-repair-diy-or-call-a-pro/).
 
 Functional shut-off valves at every fixture are one of the most basic but important [waterproofing measures](/blog/water-proofing-services-a-diyers-honest-take/) in your home. When a toilet fill valve fails at 2 AM, a working shut-off valve is the difference between turning a knob and mopping up a flooded bathroom.

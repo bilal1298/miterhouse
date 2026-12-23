@@ -41,7 +41,7 @@ This is where most budgets go sideways:
 - **Grading and leveling:** $0.50–$1.50/sq ft if the ground is rough
 - **Old lawn removal:** $75–$150/day sod cutter rental, or $300–$600 for professional removal
 - **Soil testing:** $15–$30 through your county extension office
-- **Irrigation adjustments:** $200–$500 if sprinkler heads need repositioning
+- **Irrigation adjustments:** $200–$500 if [sprinkler heads](/blog/sprinkler-valve-repair-cost-what-to-expect-in-2026/) need repositioning
 
 ### Labor
 
@@ -70,7 +70,7 @@ The sod is only as good as what's underneath it. Lay fresh rolls over compacted 
 
 **2. Test your soil.** A $15–$30 test through your county extension service tells you exactly what amendments you need. Guessing wastes money on products you may not need and skips ones you do.
 
-**3. Grade the surface.** The ground must slope away from your foundation at roughly 1 inch per foot for the first 6 feet. This is non-negotiable for drainage — skip it and water pools against the house.
+**3. Grade the surface.** The ground must slope away from your foundation at roughly 1 inch per foot for the first 6 feet. This is non-negotiable for drainage — skip it and [water pools against the house](/blog/preventing-water-damage-a-practical-guide/).
 
 **4. Amend the soil.** Spread 2–4 inches of quality topsoil or compost and till it into the top 4–6 inches of existing soil.
 

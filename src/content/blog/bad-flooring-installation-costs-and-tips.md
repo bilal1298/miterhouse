@@ -67,7 +67,7 @@ When problems are too widespread to patch:
 - **Hardwood:** $8–$15/sq ft (300-sq-ft living room = $2,400–$4,500)
 - **LVP:** $4–$9/sq ft (200-sq-ft room = $800–$1,800)
 
-These include new material cost because you can't reuse flooring pulled from a bad install. Laminate and LVP click systems get damaged during removal. Tile breaks during demo. Nail-down hardwood splits when pulled up.
+These include new material cost because you can't reuse flooring pulled from a bad install. Laminate and LVP click systems get damaged during removal. [Tile breaks during demo](/blog/tile-flooring-removal-cost-breakdown-real-numbers/). Nail-down hardwood splits when pulled up.
 
 ## The Five Causes Behind Almost Every Bad Floor
 
@@ -82,7 +82,7 @@ Installers who rush past subfloor work to get to the "real job" create problems 
 
 ### 2. Skipped Acclimation
 
-Hardwood, laminate, and some LVP products need 24–72 hours at room temperature and humidity before installation. Skip this, and the material adjusts after it's down — creating gaps, buckling, or joint failure.
+Hardwood, laminate, and [some LVP products](/blog/lvp-flooring-installation-pricing-guide-for-homeowners/) need 24–72 hours at room temperature and humidity before installation. Skip this, and the material adjusts after it's down — creating gaps, buckling, or joint failure.
 
 ### 3. Missing Expansion Gaps
 
@@ -94,7 +94,7 @@ The [Tile Council of North America](https://www.tcnatile.com/) requires 80% thin
 
 ### 5. Wrong Material for the Environment
 
-Laminate in a full bathroom. Solid hardwood directly on concrete. Budget vinyl in a commercial-traffic hallway. These aren't installation errors — they're material selection failures that cause problems regardless of how well the floor goes down.
+[Laminate in a full bathroom](/blog/moisture-damage-laminate-flooring-what-homeowners-should-know/). Solid hardwood directly on concrete. Budget vinyl in a commercial-traffic hallway. These aren't installation errors — they're material selection failures that cause problems regardless of how well the floor goes down.
 
 ## Dealing With a Bad Install
 
@@ -116,7 +116,7 @@ Document everything. Photograph every problem area. Note when issues first appea
 
 ## Pre-Installation Checklist
 
-Run through this before any flooring goes down, whether you're hiring or doing it yourself:
+Run through this before any flooring goes down — hired crew or DIY:
 
 **Subfloor:**
 - Flat within 3/16 inch over 10 feet (use a long straightedge)

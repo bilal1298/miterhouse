@@ -1,6 +1,6 @@
 ---
-title: "Marble Flooring Installation Pricing Guide for Homeowners"
-description: "A no-fluff guide to marble flooring installation cost with real material costs, labor estimates, and the mistakes to skip."
+title: "Marble Floors Cost $15–$40/SF Installed. Worth It?"
+description: "Marble floor tile runs $15–$40 per square foot installed. Costs by marble type, labor, marble-look alternatives, and the rooms where marble is a poor choice."
 author: daniel-ware
 category: kitchen-bath-remodeling
 tags:
@@ -98,7 +98,7 @@ Before committing to marble, consider what you're actually getting versus altern
 | Resale value impact | High in premium homes | Good | Moderate |
 | Lifespan | 50–100+ years | 50–75 years | 10–25 years |
 
-The honest assessment: marble-look porcelain tile has become remarkably convincing and delivers 90% of the visual impact at 40–60% of the cost with a fraction of the maintenance. The primary arguments for real marble are tactile quality (natural stone feels different from porcelain), unique character (every tile is genuinely one-of-a-kind), and prestige in high-end homes where buyers expect real materials.
+The honest assessment: [marble-look porcelain tile](/blog/flooring-tiles-installation-cost-breakdown-real-numbers/) has become remarkably convincing and delivers 90% of the visual impact at 40–60% of the cost with a fraction of the maintenance. The primary arguments for real marble are tactile quality (natural stone feels different from porcelain), unique character (every tile is genuinely one-of-a-kind), and prestige in high-end homes where buyers expect real materials.
 
 ## Where Marble Flooring Makes Sense
 
@@ -106,7 +106,7 @@ The honest assessment: marble-look porcelain tile has become remarkably convinci
 
 **Bathrooms.** Marble's natural coolness pairs well with heated floors. Smaller spaces mean lower total cost. The hotel-bathroom luxury feel is worth the maintenance in this room.
 
-**Fireplace surrounds and hearths.** Feature areas where a small amount of marble creates disproportionate visual impact.
+**Fireplace surrounds and hearths.** Feature areas where a [small amount of marble](/blog/fireplace-tile-installation-costs-and-tips/) creates disproportionate visual impact.
 
 **Formal dining rooms.** Low-traffic, low-spill risk (compared to kitchens), and the formal aesthetic matches.
 

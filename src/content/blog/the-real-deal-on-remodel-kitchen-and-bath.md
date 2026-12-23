@@ -1,5 +1,5 @@
 ---
-title: "The Real Deal on Remodel Kitchen and Bath"
+title: "Remodeling Kitchen and Bath Together: Budget and Sequence"
 description: "Remodeling kitchen and bath together saves 10–20% on contractor costs. Here's how to sequence the work, split a $50K budget, and avoid scope creep."
 author: daniel-ware
 category: kitchen-bath-remodeling
@@ -28,11 +28,11 @@ The practical benefits of bundling:
 
 **Shared demolition and disposal costs.** A dumpster rental ($300–$500 for a 10-yard) serves both rooms. Demo labor for both rooms in one mobilization is cheaper than two separate trips.
 
-**Coordinated plumbing work.** If both rooms need plumbing updates — and in homes over 20 years old, they usually do — the plumber prices a package deal lower than two separate service calls. Expect to save $500–$1,500 on plumbing labor by combining.
+**Coordinated plumbing work.** If both rooms need [plumbing updates](/blog/kitchen-plumbing-remodel-a-diyers-honest-take/) — and in homes over 20 years old, they usually do — the plumber prices a package deal lower than two separate service calls. Expect to save $500–$1,500 on plumbing labor by combining.
 
 **Coordinated electrical work.** Same principle. Bringing an electrician out once for both rooms versus twice saves a trip charge ($75–$150) and allows more efficient panel work if both rooms need new circuits.
 
-**General contractor discount.** A larger project justifies a contractor assigning a dedicated crew rather than fitting your small bathroom job between other projects. The overhead percentage (typically 15–25% of project cost) may come down 2–5 points on a combined project.
+**General contractor discount.** A larger project justifies a [contractor](/blog/hiring-a-whole-house-remodel-contractor-red-flags-and-tips/) assigning a dedicated crew rather than fitting your small bathroom job between other projects. The overhead percentage (usually 15–25% of project cost) may come down 2–5 points on a combined project.
 
 **Living disruption consolidation.** You're without a functioning kitchen for 2–4 weeks during a kitchen remodel anyway. Adding a bathroom remodel during that same window means one period of disruption instead of two.
 
@@ -61,7 +61,7 @@ Notice the kitchen takes roughly 60–65% of the combined budget. That's typical
 
 The bathroom is smaller, faster to complete, and less disruptive to daily life. Starting there lets the crew establish a rhythm, reveals any hidden issues (rotten subfloor, outdated plumbing) early when there's still budget flexibility, and gives you one completed room to feel good about while the kitchen is torn apart.
 
-Most contractors complete the bathroom in 1–2 weeks, then shift to the kitchen for 3–5 weeks. Total project timeline: 5–8 weeks for both rooms at a mid-range scope.
+Most contractors [complete the bathroom in 1–2 weeks](/blog/how-long-does-a-small-bathroom-remodel-take/), then shift to the kitchen for 3–5 weeks. Total project timeline: 5–8 weeks for both rooms at a mid-range scope.
 
 **Exception:** If the kitchen and bathroom share a plumbing wall (common in many floor plans), the plumber may want to open both sides simultaneously to run new lines efficiently. In that case, both rooms get demoed at the same time, with finish work proceeding room by room.
 
@@ -124,4 +124,4 @@ The [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/) rec
 - **Personal loan:** Higher rates but no home equity required. Suitable for smaller combined projects under $30,000.
 - **Contractor financing:** Convenient but read the terms — deferred interest can be expensive.
 
-For related project guidance, explore our posts on [1980s home renovation](/blog/1980s-home-renovation-honest-advice-for-your-home/) and [bathroom renovation specialists](/blog/bathroom-renovation-specialists-a-diyers-honest-take/). The [EPA's WaterSense program](https://www.epa.gov/watersense) lists certified fixtures that reduce water consumption — relevant for both rooms.
+For related project guidance, explore the posts on [1980s home renovation](/blog/1980s-home-renovation-honest-advice-for-your-home/) and [bathroom renovation specialists](/blog/bathroom-renovation-specialists-a-diyers-honest-take/). The [EPA's WaterSense program](https://www.epa.gov/watersense) lists certified fixtures that reduce water consumption — relevant for both rooms.

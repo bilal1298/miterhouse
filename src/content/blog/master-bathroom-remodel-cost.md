@@ -83,7 +83,7 @@ This is the most common master bath scope. You're keeping the toilet where it is
 
 **The tile decision is where mid-range budgets diverge most.** A shower surround in 3×6 subway tile is a fundamentally different job — in both material cost and labor — from the same shower done in 24×48 large-format porcelain. Large-format tile requires more precise setting, harder cuts, and a perfectly flat substrate. Figure $8–$15 per square foot installed for simple subway; $12–$25 per square foot for large-format or complex patterns. That difference alone can swing the total by $3,000–$6,000.
 
-My take: spend on the tile. It's what you look at every day, and cheap tile installed well looks better than expensive tile installed badly. If you're watching budget, buy the $4–$6 per square foot porcelain tile from MSI or Floor & Decor and put the savings toward a solid Kohler Artifacts shower system instead of the builder-grade pressure-balance valve.
+Spend on the tile. It's what you look at every day, and cheap tile installed well looks better than expensive tile installed badly. If you're watching budget, buy the $4–$6 per square foot porcelain tile from MSI or Floor & Decor and put the savings toward a solid Kohler Artifacts shower system instead of the builder-grade pressure-balance valve.
 
 For a full line-item breakdown of how these numbers combine, see the [bathroom remodel cost estimate guide](/blog/bathroom-remodel-cost-estimate/).
 
@@ -103,9 +103,9 @@ A gut renovation goes to the studs. You're relocating fixtures, specifying luxur
 
 **Freestanding soaking tub:** $1,500–$6,000 for the tub, plus $500–$1,200 for a floor-mount filler and rough-in work. A Kohler Underscore or American Standard Cadet runs $900–$1,500. Victoria + Albert and MTI start at $2,500 and go well past $5,000. One honest opinion: freestanding tubs look excellent in photos and get used less than you'd expect. Unless you're a bath person, put that $4,000 toward a better shower experience.
 
-**Heated tile floors (electric radiant):** $8–$15 per square foot for the mat system (Nuheat or Warmup are both well-regarded), plus $200–$500 for thermostat and electrician time. An 80-square-foot bathroom comes out to $900–$1,700 installed. This is one of the highest satisfaction-per-dollar upgrades in the house — minimal structural work, real comfort every morning. I'd prioritize it over a freestanding tub in almost any scenario.
+**Heated tile floors (electric radiant):** $8–$15 per square foot for the mat system (Nuheat or Warmup are both well-regarded), plus $200–$500 for thermostat and electrician time. An 80-square-foot bathroom comes out to $900–$1,700 installed. This is one of the highest satisfaction-per-dollar upgrades in the house — minimal structural work, real comfort every morning. Prioritize it over a freestanding tub in almost any scenario.
 
-**Vanity options — where to spend and where not to:** A stock 60" double vanity from Home Depot or Lowe's (James Martin, Foremost) runs $600–$1,200. A semi-custom option from a kitchen-and-bath dealer runs $1,500–$3,500 and gets you soft-close hardware, better drawer boxes, and real wood faces. A fully custom built-in: $4,000–$10,000+. My recommendation: go semi-custom unless your layout demands something non-standard. You get 80% of the look for half the price, and the money saved is better spent on tile or a quality shower system.
+**Vanity options — where to spend and where not to:** A stock 60" double vanity from Home Depot or Lowe's (James Martin, Foremost) runs $600–$1,200. A semi-custom option from a kitchen-and-bath dealer runs $1,500–$3,500 and gets you soft-close hardware, better drawer boxes, and real wood faces. A fully custom built-in: $4,000–$10,000+. The smart pick: go semi-custom unless your layout demands something non-standard. You get 80% of the look for half the price, and the money saved is better spent on tile or a quality shower system.
 
 **Full gut renovation cost breakdown (100 sq ft example):**
 
@@ -149,7 +149,7 @@ Most homeowners doing a genuine high-end gut land between $35,000 and $55,000. N
 
 A master bath remodel isn't a pure financial play, but it's one of the better-returning renovations in the house. Mid-range projects recoup roughly 60–70% of cost at resale according to the Remodeling Magazine Cost vs. Value report. Upscale projects come in slightly lower because high-end finishes narrow your buyer pool.
 
-The practical framing: if you're selling within two years, do the mid-range work that makes the room competitive with comparable listings. Don't do the $50,000 gut renovation to add $30,000 to your sale price. If you're staying five-plus years, the daily-use return — a shower that doesn't drive you crazy, a vanity with real storage, a floor that's warm in February — matters more than the resale math. For a detailed ROI analysis by project type, see our [bathroom remodel return-on-investment breakdown](/blog/bathroom-remodel-return-on-investment/).
+The practical framing: if you're selling within two years, do the mid-range work that makes the room competitive with comparable listings. Don't do the $50,000 gut renovation to add $30,000 to your sale price. If you're staying five-plus years, the daily-use return — a shower that doesn't drive you crazy, a vanity with real storage, a floor that's warm in February — matters more than the resale math. For a detailed ROI analysis by project type, see the [bathroom remodel return-on-investment breakdown](/blog/bathroom-remodel-return-on-investment/).
 
 ---
 
@@ -166,4 +166,4 @@ Get three quotes minimum, and ask each contractor for a line-item breakdown, not
 
 The cheapest quote rarely wins in a bathroom. Plumbing, waterproofing, and tile are the three areas where cutting corners creates the most expensive future problems. Look for the contractor who explains their process, not just their price.
 
-If your project is primarily a shower replacement or expansion, the [walk-in shower remodel cost guide](/blog/walk-in-shower-remodel-cost/) has more granular numbers on that specific scope. And if budget is the primary constraint, the [budget bathroom remodel ideas guide](/blog/budget-bathroom-remodel-ideas/) covers how to get a significant visual upgrade without touching any plumbing.
+If your project is primarily a shower replacement or expansion, the walk-in shower remodel cost guide has more granular numbers on that specific scope. And if budget is the primary constraint, the [budget bathroom remodel ideas guide](/blog/budget-bathroom-remodel-ideas/) covers how to get a significant visual upgrade without touching any plumbing.

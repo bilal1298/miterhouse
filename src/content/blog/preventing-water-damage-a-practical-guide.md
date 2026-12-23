@@ -1,6 +1,6 @@
 ---
-title: "Preventing Water Damage: A Practical Guide"
-description: "Spend $300–$500 a year on targeted prevention and avoid the average $12,000–$15,000 water damage claim. This guide covers what actually works."
+title: "Preventing Water Damage for $300–$500 a Year"
+description: "Targeted prevention costs $300–$500 a year. The five most common water damage sources, the plumbing and appliance checks that matter, and leak tech worth buying."
 author: daniel-ware
 category: plumbing-electrical
 tags:
@@ -32,7 +32,7 @@ Understanding where water damage originates helps you prioritize your prevention
 4. **Foundation drainage issues** — poor grading, clogged gutters, failed sump pumps
 5. **Frozen pipes** — pipes in exterior walls, unheated spaces, or poorly insulated areas
 
-Each source has specific, actionable prevention steps. Let me walk through them.
+Each source has specific, actionable prevention steps. Here's how to handle each one.
 
 ## Plumbing Prevention: The Inside Game
 
@@ -43,7 +43,7 @@ Most indoor water damage starts with a plumbing component that was past its serv
 Every member of your household should know where the main water shutoff valve is located and how to operate it. In a water emergency, the difference between 30 seconds of flooding and 10 minutes of flooding is thousands of dollars in damage.
 
 Also locate and test individual shutoff valves for:
-- Each toilet (wall valve behind the toilet)
+- Each toilet ([wall valve behind the toilet](/blog/how-to-install-water-shut-off-valve-for-toilet-the-right-way/))
 - Each sink (under-sink valves, hot and cold)
 - The washing machine (usually a recessed box in the wall)
 - The water heater (cold supply valve on top)
@@ -109,7 +109,7 @@ Water that reaches your foundation will eventually find a way inside. The goal i
 
 ### Gutters: The First Defense
 
-Gutters that work properly are your most important exterior water management system. Gutters that do not work properly are worse than no gutters at all — they concentrate water and dump it at the foundation.
+[Gutters that work properly](/blog/installing-professional-gutter-what-to-know-first/) are your most important exterior water management system. Gutters that do not work properly are worse than no gutters at all — they concentrate water and dump it at the foundation.
 
 Maintenance schedule:
 - Clean gutters at least twice per year (spring and fall)
@@ -152,9 +152,9 @@ A sump pump failure during a heavy rain event can result in a fully flooded base
 
 ## Frozen Pipe Prevention
 
-Frozen pipes are entirely preventable and entirely devastating when they fail. A single burst pipe can release hundreds of gallons before you notice.
+Frozen pipes are entirely preventable and entirely devastating when they fail. A single [burst pipe](/blog/plumbing-burst-pipe-repair-diy-or-call-a-pro/) can release hundreds of gallons before you notice.
 
-**Vulnerable locations:** Pipes in exterior walls, unheated garages, crawl spaces, attics, and any location where temperatures can drop below freezing.
+**Vulnerable locations:** Pipes in exterior walls, unheated garages, crawl spaces, attics, and any location where temperatures can drop below freezing. A tankless water heater in an unheated garage or on an exterior wall is just as exposed — [a frozen tankless unit](/blog/frozen-tankless-water-heater-a-practical-guide/) can crack its heat exchanger.
 
 **Prevention steps:**
 - Insulate all exposed pipes in unheated spaces with foam pipe insulation ($0.50 to $2 per foot)

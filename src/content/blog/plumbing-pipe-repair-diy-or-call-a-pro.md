@@ -1,5 +1,5 @@
 ---
-title: "Plumbing Pipe Repair: DIY or Call a Pro?"
+title: "Pipe Repairs You Can Do for $2, and the Ones You Can't"
 description: "Plumbers charge $150–$350/hr, but many common pipe fixes take 10 minutes and cost $2 in parts. Here's how to diagnose and decide which side of that line you're on."
 author: daniel-ware
 category: plumbing-electrical
@@ -30,7 +30,7 @@ These are the plumbing pipe fixes where the risk is low and the learning curve i
 
 ### Fixing a Leaky Compression Fitting
 
-Compression fittings are found under sinks and behind toilets where supply lines connect. If one is dripping, the fix is usually as simple as tightening the compression nut a quarter-turn with an adjustable wrench. If that doesn't stop it, replacing the ferrule (the small brass ring inside) costs under $2 and takes five minutes.
+[Compression fittings](/blog/how-to-install-compression-fitting-the-right-way/) are found under sinks and behind toilets where supply lines connect. If one is dripping, the fix is usually as simple as tightening the compression nut a quarter-turn with an adjustable wrench. If that doesn't stop it, replacing the ferrule (the small brass ring inside) costs under $2 and takes five minutes.
 
 ### Replacing a P-Trap
 
@@ -54,15 +54,15 @@ These situations involve either significant risk, code requirements, or speciali
 
 ### Burst or Severely Corroded Pipes
 
-A burst pipe behind a wall or under a slab is not a DIY situation. You need someone who can locate the break accurately (often with a camera), access it with minimal demolition, and repair it to [code](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/). A pro handles this in hours. A DIYer can easily turn it into a multi-day demolition project.
+A [burst pipe](/blog/plumbing-burst-pipe-repair-diy-or-call-a-pro/) behind a wall or under a slab is not a DIY situation. You need someone who can locate the break accurately (often with a camera), access it with minimal demolition, and repair it to [code](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/). A pro handles this in hours. A DIYer can easily turn it into a multi-day demolition project.
 
 ### Sewer Line Repairs
 
-Anything involving your main sewer line requires professional equipment: camera inspection, hydro-jetting, or trenchless pipe lining. Sewer work also involves permits and inspections in most jurisdictions. The cost ranges from $200 for a simple cleanout to $5,000 or more for line replacement.
+Anything involving your [main sewer line](/blog/sewer-plumbing-repair-guide-what-to-know/) requires professional equipment: camera inspection, hydro-jetting, or trenchless pipe lining. Sewer work also involves permits and inspections in most jurisdictions. The cost ranges from $200 for a simple cleanout to $5,000 or more for line replacement.
 
 ### Repiping
 
-If your home has galvanized steel pipes (common in houses built before 1970), the corrosion will eventually affect every fixture. Whole-house repiping with copper or PEX costs $4,000 to $15,000 depending on size, but it is absolutely a licensed-plumber job. This involves cutting into walls, running new lines, and passing inspection.
+If your home has galvanized steel pipes (common in houses built before 1970), the corrosion will eventually affect every fixture. [Whole-house repiping](/blog/how-much-does-pex-repipe-really-cost/) with copper or PEX costs $4,000 to $15,000 depending on size, but it is absolutely a licensed-plumber job. This involves cutting into walls, running new lines, and passing inspection.
 
 ### Gas Lines
 
@@ -119,7 +119,7 @@ When you do hire a plumber, get at least three written quotes. Be specific about
 - No written estimate or contract
 - Insisting on cash payment only
 
-A legitimate plumber carries insurance (ask for the certificate), holds a current license (verify with your state licensing board, usually [UL-listed](https://www.ul.com/) or equivalent), and will pull permits when required.
+A legitimate plumber carries insurance (ask for the certificate), holds a current license (verify with your state licensing board, usually UL-listed or equivalent), and will pull permits when required.
 
 ## Making the Call
 

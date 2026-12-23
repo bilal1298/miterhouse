@@ -1,5 +1,5 @@
 ---
-title: "The Real Deal on Water Leaking From Ac Vent in Ceiling"
+title: "AC Vent Leaking Water From the Ceiling? Start at the Drain"
 description: "Water dripping from an AC vent is almost always a clogged condensate drain or frozen coils. Here's how to diagnose and fix it before mold sets in at 48 hours."
 author: daniel-ware
 category: plumbing-electrical
@@ -48,7 +48,7 @@ When the evaporator coil freezes, ice builds up on the coil and surrounding surf
 
 **Common causes of freezing:**
 - **Dirty air filter.** Restricted airflow across the coil is the number-one cause. Check your filter first — always.
-- **Low refrigerant.** A slow leak reduces system pressure and drops coil temperature below freezing. This requires a certified HVAC technician to locate the leak, repair it, and recharge the system. Per [EPA WaterSense guidelines](https://www.epa.gov/watersense), refrigerant handling requires certification.
+- **Low refrigerant.** A slow leak reduces system pressure and drops coil temperature below freezing. This requires a certified HVAC technician to locate the leak, repair it, and recharge the system. Per EPA WaterSense guidelines, refrigerant handling requires certification.
 - **Blower motor failure.** If the fan that pushes air across the coil stops working, the coil freezes.
 - **Closed or blocked supply vents.** Closing too many vents in unused rooms restricts airflow enough to freeze the coil. Keep at least 80% of your supply vents open.
 
@@ -58,7 +58,7 @@ When the evaporator coil freezes, ice builds up on the coil and surrounding surf
 
 If the PVC drain line has separated at a joint, cracked from age, or been bumped loose (common after attic work or insulation installation), condensate water spills directly onto framing and drywall instead of reaching the exterior drain point.
 
-**Signs:** Water appears suddenly after attic work, or you find wet spots along the path of the drain line in the attic rather than just at the vent.
+**Signs:** Water appears suddenly after attic work, or you find [wet spots along the path of the drain line in the attic](/blog/water-damage-in-attic-a-diyers-honest-take/) rather than just at the vent.
 
 **DIY fix:** Inspect the drain line from the air handler to the exterior. Re-cement any separated PVC joints with PVC primer and cement. Replace cracked sections — this is standard PVC plumbing work using Schedule 40 pipe and fittings from any hardware store.
 
@@ -76,7 +76,7 @@ The secondary drain pan under the air handler is your backup — it catches over
 
 **Signs:** You find water around the air handler even though the drain line is flowing. The pan has visible rust or holes.
 
-**Fix:** Replace the drain pan. Standard sizes are available at HVAC supply houses for $20–$50. While you are at it, install a float switch in the pan — it shuts the system off automatically if water reaches a certain level, preventing ceiling damage. Float switches cost $15–$25 and are a straightforward wiring connection.
+**Fix:** Replace the drain pan. Standard sizes are available at HVAC supply houses for $20–$50. While you are at it, install a float switch in the pan — it shuts the system off automatically if water reaches a certain level, preventing ceiling damage. Float switches cost $15–$25 and are a simple wiring connection.
 
 ## The Water Damage Clock
 
@@ -85,9 +85,9 @@ Once water hits drywall and insulation, you are on a timeline:
 - **0–24 hours:** Drywall absorbs water, staining begins. Damage is usually cosmetic and repairable.
 - **24–48 hours:** Mold colonization begins in damp insulation and drywall paper facing.
 - **48–72 hours:** Mold spreads. Remediation costs escalate significantly.
-- **Beyond 72 hours:** Structural concerns with saturated drywall, and mold remediation becomes a major project ($1,500–$5,000+).
+- **Beyond 72 hours:** Structural concerns with saturated drywall, and [mold remediation](/blog/mold-damage-repairs-a-homeowners-guide/) becomes a major project ($1,500–$5,000+).
 
-Place a bucket or pan under the active drip immediately. Remove any wet ceiling insulation you can access from the attic side. Run a dehumidifier in the affected room. If the drywall is sagging or feels spongy, it needs replacement — do not just paint over it.
+Place a bucket or pan under the active drip immediately. Remove any wet ceiling insulation you can access from the attic side. Run a dehumidifier in the affected room. If the drywall is [sagging or feels spongy](/blog/water-damage-ceiling-tiles-honest-advice-for-your-home/), it needs replacement — do not just paint over it.
 
 Safety note: per [OSHA guidelines](https://www.osha.gov/), significant mold remediation in occupied spaces should follow proper containment protocols. Small areas (under 10 square feet) are manageable with N95 masks and plastic sheeting.
 
@@ -112,7 +112,7 @@ Most ceiling-vent water leaks resolve for under $200 if caught early. The expens
 Handle it yourself if the cause is a clogged drain line, a dirty filter, or a disconnected PVC joint — these are all basic maintenance tasks.
 
 Call a professional when:
-- You suspect low refrigerant (the system is not cooling properly even with a clean filter and open vents)
+- You suspect [low refrigerant](/blog/heat-pump-air-conditioner-repairs-a-homeowners-guide/) (the system is not cooling properly even with a clean filter and open vents)
 - The blower motor is not running
 - You have already cleared the drain line and the leak continues
 - Water damage has been ongoing for more than 48 hours and you suspect mold behind the drywall

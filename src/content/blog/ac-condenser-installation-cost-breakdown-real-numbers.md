@@ -33,7 +33,7 @@ The terminology trips people up. Two different things share the name:
 
 **The condensing unit** is the entire outdoor box. This is what most people mean, and replacing it runs $1,500–$4,500.
 
-The distinction matters because a failed compressor inside a 15-year-old condensing unit almost always means replacing the whole unit. A compressor-only repair costs $1,200–$2,500 in labor-intensive work on aged equipment — money better spent on new hardware.
+The distinction matters because a failed compressor inside a 15-year-old condensing unit almost always means replacing the whole unit. A [compressor-only swap](/blog/how-to-install-home-ac-compressor-step-by-step-guide/) costs $1,200–$2,500 in labor-intensive work on aged equipment — money better spent on new hardware.
 
 ## Cost by Unit Size
 
@@ -71,7 +71,7 @@ The unit and labor are just the starting point. Here's what else shows up on the
 **Repair when:**
 - The unit is under 8 years old
 - The repair costs less than 50% of a replacement
-- The failure is a contactor, capacitor, or fan motor (all under $500 to fix)
+- The failure is a [contactor, capacitor, or fan motor](/blog/heat-pump-air-conditioner-repairs-a-homeowners-guide/) (all under $500 to fix)
 - The indoor coil and air handler are in good shape and properly matched
 
 **Replace the condenser when:**
@@ -100,7 +100,7 @@ Don't replace just the outdoor unit when the indoor coil is a different generati
 
 ## What Installation Day Looks Like
 
-A straightforward condenser replacement takes 4–8 hours:
+A standard condenser replacement takes 4–8 hours:
 
 1. **Recover refrigerant** from the old system (EPA-mandated — it can't be vented)
 2. **Disconnect and remove** the old unit

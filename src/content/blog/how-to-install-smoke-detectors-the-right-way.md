@@ -1,5 +1,5 @@
 ---
-title: "How to Install Smoke Detectors the Right Way"
+title: "How to Install Smoke Detectors Where They'll Actually Work"
 description: "Smoke detector installation takes 15 minutes per unit. Here's where to place them, which type to buy, and why dual-sensor models are worth the extra $10."
 author: daniel-ware
 category: tools-materials
@@ -26,7 +26,7 @@ Installing smoke detectors correctly takes about 15 minutes per unit and could s
 ### Ionization vs. Photoelectric vs. Dual-Sensor
 
 - **Ionization detectors** ($8–$15) respond fastest to flaming fires — paper, grease, fast-moving flames. They're also the ones that go off when you burn toast, which is why people rip the batteries out.
-- **Photoelectric detectors** ($15–$25) respond faster to smoldering fires — electrical shorts behind walls, cigarettes on upholstery, overheated wiring. These fires produce heavy smoke before visible flames.
+- **Photoelectric detectors** ($15–$25) respond faster to smoldering fires — electrical shorts behind walls, cigarettes on upholstery, [overheated wiring](/blog/electrical-burning-smell-in-house-a-practical-guide/). These fires produce heavy smoke before visible flames.
 - **Dual-sensor detectors** ($20–$40) combine both technologies. This is what the [National Fire Protection Association](https://www.nfpa.org/) recommends, and it's the right choice for most homes.
 
 Buy dual-sensor. The extra $10–$20 per unit is the cheapest insurance you'll ever buy.
@@ -56,7 +56,7 @@ Code requirements vary by state, but the NFPA 72 standard (adopted by most juris
 - **Garage** — use a heat detector instead of a smoke detector; car exhaust triggers false alarms
 - **Laundry room** — dryer lint fires are a real hazard
 - **Home office or workshop** — electrical equipment generates heat and potential fire risk
-- **Near the furnace or water heater** — especially gas-fired appliances
+- **Near the furnace or water heater** — especially [gas-fired appliances](/blog/water-heater-smells-like-gas-but-no-leak-honest-guide/)
 
 ### Placement Rules
 
@@ -127,7 +127,7 @@ Write the installation date on the back of each detector with a permanent marker
 
 ## Hardwired Installation
 
-If your home already has hardwired smoke detector wiring (common in homes built after 2000), replacing the detectors is straightforward:
+If your home already has hardwired smoke detector wiring (common in homes built after 2000), replacing the detectors is simple:
 
 1. Turn off the circuit at the breaker panel
 2. Remove the old detector from its bracket
@@ -149,7 +149,7 @@ If your home doesn't have hardwired connections and you want to add them, that's
 
 **Not replacing old detectors.** If your detectors are yellow with age and you can't remember when they were installed, replace them. The sensors degrade over time and may not respond to actual smoke after 10 years.
 
-**Painting over detectors.** Paint clogs the sensor chamber. If you're painting the ceiling, remove the detector first and reinstall after the paint dries.
+**Painting over detectors.** Paint clogs the sensor chamber. If you're [painting the ceiling](/blog/ceiling-painting-services-a-practical-guide/), remove the detector first and reinstall after the paint dries.
 
 ## Maintenance Schedule
 

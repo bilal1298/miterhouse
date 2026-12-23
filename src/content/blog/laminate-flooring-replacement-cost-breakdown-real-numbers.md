@@ -1,6 +1,6 @@
 ---
-title: "Laminate Flooring Replacement Cost Breakdown: Real Numbers"
-description: "Thinking about laminate flooring replacement cost? Here's what it costs, how long it takes, and whether you should DIY it."
+title: "Replacing Laminate Floors: Tear-Out to Final Trim Costs"
+description: "Replacing laminate runs $1,500–$3,900 for a 300 sq ft room. Removal and disposal, subfloor prep, underlayment, labor, and when to switch materials instead."
 author: daniel-ware
 category: flooring-tile
 tags:
@@ -29,7 +29,7 @@ Laminate flooring has a functional lifespan of 10 to 25 years depending on quali
 
 Laminate flooring is sold per square foot, and the price reflects the thickness, wear layer quality, locking mechanism, and brand:
 
-**Budget laminate ($0.75 to $2.00/sq ft):** Typically 6-8mm thick with a basic AC3-rated wear layer. Functional for low-traffic areas or rental properties. Thinner laminate feels hollow underfoot, telegraphs subfloor imperfections, and has a less convincing wood-look pattern. Brand examples: TrafficMaster (Home Depot house brand), some Select Surfaces products.
+**Budget laminate ($0.75 to $2.00/sq ft):** Usually 6-8mm thick with a basic AC3-rated wear layer. Functional for low-traffic areas or rental properties. Thinner laminate feels hollow underfoot, telegraphs subfloor imperfections, and has a less convincing wood-look pattern. Brand examples: TrafficMaster (Home Depot house brand), some Select Surfaces products.
 
 **Mid-range laminate ($2.00 to $4.00/sq ft):** 8-12mm thick with AC4-rated wear layers. This is the sweet spot for most homeowners. Thicker core provides better sound absorption and a more solid feel underfoot. Water-resistant (not waterproof) cores are common in this range. Brand examples: Pergo, Mohawk RevWood, some QuickStep products.
 
@@ -39,9 +39,9 @@ Laminate flooring is sold per square foot, and the price reflects the thickness,
 
 ## Removal and Disposal Costs
 
-Before new laminate goes down, the old flooring comes up. Laminate removal is relatively straightforward compared to other flooring types:
+Before new laminate goes down, the old flooring comes up. Laminate removal is relatively simple compared to other flooring types:
 
-**Laminate over laminate:** Old click-lock laminate disassembles fairly easily — pry up the first row and the rest typically pulls apart along the locking seams. Budget 1-2 hours per 100 square feet for an experienced DIYer. Professional removal: $1.00 to $2.00 per square foot.
+**Laminate over laminate:** Old click-lock laminate disassembles fairly easily — pry up the first row and the rest usually pulls apart along the locking seams. Budget 1-2 hours per 100 square feet for an experienced DIYer. Professional removal: $1.00 to $2.00 per square foot.
 
 **Laminate that was glued down:** Less common with modern laminate but found in some older installations. Glued laminate is significantly harder to remove — it comes up in chunks and often damages the underlayment beneath. Professional removal: $1.50 to $3.00 per square foot.
 
@@ -53,7 +53,7 @@ If you are replacing laminate over a different substrate — say the original la
 
 The subfloor condition makes or breaks a laminate installation. Laminate is a floating floor — it sits on top of the subfloor without being glued or nailed down — and it telegraphs every imperfection beneath it. High spots create pressure points that wear the laminate prematurely. Low spots create hollow, bouncy areas.
 
-**Concrete subfloor prep ($0.50 to $2.00/sq ft):** Grind down high spots, fill low spots with self-leveling compound, and test for moisture. Concrete moisture testing is critical — laminate manufacturers require the subfloor to test below a specific moisture level (typically 3 lbs per 1,000 sq ft per 24 hours on a calcium chloride test, or below 75% relative humidity on an in-situ probe test). Excessive moisture ruins laminate from below, and the damage is not covered by warranty.
+**Concrete subfloor prep ($0.50 to $2.00/sq ft):** Grind down high spots, fill low spots with self-leveling compound, and test for moisture. Concrete moisture testing is critical — laminate manufacturers require the subfloor to test below a specific moisture level (usually 3 lbs per 1,000 sq ft per 24 hours on a calcium chloride test, or below 75% relative humidity on an in-situ probe test). Excessive moisture ruins laminate from below, and the damage is not covered by warranty.
 
 **Wood subfloor prep ($0.50 to $1.50/sq ft):** Sand or plane down high spots, fill gaps, and secure any loose or squeaky boards with screws (not nails — nails work loose). Plywood subfloors are easier to work with than OSB. If the existing subfloor is badly damaged, overlaying a 1/4-inch plywood skin costs $0.75 to $1.50 per square foot but creates a perfectly flat, stable surface.
 
@@ -105,7 +105,7 @@ Laminate flooring is one of the most DIY-friendly flooring products available. C
 - Utility knife
 - Safety glasses and knee pads
 
-**Realistic DIY timeline:** Plan for one full day per 150-200 square feet of straightforward installation. Complex rooms with many cuts, angled walls, or obstacles take longer. A 300-square-foot living room is a weekend project for a first-timer.
+**Realistic DIY timeline:** Plan for one full day per 150-200 square feet of simple installation. Complex rooms with many cuts, angled walls, or obstacles take longer. A 300-square-foot living room is a weekend project for a first-timer.
 
 **Where DIYers commonly struggle:**
 - Getting the first row perfectly straight (this sets the alignment for the entire floor)
@@ -122,7 +122,7 @@ If you are replacing laminate, you have a natural decision point — do you inst
 
 **Luxury Vinyl Plank (LVP), $3 to $7/sq ft:** Waterproof, slightly more durable than laminate, and installs virtually the same way. LVP is the strongest competitor to laminate and has largely overtaken it in market share. The main tradeoff is that LVP can feel softer underfoot and may not look quite as convincing as premium laminate at close range. For kitchens, bathrooms, laundry rooms, and basements, LVP is the better choice because of its waterproof core. See our [vinyl flooring installation cost guide](/blog/install-vinyl-flooring-pricing-guide-for-homeowners/) for details.
 
-**Engineered hardwood, $5 to $15/sq ft:** A real wood veneer over a plywood core. More expensive than laminate but refinishable (once, maybe twice depending on veneer thickness) and indistinguishable from solid hardwood. Not suitable for high-moisture areas.
+**Engineered hardwood, $5 to $15/sq ft:** [A real wood veneer](/blog/install-hardwood-flooring-cost-what-to-expect-in-2026/) over a plywood core. More expensive than laminate but refinishable (once, maybe twice depending on veneer thickness) and indistinguishable from solid hardwood. Not suitable for high-moisture areas.
 
 **Porcelain tile, $5 to $15/sq ft installed:** The most durable option for kitchens and bathrooms. Cold and hard underfoot without radiant heat. Labor-intensive installation pushes the total cost significantly higher than laminate. Standards set by the [Tile Council of North America](https://www.tcnatile.com/) govern proper installation methods.
 
@@ -134,9 +134,9 @@ For most rooms in most homes, the laminate-versus-LVP decision is the practical 
 
 Laminate manufacturers offer warranties ranging from 10 years (budget products) to lifetime (premium products). Understanding what the warranty covers — and what voids it — affects your cost calculation:
 
-**Typically covered:** Wear-through of the decorative layer, structural defects, fading from sunlight, staining from household substances.
+**Usually covered:** Wear-through of the decorative layer, structural defects, fading from sunlight, staining from household substances.
 
-**Typically NOT covered:** Damage from water or excessive moisture (the most common laminate failure), damage from improper installation, scratches from furniture or pets, chipping from impacts, damage from failure to acclimate the product before installation.
+**Usually NOT covered:** Damage from water or excessive moisture (the most common laminate failure), damage from improper installation, scratches from furniture or pets, chipping from impacts, damage from failure to acclimate the product before installation.
 
 The moisture exclusion is critical. Laminate's biggest weakness is water, and virtually every manufacturer excludes water damage from their warranty. If your laminate failed due to a dishwasher leak, a pet accident, or high ambient humidity, the warranty will not help. This is another reason to consider waterproof LVP if your replacement location has any moisture exposure.
 

@@ -62,7 +62,7 @@ The fence material itself is the same regardless of frost zone, but the longer p
 
 **Vinyl/PVC fence:**
 - 6-foot privacy: $15–$30/linear ft for materials
-- Posts are reinforced with steel inserts in frost zones
+- [PVC posts](/blog/installing-pvc-fence-what-to-know-first/) are reinforced with steel inserts in frost zones
 
 **Chain link (galvanized):**
 - 4-foot residential: $6–$12/linear ft for materials
@@ -125,7 +125,7 @@ Once posts are set and cured, attach horizontal rails between posts (2x4 pressur
 
 ## DIY vs. Professional for Frost Zone Fences
 
-The DIY question depends heavily on your frost line depth:
+The [DIY-or-hire question](/blog/residential-fence-installation-guide-diy-or-hire-out/) depends heavily on your frost line depth:
 
 **DIY makes sense (frost line under 30 inches):**
 - Post holes are manageable with a rented power auger
@@ -168,7 +168,7 @@ Frost zone fences take more abuse than fences in temperate climates:
 
 **Gate adjustment.** Frost heave can shift gate posts even when set correctly. Expect to adjust gate hardware (hinges, latches) seasonally for the first 2–3 years as posts settle into their permanent position.
 
-**Wood treatment.** In frost zones, the constant wet-dry-freeze cycle accelerates wood deterioration. Seal or stain cedar fences every 2–3 years. Pressure-treated lumber lasts longer without treatment but benefits from stain for appearance.
+**Wood treatment.** In frost zones, the constant wet-dry-freeze cycle accelerates wood deterioration. Seal or stain [cedar fences](/blog/cedar-fence-installation-guide-diy-or-hire-out/) every 2–3 years. Pressure-treated lumber lasts longer without treatment but benefits from stain for appearance.
 
 **Snow load.** Solid privacy fences in heavy snow areas can act as snow fences, accumulating drifts. If snowdrift management is a concern, consider a fence style with spacing between pickets or a semi-privacy design that allows some wind to pass through.
 

@@ -130,4 +130,4 @@ For a mid-range renovation, finishes break down like this:
 
 The [Bureau of Labor Statistics](https://www.bls.gov/) tracks construction cost indices that help you understand how material prices trend in your region. Prices in this guide reflect 2026 national averages — adjust up 15–30% for high-cost metros like NYC, San Francisco, or Seattle.
 
-For specific project cost breakdowns, our guides on [AC condenser installation](/blog/ac-condenser-installation-cost-breakdown-real-numbers/) and [ceiling grid installation](/blog/ceiling-grid-installation-cost-what-to-expect-in-2026/) cover materials and labor in similar detail.
+For specific project cost breakdowns, our guides on [interior painting](/blog/interior-house-painting-services-what-homeowners-should-know/) and [ceiling grid installation](/blog/ceiling-grid-installation-cost-what-to-expect-in-2026/) cover materials and labor in similar detail.

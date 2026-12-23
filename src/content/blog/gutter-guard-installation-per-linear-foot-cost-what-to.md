@@ -73,9 +73,9 @@ Several factors push your actual cost higher or lower than the averages:
 
 **Gutter height and accessibility.** Single-story homes are easy. Two-story or multi-level homes with complex rooflines require taller ladders, sometimes scaffolding, and take significantly longer. Expect a 20% to 40% premium for second-story work.
 
-**Gutter condition.** Guards should only go on gutters that are in good condition and properly sloped. If your gutters are sagging, leaking, or pulling away from the fascia, those problems need fixing first. Gutter repair adds $3 to $8 per linear foot for the sections that need work.
+**Gutter condition.** Guards should only go on gutters that are in good condition and properly sloped. If your gutters are sagging, leaking, or pulling away from the fascia, those problems [need fixing first](/blog/installing-professional-gutter-what-to-know-first/). Gutter repair adds $3 to $8 per linear foot for the sections that need work.
 
-**Roof type.** Tile roofs, metal roofs, and slate roofs require different attachment methods for gutter guards. Some guard systems can't be installed on certain roof types without voiding the roofing warranty.
+**Roof type.** Tile roofs, [metal roofs](/blog/standing-seam-metal-roof-how-installation-costs-and-tips/), and slate roofs require different attachment methods for gutter guards. Some guard systems can't be installed on certain roof types without voiding the roofing warranty.
 
 **Tree coverage.** Heavily wooded lots with overhanging trees benefit more from premium guards but may also require more frequent maintenance of the guards themselves.
 
@@ -85,7 +85,7 @@ Several factors push your actual cost higher or lower than the averages:
 
 Regular gutter cleaning costs $100 to $250 per visit, with most homes needing two cleanings per year. That's $200 to $500 annually, or $4,000 to $10,000 over 20 years.
 
-A micro-mesh guard system at $3,000 to $5,000 installed, lasting 20 to 25 years, breaks even or saves money over that period — especially when you factor in the convenience of not scheduling cleanings and the reduced risk of water damage from overflowing gutters between cleanings.
+A micro-mesh guard system at $3,000 to $5,000 installed, lasting 20 to 25 years, breaks even or saves money over that period — especially when you factor in the convenience of not scheduling cleanings and the reduced risk of [water damage](/blog/preventing-water-damage-a-practical-guide/) from overflowing gutters between cleanings.
 
 A screen guard system at $1,000 to $2,000 installed, lasting 5 to 10 years, requires replacement before it pays for itself in cleaning savings. But it significantly reduces cleaning frequency — you might go from twice-a-year cleanings to once every 2 to 3 years.
 
@@ -114,4 +114,4 @@ Clean the gutters thoroughly before installation. Secure each section with the f
 
 Work in sections, fully completing and securing each before moving to the next. Test each section by pouring a bucket of water into the gutter at the far end from the downspout and watching the flow.
 
-For additional exterior projects that coordinate with gutter work, our [fence installation guide](/blog/chain-link-fence-installation-costs-and-tips/) and [deck building cost guide](/blog/deck-building-cost-what-to-expect-in-2026/) cover other exterior improvements worth planning alongside gutter upgrades.
+If a new deck is on the list too, the [deck building cost guide](/blog/deck-building-cost-what-to-expect-in-2026/) is worth reading before you finalize downspout locations — you don't want one draining onto the new boards.
