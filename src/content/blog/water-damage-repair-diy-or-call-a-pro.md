@@ -1,5 +1,5 @@
 ---
-title: "Water Damage Repair: DIY or Call a Pro?"
+title: "Clean Water, Gray Water, Sewage: Who Should Fix the Damage"
 description: "Clean water damage is DIY-friendly at $50–$150 per wall section. Category 3 sewage water is always a pro job. Here's how to tell which situation you're in."
 author: daniel-ware
 category: plumbing-electrical
@@ -41,9 +41,9 @@ Here is an honest breakdown of which water damage repairs most homeowners can ha
 
 ### DIY-Friendly Repairs
 
-**Drywall replacement (small to moderate areas).** If water damaged the lower portion of a wall, you can cut out the affected drywall, let the framing dry completely, and install new drywall. This involves cutting, hanging sheets, taping joints, applying joint compound, sanding, and painting. It is labor-intensive but not technically difficult. Budget $50 to $150 in materials per wall section.
+**Drywall replacement (small to moderate areas).** If water damaged the lower portion of a wall, you can [cut out the affected drywall](/blog/drywall-flood-cut-honest-advice-for-your-home/), let the framing dry completely, and install new drywall. This involves cutting, hanging sheets, taping joints, applying joint compound, sanding, and painting. It is labor-intensive but not technically difficult. Budget $50 to $150 in materials per wall section.
 
-**Carpet removal and replacement.** Pulling up damaged carpet and pad is straightforward manual labor. Cut the carpet into strips, pull the pad (it is stapled to the subfloor), and dispose of both. Letting the subfloor dry thoroughly before installing new carpet is critical. New carpet and pad run $2 to $8 per square foot installed, or $1 to $4 per square foot if you do it yourself.
+**Carpet removal and replacement.** Pulling up damaged carpet and pad is simple manual labor. Cut the carpet into strips, pull the pad (it is stapled to the subfloor), and dispose of both. Letting the subfloor dry thoroughly before installing new carpet is critical. New carpet and pad run $2 to $8 per square foot installed, or $1 to $4 per square foot if you do it yourself.
 
 **Baseboard and trim replacement.** Water-damaged baseboards swell, warp, and grow mold behind the paint. Pry off damaged baseboards with a flat bar, let the wall behind them dry, and install new ones. MDF baseboards run $0.60 to $1.50 per linear foot. Solid wood is $1 to $5 per linear foot.
 
@@ -55,7 +55,7 @@ Here is an honest breakdown of which water damage repairs most homeowners can ha
 
 **Structural framing repairs.** If joists, studs, or sill plates show signs of rot, softness, or warping, a structural repair is needed. This is not DIY territory — improper framing work can compromise your home's structural integrity.
 
-**Mold remediation beyond surface level.** Surface mold on hard materials (studs, concrete) can be cleaned with appropriate biocides. But mold that has penetrated porous materials or spread into wall cavities needs professional containment and remediation to prevent cross-contaminating the rest of your home.
+**Mold remediation beyond surface level.** Surface mold on hard materials (studs, concrete) can be cleaned with appropriate biocides. But mold that has penetrated porous materials or spread into wall cavities needs [professional containment and remediation](/blog/mold-damage-repairs-a-homeowners-guide/) to prevent cross-contaminating the rest of your home.
 
 **Electrical system repairs.** Any electrical components exposed to water — outlets, wiring, junction boxes, breaker panels — must be inspected by a licensed electrician before power is restored. The [International Residential Code (IRC)](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) has specific requirements for electrical systems after water exposure.
 
@@ -98,9 +98,9 @@ How you handle the repair affects your insurance claim:
 
 **Keep every receipt.** Rental equipment, cleaning supplies, materials, and any professional services. Your insurance covers "reasonable mitigation efforts."
 
-**Know what is covered.** Sudden and accidental water damage (burst pipes, appliance failures) is typically covered. Gradual damage from neglected maintenance, slow leaks, and external flooding usually is not. Flood damage requires separate flood insurance.
+**Know what is covered.** Sudden and accidental water damage (burst pipes, appliance failures) is usually covered. Gradual damage from neglected maintenance, slow leaks, and external flooding usually is not. Flood damage requires separate flood insurance.
 
-**Get professional estimates even if you DIY.** Having a professional restoration company provide an estimate establishes the scope of damage for your claim, even if you do the work yourself. Some insurers require professional estimates regardless.
+**Get professional estimates even if you DIY.** Having a [professional restoration company](/blog/finding-good-water-damage-remediation-contractors-near-you/) provide an estimate establishes the scope of damage for your claim, even if you do the work yourself. Some insurers require professional estimates regardless.
 
 ## A Practical Repair Sequence
 
@@ -133,7 +133,7 @@ For a typical DIY-friendly water damage repair (clean water, limited area, caugh
 
 This timeline assumes everything goes smoothly. Complications — hidden mold, structural concerns, subfloor damage — extend it significantly.
 
-For help with specific related issues, our guide on [water heater leaks](/blog/is-it-normal-for-water-heater-to-leak-honest-guide/) covers one of the most common sources of household water damage, and our [water heater troubleshooting guide](/blog/water-heater-constantly-running-a-diyers-honest-take/) can help you spot problems before they cause a flood.
+For help with specific related issues, the guide on [water heater leaks](/blog/is-it-normal-for-water-heater-to-leak-honest-guide/) covers one of the most common sources of household water damage, and the [water heater troubleshooting guide](/blog/water-heater-constantly-running-a-diyers-honest-take/) can help you spot problems before they cause a flood.
 
 The [EPA's WaterSense program](https://www.epa.gov/watersense) has resources on water efficiency that can help prevent future damage from plumbing failures, and understanding your home's plumbing basics reduces response time when problems occur.
 

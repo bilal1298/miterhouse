@@ -1,5 +1,5 @@
 ---
-title: "Install Hardwood Flooring Cost: What to Expect in 2026"
+title: "Hardwood Floor Installation Costs $6–$18/SF in 2026"
 description: "Hardwood flooring costs $6–$18/sq ft installed in 2026. Here's what drives the price range — species, installation method, and subfloor prep requirements."
 author: daniel-ware
 category: flooring-tile
@@ -22,7 +22,7 @@ faq:
 draft: false
 ---
 
-Hardwood flooring installation costs $6 to $18 per square foot in 2026, with most homeowners spending $8 to $12 per square foot for solid or engineered hardwood professionally installed. A 300-square-foot living room runs $2,400 to $3,600 at that mid-range, while a whole-house installation of 1,000 square feet typically falls between $8,000 and $12,000. Hardwood remains the premium flooring choice with the strongest resale value, but the price gap between hardwood and quality alternatives like LVP has never been wider.
+Hardwood flooring installation costs $6 to $18 per square foot in 2026, with most homeowners spending $8 to $12 per square foot for solid or engineered hardwood professionally installed. A 300-square-foot living room runs $2,400 to $3,600 at that mid-range, while a whole-house installation of 1,000 square feet falls between $8,000 and $12,000. Hardwood remains the premium flooring choice with the strongest resale value, but the price gap between hardwood and quality alternatives like LVP has never been wider.
 
 Here's a detailed breakdown of what you'll actually spend, where the costs hide, and whether the investment makes sense for your situation.
 
@@ -32,7 +32,7 @@ The wood species, cut, and construction type determine the base material cost be
 
 ### Solid Hardwood: $3–$10/sq ft (material only)
 
-Solid hardwood planks are exactly what they sound like — a single piece of wood, typically 3/4 inch thick. They can be refinished multiple times over their 50- to 100-year lifespan.
+Solid hardwood planks are exactly what they sound like — a single piece of wood, usually 3/4 inch thick. They can be refinished multiple times over their 50- to 100-year lifespan.
 
 | Species | Material Cost/sq ft | Hardness (Janka) | Notes |
 |---|---|---|---|
@@ -99,11 +99,11 @@ Hardwood is the most demanding flooring type regarding subfloor condition. The [
 
 ## DIY Hardwood Installation: Honest Assessment
 
-I'll be straightforward: solid hardwood nail-down installation is not a beginner DIY project. Here's why, and where DIY can work:
+Bluntly: solid hardwood nail-down installation is not a beginner DIY project. Here's why, and where DIY can work:
 
 **Click-lock engineered hardwood — DIY-friendly.** The process is identical to installing LVP or laminate. Score, click, float. If you've done any floating floor, you can do this. Time: 5–8 hours per 200 square feet.
 
-**Nail-down solid hardwood — intermediate to advanced.** Operating a pneumatic floor nailer, maintaining proper spacing, blind-nailing the first and last rows, and handling the physical weight of solid hardwood all add difficulty. A nailer rental costs $50–$80/day. Time: 8–12 hours per 200 square feet for a first-timer.
+**Nail-down solid hardwood — intermediate to advanced.** Operating a pneumatic floor nailer, maintaining proper spacing, blind-nailing the first and last rows, and handling the physical weight of solid hardwood all add difficulty. A nailer rental costs $50–$80/day. Time: 8–12 hours per 200 square feet for a [first-timer](/blog/wood-flooring-marietta-a-diyers-honest-take/).
 
 **Glue-down engineered — hire this out.** The open time of the adhesive (how long you have to work before it sets) creates pressure. Mistakes are difficult to fix once adhesive cures. The mess factor is high. Unless you've done it before, professional installation is worth the cost.
 

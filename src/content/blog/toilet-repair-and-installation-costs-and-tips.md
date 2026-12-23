@@ -1,6 +1,6 @@
 ---
-title: "Toilet Repair and Installation: Costs and Tips"
-description: "Real costs, realistic timelines, and practical steps for toilet repair and installation. Written by a homeowner who's been through it."
+title: "Toilet Replacement Costs $250–$800 Installed. Repair First?"
+description: "Most toilet repairs cost under $200; a new toilet installed runs $250–$800, or $500–$1,500 for premium models. Repair costs, replacement math, and brands to buy."
 author: daniel-ware
 category: kitchen-bath-remodeling
 tags:
@@ -27,7 +27,7 @@ Most toilet repairs cost under $200, and a complete toilet replacement (new toil
 
 ### Running Toilet ($10–$75 DIY, $75–$200 pro)
 
-A toilet that runs constantly or intermittently is almost always one of three parts: the flapper, the fill valve, or the flush valve. Diagnosing which one takes about 30 seconds.
+A [toilet that runs](/blog/plumbing-toilet-repair-diy-or-call-a-pro/) constantly or intermittently is almost always one of three parts: the flapper, the fill valve, or the flush valve. Diagnosing which one takes about 30 seconds.
 
 **The flapper** ($5–$15) — the rubber seal at the bottom of the tank. Lift the tank lid, flush, and watch. If the flapper doesn't seal cleanly against the flush valve seat, that's your problem. Replace it: turn off the water supply, flush to empty the tank, unhook the old flapper, hook on the new one. Five minutes, no tools required.
 
@@ -49,7 +49,7 @@ For persistent weak-flush issues, a toilet auger ($10–$30) clears partial bloc
 
 Water pooling at the base of the toilet usually means the wax ring seal between the toilet and the floor flange has failed. This is a moderately involved repair:
 
-1. Turn off water supply and flush to empty
+1. [Turn off water supply](/blog/how-to-install-water-shut-off-valve-for-toilet-the-right-way/) and flush to empty
 2. Disconnect supply line
 3. Remove the two bolts holding the toilet to the floor
 4. Lift the toilet straight up and set it aside on towels
@@ -67,7 +67,7 @@ A standard wax ring costs $3–$8. A wax-free rubber gasket (like Fluidmaster's 
 
 A cracked tank or bowl can't be repaired — the toilet needs replacement. Hairline cracks in the porcelain will worsen over time, and the catastrophic failure of a toilet tank (usually at the tank-to-bowl bolts) dumps 1.6 gallons of water per flush cycle plus the entire tank volume onto your bathroom floor.
 
-If you notice a crack, replace the toilet rather than waiting. Water damage to subfloor and the ceiling below (in multi-story homes) costs far more than a new toilet.
+If you notice a crack, replace the toilet rather than waiting. [Water damage to subfloor](/blog/the-real-deal-on-water-damage-in-bathroom-walls/) and the ceiling below (in multi-story homes) costs far more than a new toilet.
 
 ## Toilet Replacement: Full Cost Breakdown
 
@@ -88,7 +88,7 @@ Comfort-height toilets (seat at 17–19 inches versus the standard 15 inches) ar
 
 Professional toilet installation runs $100–$300 in labor, depending on complexity:
 
-- **Straightforward replacement (same rough-in, no flange issues):** $100–$175
+- **Simple replacement (same rough-in, no flange issues):** $100–$175
 - **Replacement with flange repair:** $175–$300
 - **New installation (different rough-in or floor repair needed):** $250–$500+
 
@@ -106,7 +106,7 @@ Toilet installation is one of the most accessible plumbing DIY projects. You nee
 - Toilet shims ($3 for a pack)
 - Silicone caulk
 
-Total DIY time: 1–2 hours for a straightforward swap. The heaviest part of the job is literally lifting the toilet — a standard two-piece toilet weighs 50–80 pounds. A one-piece unit weighs 80–120 pounds. Have a helper for the one-piece.
+Total DIY time: 1–2 hours for a simple swap. The heaviest part of the job is literally lifting the toilet — a standard two-piece toilet weighs 50–80 pounds. A one-piece unit weighs 80–120 pounds. Have a helper for the one-piece.
 
 The [International Residential Code](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) specifies minimum clearances for toilet installation: 15 inches from center to any side wall or fixture, and 21 inches of clear space in front. Verify these clearances before purchasing, especially in small bathrooms.
 

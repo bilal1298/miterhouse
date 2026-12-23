@@ -1,6 +1,6 @@
 ---
-title: "Replacing Signature Window and Door: What It Costs and Takes"
-description: "Replacing signature windows and entry doors costs $5,000–$25,000 for a mid-size home and cuts energy loss from two of your biggest air infiltration sources."
+title: "Replacing Windows and Entry Doors Together: $5K–$25K"
+description: "Replacing windows and entry doors together runs $5,000–$25,000 for a mid-size home. Costs for each, planning steps, what install day looks like, and the payoff."
 author: daniel-ware
 category: outdoor-landscaping
 tags:
@@ -23,7 +23,7 @@ draft: false
 
 When your home's signature windows and entry doors reach the end of their service life, replacing them together creates an opportunity to improve energy efficiency, curb appeal, and security in a single coordinated project. Tackling windows and doors at the same time also reduces the total cost compared to two separate projects, since you only mobilize one crew and do the finishing work once.
 
-A combined window and door replacement project typically runs $5,000 to $25,000 for a mid-size home, depending on how many openings you are replacing and the quality of materials you choose. A single entry door averages $1,500 to $4,000 installed, while each window runs $300 to $1,500.
+A combined window and door replacement project usually runs $5,000 to $25,000 for a mid-size home, depending on how many openings you are replacing and the quality of materials you choose. A single entry door averages $1,500 to $4,000 installed, while each window runs $300 to $1,500.
 
 ## Why Replace Windows and Doors Together
 
@@ -50,7 +50,7 @@ Window costs depend heavily on the frame material and glass package:
 
 Glass upgrades add to the base cost. Low-E coating adds $30 to $60 per window. Argon gas fill adds $25 to $50. Triple-pane configurations add $100 to $250. For most climates, double-pane with Low-E and argon provides the best value.
 
-Signature-sized windows — large picture windows, arched units, or specialty shapes — cost 50% to 200% more than standard-sized units of the same material due to custom fabrication.
+Signature-sized windows — large picture windows, arched units, or specialty shapes — cost 50% to 200% more than standard-sized units of the same material due to [custom fabrication](/blog/custom-made-windows-and-doors-honest-advice-for-your-home/).
 
 ## Cost Breakdown: Doors
 
@@ -58,11 +58,11 @@ Entry doors vary widely based on material and design:
 
 **Steel entry doors** cost $400 to $1,200 for the door and $300 to $800 for installation. They offer the best security, good insulation (when foam-filled), and low maintenance. The downside: they dent and can rust if the finish is compromised.
 
-**Fiberglass entry doors** run $600 to $2,500 for the door and $300 to $800 for installation. Many come with convincing wood-grain textures that you can stain. They resist warping, rotting, and denting. This is my recommendation for most homeowners — it is the best all-around performer.
+**Fiberglass entry doors** run $600 to $2,500 for the door and $300 to $800 for installation. Many come with convincing wood-grain textures that you can stain. They resist warping, rotting, and denting. For most homeowners, this is the one to buy — it is the best all-around performer.
 
 **Wood entry doors** cost $800 to $4,000+ for the door and $400 to $1,000 for installation. Nothing matches the look and feel of solid wood, but they demand regular finishing and are prone to warping in humid climates.
 
-**Sliding patio doors** typically cost $800 to $3,000 for the unit and $300 to $700 for installation. French patio doors cost slightly more, ranging from $1,200 to $4,000 installed.
+**Sliding patio doors** usually cost $800 to $3,000 for the unit and $300 to $700 for installation. French patio doors cost slightly more, ranging from $1,200 to $4,000 installed.
 
 ## Planning the Project: Step by Step
 
@@ -87,7 +87,7 @@ Verify licensing, insurance, and references. For projects involving doors, confi
 
 ### 4. Order Materials and Schedule
 
-Custom windows and doors typically have 3 to 8 week lead times. Stock sizes may be available in 1 to 2 weeks. Your contractor should take final measurements after you sign the contract, not before — measurements taken during the estimate phase are preliminary.
+Custom windows and doors usually have 3 to 8 week lead times. Stock sizes may be available in 1 to 2 weeks. Your contractor should take final measurements after you sign the contract, not before — measurements taken during the estimate phase are preliminary.
 
 Schedule the work for mild weather. Spring and fall are ideal. Winter installations are possible but cost more due to heating requirements for sealants and the need to minimize the time openings are exposed.
 
@@ -97,7 +97,7 @@ A typical whole-house project (15 windows, 2 doors) takes 3 to 5 days with a cre
 
 **Day 1: Interior prep and door removal.** Furniture moves away from windows. Drop cloths go down. The old entry door comes out, and the new one goes in first — you need a lockable entry point at the end of each work day.
 
-**Days 2-4: Window replacement.** The crew works through the house systematically, typically completing 4 to 6 windows per day. Each window involves removing the old unit, inspecting the rough opening, making repairs if needed, setting the new window, shimming, insulating, and sealing.
+**Days 2-4: Window replacement.** The crew works through the house systematically, usually completing 4 to 6 windows per day. Each window involves removing the old unit, inspecting the rough opening, making repairs if needed, setting the new window, shimming, insulating, and sealing.
 
 **Day 4-5: Exterior trim and finishing.** New trim is installed, all joints are caulked, and exterior surfaces get touch-up paint. Interior trim and casing go on. The crew does a final inspection with you, testing every window and door for proper operation.
 
@@ -105,9 +105,9 @@ A typical whole-house project (15 windows, 2 doors) takes 3 to 5 days with a cre
 
 **Choosing different contractors for windows and doors.** If one installer does the windows and another does the doors, warranty claims fall into a gray area. The window company blames the door installer and vice versa. Use one contractor for the entire project.
 
-**Ignoring the rough opening.** When old windows and doors come out, the rough opening often reveals hidden water damage, insect damage, or insulation gaps. Budget an extra $1,000 to $3,000 for the total project for these repairs — they are nearly universal in homes over 20 years old.
+**Ignoring the rough opening.** When old windows and doors come out, the rough opening often reveals hidden water damage, insect damage, or insulation gaps — sometimes enough to force a [full-frame replacement](/blog/replacing-full-service-window-what-it-costs-and-takes/). Budget an extra $1,000 to $3,000 for the total project for these repairs — they are nearly universal in homes over 20 years old.
 
-**Skipping Low-E glass.** On south and west-facing windows, Low-E glass reduces heat gain by 40% to 70%. The $30 to $60 per window upcharge pays for itself in reduced cooling costs within a few years. The [American Wood Council](https://www.awc.org/) and other building standards increasingly recommend or require Low-E in new construction and major renovations.
+**Skipping Low-E glass.** On south and west-facing windows, Low-E glass reduces heat gain by 40% to 70%. The $30 to $60 per window upcharge pays for itself in reduced cooling costs within a few years. The American Wood Council and other building standards increasingly recommend or require Low-E in new construction and major renovations.
 
 **Forgetting about door hardware.** Your new entry door may not accommodate your existing deadbolt and lockset without modification. Discuss hardware with your contractor during the planning phase, not on installation day.
 
@@ -115,7 +115,7 @@ A typical whole-house project (15 windows, 2 doors) takes 3 to 5 days with a cre
 
 According to [AARP's livable communities data](https://www.aarp.org/livable-communities/housing/), window and door replacement is among the top five home improvements for aging-in-place value. New windows and doors reduce drafts, improve security, and can lower energy bills by $200 to $600 per year for a full-house replacement.
 
-The return on investment at resale is typically 60% to 80% of the project cost for mid-range materials. Premium materials do not proportionally increase resale value — you will recover a larger percentage of a $15,000 mid-range project than a $35,000 premium one.
+The return on investment at resale is usually 60% to 80% of the project cost for mid-range materials. Premium materials do not proportionally increase resale value — you will recover a larger percentage of a $15,000 mid-range project than a $35,000 premium one.
 
 If budget forces you to choose, [replace windows first](/blog/when-to-replace-signature-window-signs-and-costs/) — there are more of them, and they have a larger combined impact on energy performance. A new entry door improves security and curb appeal but affects only one opening.
 

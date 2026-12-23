@@ -37,7 +37,7 @@ The price gap comes from two places. Salem, MA labor rates are higher, and old h
 
 **Salem, Oregon:** Building permits are required for any plumbing, electrical, or structural changes. Fees run $150–$400 based on project valuation, with plan review taking 5–15 business days. Oregon requires all permit-level electrical work to be done by or under a licensed electrician — no homeowner exemption.
 
-**Salem, Massachusetts:** Permits go through the Inspectional Services Department. For pre-1978 homes, any contractor disturbing painted surfaces must be [EPA RRP-certified](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70). Fees run $200–$600. Historical district restrictions apply to parts of downtown and the waterfront, though they're focused on exterior changes rather than interior bath work.
+**Salem, Massachusetts:** Permits go through the Inspectional Services Department. For pre-1978 homes, any contractor disturbing painted surfaces must be EPA RRP-certified. Fees run $200–$600. Historical district restrictions apply to parts of downtown and the waterfront, though they're focused on exterior changes rather than interior bath work.
 
 Both cities follow the [International Residential Code](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) with local amendments. Make sure your contractor pulls permits — unpermitted work creates liability at resale.
 
@@ -92,7 +92,7 @@ Add 1–2 weeks for permit processing before work starts. In Salem, OR, the rain
 
 ## Where to Spend More
 
-**Waterproofing.** A failed shower membrane costs $5,000–$15,000 to remediate — tear out, replace rotted framing, reinstall everything. Spending $300–$600 on a proper membrane system during the original job is the single best money you'll spend.
+**Waterproofing.** A [failed shower membrane](/blog/the-real-deal-on-water-damage-in-bathroom-walls/) costs $5,000–$15,000 to remediate — tear out, replace rotted framing, reinstall everything. Spending $300–$600 on a proper membrane system during the original job is the single best money you'll spend.
 
 **Ventilation.** A quality bath fan ($150–$300 installed) prevents mold, protects your investment, and improves air quality. Don't cheap out here.
 

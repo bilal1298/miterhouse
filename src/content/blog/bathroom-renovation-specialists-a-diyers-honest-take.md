@@ -30,7 +30,7 @@ A contractor who does nothing but bathrooms will finish your remodel in 2–3 we
 
 **Deeper bathroom-specific knowledge.** Waterproofing, shower pan construction, tile layout for proper drainage, ventilation requirements, fixture rough-in specs — a specialist handles these daily. A generalist encounters them a few times a year.
 
-**Less flexibility when scope grows.** Want to relocate a wall into the adjacent bedroom or add a hallway linen closet? A specialist may need to bring in subs they don't regularly work with. A general contractor absorbs scope expansion more naturally.
+**Less flexibility when scope grows.** Want to relocate a wall into the adjacent bedroom or add a hallway linen closet? A specialist may need to bring in subs they don't regularly work with. A [general contractor](/blog/hiring-a-whole-house-remodel-contractor-red-flags-and-tips/) absorbs scope expansion more naturally.
 
 ## Three Types of Bathroom Specialists
 
@@ -44,7 +44,7 @@ Handle everything from design through construction. They employ or partner with 
 
 Companies like Bath Fitter and Re-Bath specialize in quick, standardized updates. They install manufactured tub/shower surrounds and vanities using proprietary systems. Projects often complete in 1–3 days.
 
-**Costs:** $5,000–$15,000 for a tub-to-shower conversion or surround replacement. $8,000–$20,000 for a more complete update with vanity and flooring.
+**Costs:** $5,000–$15,000 for a [tub-to-shower conversion](/blog/walk-in-shower-remodel-cost/) or surround replacement. $8,000–$20,000 for a more complete update with vanity and flooring.
 
 **Best when:** You prioritize speed and simplicity over customization. Results are clean and functional but limited in material and design options.
 
@@ -93,7 +93,7 @@ The [EPA's WaterSense program](https://www.epa.gov/watersense) certifies water-e
 
 Even during a specialist renovation, these tasks cut costs:
 
-**Demo ($500–$1,500 saved).** Removing old vanities, toilets, flooring, and non-structural drywall is straightforward. Wear a respirator, protect adjacent floors, and cut the water before touching fixtures.
+**Demo ($500–$1,500 saved).** Removing old vanities, toilets, flooring, and non-structural drywall is simple work. Wear a respirator, protect adjacent floors, and cut the water before touching fixtures.
 
 **Painting ($200–$500 saved).** If the specialist isn't tiling every wall, handle the paint yourself after dusty work wraps up.
 

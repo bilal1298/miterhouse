@@ -119,7 +119,7 @@ If a technician opens the electrical panel without first shutting off and testin
 
 **Water quality is the biggest factor.** Hard water above 7 grains scales heating elements aggressively. Either treat the whole house with a water softener or add boiler-specific water treatment at each system fill. Scale is the number one element killer.
 
-**Check system pressure annually.** Record the cold pressure reading. If it's lower than last year, you have a leak to [find and fix](/blog/when-to-call-a-plumber-vs-diy/) before it becomes a water damage claim.
+**Check system pressure annually.** Record the cold pressure reading. If it's lower than last year, you have a leak to [find and fix](/blog/plumbing-water-leak-repair-guide-what-to-know/) before it becomes a water damage claim.
 
 **Inspect electrical connections every 3–5 years.** Thermal cycling loosens connections over time. A technician checking element terminal tightness, relay condition, and wire insulation prevents the overheated connections that cause expensive failures.
 

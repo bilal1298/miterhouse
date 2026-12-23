@@ -22,7 +22,7 @@ draft: false
 
 The most expensive mistake in home improvement isn't a bad contractor or cheap materials — it's building an addition when a renovation would have solved the problem at one-third the cost. A home addition costs $100 to $300 per square foot, putting a 200-square-foot room addition at $20,000 to $60,000. An interior renovation of existing space costs $30 to $100 per square foot because the shell already exists.
 
-If your home doesn't have enough space, an addition is unavoidable. If the issue is that existing space is outdated, poorly laid out, or underutilized, renovation is almost always the smarter financial move. Here's how to tell which one you actually need.
+If your home doesn't have enough space, an addition is unavoidable. If the issue is that existing space is outdated, poorly laid out, or underused, renovation is almost always the smarter financial move. Here's how to tell which one you actually need.
 
 ## Addition vs. Renovation: Making the Right Call
 
@@ -58,7 +58,7 @@ This only makes sense when the lot can't accommodate a ground-level addition and
 
 ### Bump-Out (Small Extension)
 
-A bump-out extends an existing room by 2 to 10 feet without a new foundation (it cantilevers or sits on a simple pier foundation):
+A bump-out extends an existing room by 2 to 10 feet without a new foundation (it cantilevers or sits on a simple [pier foundation](/blog/concrete-pier-foundation-cost-breakdown-real-numbers/)):
 
 - Kitchen bump-out (40–80 sq ft): $5,000–$20,000
 - Bathroom bump-out (20–40 sq ft): $3,000–$12,000
@@ -107,7 +107,7 @@ Compliance with [NFPA 70 (the National Electrical Code)](https://www.nfpa.org/co
 
 Home additions and major renovations frequently exceed cash reserves. Common financing options:
 
-**Home equity loan or HELOC.** Borrows against your home's equity at relatively low interest rates (currently 7–9%). A HELOC provides a revolving credit line useful for projects where costs may vary; a home equity loan provides a fixed lump sum.
+**Home equity loan or HELOC.** Borrows against your home's equity at relatively low interest rates (currently 7–9%). A [HELOC](/blog/bathroom-remodel-financing-options/) provides a revolving credit line useful for projects where costs may vary; a home equity loan provides a fixed lump sum.
 
 **Cash-out refinance.** Replaces your existing mortgage with a larger one, giving you the difference in cash. Only makes sense if you can secure a rate close to or below your current mortgage rate.
 
@@ -127,7 +127,7 @@ Home additions and major renovations frequently exceed cash reserves. Common fin
 
 **You will make decisions you aren't prepared for.** A renovation involves hundreds of choices: exact tile grout color, outlet placement, door swing direction, hardware style. Decision fatigue is real. Make as many selections as possible before demolition starts, when you can think clearly without the pressure of a crew waiting for an answer.
 
-For more detailed guidance on managing kitchen and bathroom renovations within a larger project, our guides on [kitchen renovation contractors](/blog/contractor-to-remodel-kitchen-what-to-know/) and [contractor red flags](/blog/hiring-a-kitchen-bathroom-remodel-contractor-red-flags-and-tips/) cover the hiring and management process in depth.
+For more detailed guidance on managing kitchen and bathroom renovations within a larger project, the guides on [kitchen renovation contractors](/blog/contractor-to-remodel-kitchen-what-to-know/) and [contractor red flags](/blog/hiring-a-kitchen-bathroom-remodel-contractor-red-flags-and-tips/) cover the hiring and management process in depth.
 
 ## Maximizing Return on Investment
 

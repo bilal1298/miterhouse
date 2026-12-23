@@ -1,5 +1,5 @@
 ---
-title: "Water Heater Smells Like Gas but No Leak: Honest Guide"
+title: "Water Heater Smells Like Gas but No Leak Found? Start Here"
 description: "A gas smell near your water heater without a visible leak is usually a pilot out, dirty burner, or sulfur in the water. Here's how to diagnose each."
 author: daniel-ware
 category: plumbing-electrical
@@ -86,7 +86,7 @@ Gas control valves develop tiny seepage over time — not enough to produce bubb
 
 **How to confirm:** Your gas utility's technician has a combustible gas detector that can pinpoint low-level seepage at valve connections and the gas control assembly. Request this specific test when they come out.
 
-**The fix:** If the leak is at a threaded connection, the plumber removes the fitting, applies new gas-rated Teflon tape or pipe dope, and reconnects. If the gas control valve itself is leaking, it needs replacement — $150–$300 for the part, $200–$400 installed. On older water heaters (10+ years), a failed gas valve often makes replacement of the entire unit more economical.
+**The fix:** If the leak is at a threaded connection, the plumber removes the fitting, applies new gas-rated Teflon tape or pipe dope, and reconnects. If the gas control valve itself is leaking, it [needs replacement](/blog/gas-valve-replacement-cost-breakdown-real-numbers/) — $150–$300 for the part, $200–$400 installed. On older water heaters (10+ years), a failed gas valve often makes replacement of the entire unit more economical.
 
 ### Sulfur in the Water (The False Alarm)
 
@@ -124,10 +124,10 @@ According to the [Department of Energy](https://www.energy.gov/energysaver/water
 
 If your water heater is over 10 years old and you are dealing with gas smell issues, run the math on repair versus replacement. A new gas water heater installed costs $1,200–$2,500. If the gas valve is failing, the burner is corroded, and the vent system needs updates, repair costs can approach 50–75% of a new unit — and the old tank is still aging.
 
-For a deeper look at water heater replacement and ongoing issues, check our guide on [water heater repair decisions](/blog/water-heater-plano-repair-diy-or-call-a-pro/) and [water heaters running constantly](/blog/water-heater-constantly-running-a-diyers-honest-take/).
+For a deeper look at water heater replacement and ongoing issues, check our guide on [water heater repair decisions](/blog/water-heater-plano-repair-diy-or-call-a-pro/) and water heaters running constantly.
 
 ## The Key Takeaway
 
-A gas smell near your water heater without a visible leak is almost always one of five things: a pilot light out, a dirty burner, a backdrafting vent, a microscopic valve seepage, or sulfur in the water masquerading as gas. The first four warrant immediate attention and proper diagnosis. Call your gas utility first — the inspection is free and they have better detection equipment than any DIY method. Once you know the cause, most fixes are straightforward and cost under $300.
+A gas smell near your water heater without a visible leak is almost always one of five things: a pilot light out, a dirty burner, a backdrafting vent, a microscopic valve seepage, or sulfur in the water masquerading as gas. The first four warrant immediate attention and proper diagnosis. Call your gas utility first — the inspection is free and they have better detection equipment than any DIY method. Once you know the cause, most fixes are simple and cost under $300.
 
 Never ignore a gas smell and never assume it will go away on its own. It is one of those situations where being cautious costs nothing, but being wrong costs everything.

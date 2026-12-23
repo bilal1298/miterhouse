@@ -47,7 +47,7 @@ When a plumber quotes $200 to $400 in labor for a gas valve replacement, here's 
 3. **Preparing the connection.** Cleaning threads, inspecting pipe condition, and checking for corrosion that could cause future leaks.
 4. **Installing the new valve.** Using proper gas-rated thread sealant (yellow Teflon tape or pipe joint compound specifically rated for natural gas).
 5. **Pressure testing.** After reassembly, the plumber pressurizes the gas line and checks every connection with leak detection fluid or an electronic gas detector. This step is non-negotiable and code-required in most areas.
-6. **Relighting pilot lights.** If any appliances had pilot lights or needed to be restarted.
+6. **Relighting pilot lights.** If any appliances had pilot lights or needed to be restarted (the same steps as when you [turn a gas water heater back on](/blog/turn-on-gas-water-heater-honest-advice-for-your-home/)).
 
 The testing and verification phase is why professional installation matters for gas work. A tiny leak that you can't smell can accumulate in an enclosed space over days or weeks with serious consequences.
 
@@ -55,7 +55,7 @@ The testing and verification phase is why professional installation matters for 
 
 Gas valves don't have a set replacement schedule, but several conditions indicate it's time:
 
-- **The valve leaks.** Even a small hiss or the smell of gas (the mercaptan additive) near a valve handle or connection means immediate replacement. Don't try to tighten it and hope for the best.
+- **The valve leaks.** Even a small hiss or the [smell of gas](/blog/water-heater-smells-like-gas-but-no-leak-honest-guide/) (the mercaptan additive) near a valve handle or connection means immediate replacement. Don't try to tighten it and hope for the best.
 - **The valve is stuck.** If a shut-off valve won't turn — or turns but doesn't actually stop gas flow — it has failed. In an emergency, you need these to work.
 - **Visible corrosion.** Heavy rust or green patina on brass valves indicates internal degradation. Replace before it fails.
 - **You're replacing the appliance.** If you're installing a new gas range or water heater, replacing the shut-off valve at the same time is good practice and adds minimal cost since the line is already being disconnected.
@@ -140,7 +140,7 @@ If you smell gas or suspect a leak:
 
 Gas utility emergency response is free. They'll locate the leak, shut off gas if needed, and advise on repairs. The repair itself is your responsibility (and cost), but the emergency inspection and shutoff aren't.
 
-After an emergency, replacement costs may be higher because the plumber is responding urgently and may need to make temporary repairs before a permanent fix. Budget $300 to $700 for emergency gas valve service, compared to $150 to $400 for a planned replacement.
+After an emergency, replacement costs may be higher because the plumber is responding urgently and may need to make temporary repairs before a permanent fix. Budget $300 to $700 for emergency gas valve service — in line with other [after-hours plumbing rates](/blog/24-hour-plumbing-repair-diy-or-call-a-pro/) — compared to $150 to $400 for a planned replacement.
 
 ## Preventive Steps
 

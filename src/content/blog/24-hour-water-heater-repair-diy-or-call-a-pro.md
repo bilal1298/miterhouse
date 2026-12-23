@@ -30,7 +30,7 @@ Here's how to tell the difference.
 
 ## Start With a Fast Diagnosis
 
-Don't call anyone until you've run through these checks. They take five minutes and can save you the after-hours premium, which typically runs 1.5x to 2x standard rates on nights and weekends.
+Don't call anyone until you've run through these checks. They take five minutes and can save you the after-hours premium, which runs 1.5x to 2x standard rates on nights and weekends.
 
 **Gas unit, no hot water:** Walk to the unit and look at the pilot light window. If the flame is out, your fix is free. The relight procedure is printed on the unit itself — turn the gas valve to "pilot," hold the igniter for 30–45 seconds, then release. If the pilot lights and stays lit, you're done. If it goes out again within an hour, you have a bad thermocouple (more on that below).
 
@@ -76,7 +76,7 @@ There's a clear line between the repairs above and the ones that require a licen
 
 **Gas line work.** Replacing a thermocouple doesn't involve the gas supply line. Anything that does — replacing a gas valve, moving the supply line, converting fuel types — belongs to a licensed plumber. If you [smell gas near your water heater](/blog/water-heater-smells-like-gas-but-no-leak-honest-guide/), shut off the supply at the meter shutoff and get out. Call your gas utility's emergency line, not a plumber.
 
-**T&P relief valve issues.** The temperature-and-pressure relief valve is a safety device. If your [pop-off valve is leaking](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/) continuously, it's either failed (which means you replace it — straightforward) or it's venting because pressure in your system is genuinely too high (which means something else is wrong). The second scenario requires a pro to diagnose. Don't cap the discharge pipe. Don't ignore it.
+**T&P relief valve issues.** The temperature-and-pressure relief valve is a safety device. If your [pop-off valve is leaking](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/) continuously, it's either failed (which means you replace it — a simple swap) or it's venting because pressure in your system is genuinely too high (which means something else is wrong). The second scenario requires a pro to diagnose. Don't cap the discharge pipe. Don't ignore it.
 
 **Breaker problems.** Reset the breaker once. If it trips again, hire an electrician. A breaker that keeps tripping is telling you there's a fault somewhere — in the element, the wiring, or the panel itself. This is not a water heater problem anymore; it's an electrical problem.
 

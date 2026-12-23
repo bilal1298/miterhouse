@@ -35,7 +35,7 @@ Nearly half of all US homes were built before 1985, and the ones from the 1980s 
 
 Gray or blue flexible plastic pipe — that's polybutylene (PB), and it's in millions of homes built between 1978 and 1995. At the time it was cheaper than copper and faster to install. The problem: chlorine in municipal water slowly degrades the pipe fittings from the inside. You won't see any symptoms until the day a supply line fails and dumps water into your walls or subfloor.
 
-Look in your utility room, under sinks, and in your crawlspace. If you see gray or blue plastic pipe with plastic or metal crimp fittings, get it replaced. A full repipe with PEX-A (Uponor is the gold standard, Zurn is a solid alternative) runs $4,000–$8,000 depending on your home's size and accessibility. It's not a cheap day, but a burst supply line in a finished wall easily costs more in water damage. For context on what plumbing work you can skip on the call with a pro, see our breakdown on [when to call a plumber vs. DIY](/blog/when-to-call-a-plumber-vs-diy/).
+Look in your utility room, under sinks, and in your crawlspace. If you see gray or blue plastic pipe with plastic or metal crimp fittings, get it replaced. A full repipe with PEX-A (Uponor is the gold standard, Zurn is a solid alternative) runs $4,000–$8,000 depending on your home's size and accessibility. It's not a cheap day, but a burst supply line in a finished wall easily costs more in water damage. For context on what plumbing work you can skip on the call with a pro, see the breakdown on [when to call a plumber vs. DIY](/blog/when-to-call-a-plumber-vs-diy/).
 
 ### Electrical: Two Scenarios
 
@@ -103,7 +103,7 @@ For a full cost breakdown by bathroom size and scope, the [bathroom remodel cost
 If you do cosmetic work first and mechanical work second, you'll be tearing into finished walls and ceilings later. That's an expensive sequence mistake.
 
 1. **Hazmat testing first.** Asbestos (popcorn ceilings), lead paint (exterior and trim on pre-1978 homes), polybutylene plumbing. Test before you touch anything.
-2. **Mechanical systems.** Electrical panel and branch wiring, plumbing supply lines, HVAC equipment and ductwork.
+2. **Mechanical systems.** Electrical panel and branch wiring, [plumbing supply lines](/blog/how-much-does-pex-repipe-really-cost/), HVAC equipment and ductwork.
 3. **Insulation and air sealing.** Attic first, then weatherstripping, door and window seals.
 4. **High-use rooms.** Kitchen, then primary bathroom. These have the most daily impact and the highest resale weight.
 5. **Secondary spaces.** Guest bathrooms, bedrooms, basement.

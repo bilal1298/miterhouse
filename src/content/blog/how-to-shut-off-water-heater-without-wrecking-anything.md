@@ -20,7 +20,7 @@ faq:
 draft: false
 ---
 
-Knowing how to shut off your water heater is a basic homeowner skill that can prevent serious damage in an emergency and save you from unnecessary service calls. Whether you are dealing with a leak, leaving for vacation, or prepping for maintenance, the shutdown process is straightforward — but the order of operations matters, especially with gas units where doing things in the wrong sequence creates safety risks.
+Knowing how to shut off your water heater is a basic homeowner skill that can prevent serious damage in an emergency and save you from unnecessary service calls. Dealing with a leak, leaving for vacation, or prepping for maintenance — the shutdown process is simple, but the order of operations matters, especially with gas units where doing things in the wrong sequence creates safety risks.
 
 The entire shutdown takes under 5 minutes once you know where your controls are. The restart takes 5 to 15 minutes depending on your heater type. Doing this wrong is one of the most common ways homeowners damage their water heater or create a dangerous situation, so take a minute to read through the correct procedure for your specific unit.
 
@@ -28,7 +28,7 @@ The entire shutdown takes under 5 minutes once you know where your controls are.
 
 Before you touch anything, identify what you are working with. This determines the shutdown sequence.
 
-**Gas water heaters** have a gas control valve (a box near the bottom of the tank with a dial or knob), a thermocouple or thermopile wire, and a gas supply line with a shutoff valve. The gas supply line is typically a yellow flexible connector or black iron pipe.
+**Gas water heaters** have a gas control valve (a box near the bottom of the tank with a dial or knob), a thermocouple or thermopile wire, and a gas supply line with a shutoff valve. The gas supply line is usually a yellow flexible connector or black iron pipe.
 
 **Electric water heaters** do not have a gas valve or burner. They are powered by a dedicated 240-volt circuit with a double-pole breaker in your electrical panel. The wiring connects at a junction box on the side or top of the heater.
 
@@ -40,7 +40,7 @@ Follow this sequence exactly. The order prevents gas buildup and protects the ta
 
 ### Step 1: Turn the Thermostat to Pilot or Off
 
-Locate the gas control valve on the front of the heater near the bottom. It has a temperature dial and typically a separate on/off/pilot selector. Turn the selector to "pilot" if you want the pilot light to stay on (for short shutdowns like vacations), or to "off" for complete shutdowns like maintenance or leak situations.
+Locate the gas control valve on the front of the heater near the bottom. It has a temperature dial and usually a separate on/off/pilot selector. Turn the selector to "pilot" if you want the pilot light to stay on (for short shutdowns like vacations), or to "off" for complete shutdowns like maintenance or leak situations.
 
 Turning to "pilot" keeps the pilot flame burning but stops the main burner from firing. This is the right choice for vacations or seasonal shutdowns because relighting the pilot later is easy.
 
@@ -54,13 +54,13 @@ This step is mandatory for maintenance work, leak situations, or anytime you are
 
 ### Step 3: Turn Off the Cold Water Supply
 
-The cold water supply valve is on the pipe entering the top of the heater (typically on the right when facing the unit, marked with a blue handle or tag). Turn it clockwise to close.
+The cold water supply valve is on the pipe entering the top of the heater (usually on the right when facing the unit, marked with a blue handle or tag). Turn it clockwise to close.
 
 If you cannot find the dedicated valve or it is stuck, shut off the main water supply to the house instead. A stuck water heater shutoff valve is common on older installations — do not force it, as the valve can break and flood the area. Plan to replace it during your next [plumbing maintenance visit](/blog/emergency-plumbing-repairs-a-homeowners-guide/).
 
 ### Step 4 (Emergency Only): Drain the Tank
 
-If the heater is leaking from the tank itself, you need to drain it to stop the water damage. Connect a garden hose to the drain valve, route it to a floor drain or outside, open a hot water faucet in the house to break the vacuum, and open the drain valve. See our detailed [flushing guide](/blog/how-often-should-i-flush-my-water-heater-honest-guide/) for the full draining procedure.
+If the heater is leaking from the tank itself, you need to drain it to stop the water damage. Connect a garden hose to the drain valve, route it to a floor drain or outside, open a hot water faucet in the house to break the vacuum, and open the drain valve. See the detailed [flushing guide](/blog/how-often-should-i-flush-my-water-heater-honest-guide/) for the full draining procedure.
 
 ## Shutting Off an Electric Water Heater
 
@@ -68,7 +68,7 @@ Electric water heaters are simpler because there is no gas to manage, but the el
 
 ### Step 1: Turn Off the Breaker
 
-Go to your electrical panel and find the breaker labeled "water heater" (it should be a double-pole 30-amp breaker for most residential units). Flip it to the off position. If your panel is not labeled, look for a 30-amp double-pole breaker — these are typically used exclusively for water heaters and AC units.
+Go to your electrical panel and find the breaker labeled "water heater" (it should be a double-pole 30-amp breaker for most residential units). Flip it to the off position. If your panel is not labeled, look for a 30-amp double-pole breaker — these are usually used exclusively for water heaters and AC units.
 
 Do not rely on turning down the thermostat as a substitute for cutting power. The thermostat controls when the elements heat, but power is still flowing to the unit, and a thermostat malfunction could cause the elements to fire unexpectedly.
 
@@ -97,11 +97,11 @@ Shut off both the fuel/power source and the cold water supply immediately. If wa
 - **TPR valve discharge pipe:** The temperature-pressure relief valve is doing its job. Possible causes include a failed thermostat (overheating), excessive pressure from the municipal supply, or a failed expansion tank.
 - **Fittings at the top of the tank:** Usually a loose connection or failed dielectric union. Tightening or replacing the fitting often solves it.
 - **Drain valve:** A weeping drain valve is common after flushing. Try opening and closing it to clear debris, or cap it with a brass hose cap.
-- **Tank body (bottom or sides):** Internal corrosion has compromised the tank. This is not repairable — you need a [new water heater](/blog/installing-tank-water-heater-what-to-know-first/). Check our guide on [whether water heater leaks are normal](/blog/is-it-normal-for-water-heater-to-leak-honest-guide/) for more detail.
+- **Tank body (bottom or sides):** Internal corrosion has compromised the tank. This is not repairable — you need a [new water heater](/blog/installing-tank-water-heater-what-to-know-first/). Check the guide on [whether water heater leaks are normal](/blog/is-it-normal-for-water-heater-to-leak-honest-guide/) for more detail.
 
 ### Before Maintenance
 
-For [routine flushing](/blog/how-often-should-i-flush-my-water-heater-honest-guide/), shut off the heat source and wait 1 to 2 hours for the water to cool below scalding temperature before draining. For anode rod replacement or thermostat work, shut off both the heat source and the cold water supply.
+For routine flushing, shut off the heat source and wait 1 to 2 hours for the water to cool below scalding temperature before draining. For anode rod replacement or thermostat work, shut off both the heat source and the cold water supply.
 
 ### Extended Shutdown (Winterizing)
 

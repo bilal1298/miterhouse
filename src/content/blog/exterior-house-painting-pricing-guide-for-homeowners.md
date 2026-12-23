@@ -1,5 +1,5 @@
 ---
-title: "Exterior House Painting Pricing Guide for Homeowners"
+title: "Exterior House Painting Costs $3K–$14K. Prep Decides Which"
 description: "Exterior painting costs $3,000–$14,000 for most homes. Here's what drives the price — siding type, prep work, paint quality — and where contractors cut corners."
 author: daniel-ware
 category: painting-walls
@@ -20,11 +20,11 @@ faq:
 draft: false
 ---
 
-Painting the exterior of your home typically costs between $3,000 and $8,000 for a standard single-story house, or $5,000 to $14,000 for a two-story home when you hire professionals. The actual number depends on your home's size, the condition of existing surfaces, and your region's labor rates. Understanding where that money goes helps you set a realistic budget and avoid sticker shock when quotes come in.
+Painting the exterior of your home costs between $3,000 and $8,000 for a standard single-story house, or $5,000 to $14,000 for a two-story home when you hire professionals. The actual number depends on your home's size, the condition of existing surfaces, and your region's labor rates. Understanding where that money goes helps you set a realistic budget and avoid sticker shock when quotes come in.
 
 ## What Drives Exterior Painting Costs
 
-The price you pay breaks down into three main buckets: labor, materials, and prep work. Labor usually accounts for 60 to 70 percent of the total. Materials — paint, primer, caulk, tape — run 20 to 30 percent. The remaining 10 to 20 percent covers prep-related items like power washing, scraping, and repairs.
+The price you pay breaks down into three main buckets: labor, materials, and prep work. [Labor usually accounts](/blog/labor-painting-cost-breakdown-real-numbers/) for 60 to 70 percent of the total. Materials — paint, primer, caulk, tape — run 20 to 30 percent. The remaining 10 to 20 percent covers prep-related items like power washing, scraping, and repairs.
 
 Here is a rough breakdown for a 2,000-square-foot exterior surface area:
 
@@ -43,7 +43,7 @@ Most homeowners in mid-cost-of-living areas land somewhere around $4,500 to $7,5
 
 The material your house is clad in changes the cost significantly. Smooth surfaces like vinyl and aluminum take paint quickly and need less prep. Rough or porous surfaces like stucco, brick, and wood shingles absorb more paint and require more labor.
 
-**Wood siding** demands the most prep. Old paint needs scraping, bare wood needs priming, and any rot needs replacing before a drop of finish coat goes on. Expect to pay $1.50 to $4.00 per square foot for wood siding.
+**Wood siding** demands the most prep. Old paint needs scraping, bare wood needs priming, and any rot needs [replacing](/blog/how-to-install-board-and-batten-siding-the-right-way/) before a drop of finish coat goes on. Expect to pay $1.50 to $4.00 per square foot for wood siding.
 
 **Vinyl siding** can be painted but requires a specific type of paint (100% acrylic latex) and you should never go darker than the original color — darker colors absorb heat and can warp the panels. Cost runs $1.00 to $2.50 per square foot.
 
@@ -53,7 +53,7 @@ The material your house is clad in changes the cost significantly. Smooth surfac
 
 ## The Prep Work Nobody Wants to Talk About
 
-Prep is where painting projects succeed or fail, and it is the part most people underestimate. A professional crew typically spends 50 to 65 percent of total project time on preparation — not painting.
+Prep is where painting projects succeed or fail, and it is the part most people underestimate. A professional crew usually spends 50 to 65 percent of total project time on preparation — not painting.
 
 Here is what proper prep involves:
 
@@ -89,11 +89,11 @@ The DIY savings on exterior painting are real — you can cut the total cost by 
 - Your home was built before 1978 (potential [lead paint issues](https://www.epa.gov/lead))
 - You need the job done within a tight timeline
 
-A DIY exterior paint job on a single-story ranch typically runs $600 to $1,500 in materials and equipment rental. The same job by a professional crew runs $3,000 to $5,000. The trade-off is your time — a solo DIYer should budget 40 to 60 hours of work.
+A DIY exterior paint job on a single-story ranch runs $600 to $1,500 in materials and equipment rental. The same job by a professional crew runs $3,000 to $5,000. The trade-off is your time — a solo DIYer should budget 40 to 60 hours of work.
 
 ## Getting Accurate Quotes
 
-When you request quotes from painting contractors, ask for itemized bids rather than a single lump sum. A detailed quote should list:
+When you request [quotes from painting contractors](/blog/professional-painting-cost-what-to-expect-in-2026/), ask for itemized bids rather than a single lump sum. A detailed quote should list:
 
 - Square footage being painted
 - Number of coats (should be two minimum)
@@ -134,6 +134,6 @@ Once the project is done, basic maintenance extends the life of your paint job c
 - Recaulk gaps as they appear, especially around windows and doors
 - Touch up chips and scratches within the first year before moisture gets behind the paint film
 - Trim bushes and trees so they do not rub against the painted surface
-- Clean gutters regularly to prevent water overflow staining
+- [Clean gutters regularly](/blog/gutter-guard-installation-per-linear-foot-cost-what-to/) to prevent water overflow staining
 
 A well-prepped and properly painted exterior should last 7 to 12 years on wood siding and 5 to 7 years on stucco. If you used quality paint and the prep was thorough, you are looking at the upper end of those ranges. Cutting corners on either prep or paint quality means you will be doing it again sooner — and the second time around, you are paying to fix the first job's problems too.

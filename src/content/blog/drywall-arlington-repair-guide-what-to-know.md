@@ -110,4 +110,4 @@ For [ceiling work](/blog/drywall-ceiling-repair-cost-breakdown-real-numbers/), [
 
 Even with the original paint can, the color on your wall has shifted from sun exposure and aging. Bring a chip of existing paint (cut from an inconspicuous spot) to a Benjamin Moore or Sherwin-Williams store for color matching.
 
-For [ceiling repairs](/blog/drywall-ceiling-repair-cost-breakdown-real-numbers/), matching is harder because ceiling whites yellow over time. Repainting the entire ceiling is often the only way to avoid a visible patch — budget accordingly.
+For ceiling repairs, matching is harder because ceiling whites yellow over time. Repainting the entire ceiling is often the only way to avoid a visible patch — budget accordingly.

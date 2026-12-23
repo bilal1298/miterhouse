@@ -1,6 +1,6 @@
 ---
-title: "Plumbing Toilet Repair: DIY or Call a Pro?"
-description: "Real costs, realistic timelines, and practical steps for plumbing repair toilet. Written by a homeowner who's been through it."
+title: "Toilet Repairs You Can Do for $10–$50 in Parts"
+description: "Most toilet repairs cost $10–$50 in parts and under an hour, versus $150–$350 for a plumber. Running toilets, wax rings, weak flushes, and when to call a pro."
 author: daniel-ware
 category: kitchen-bath-remodeling
 tags:
@@ -53,7 +53,7 @@ The one thing that trips people up: the supply line connection at the bottom of 
 
 Water pooling around the base of the toilet usually means the wax ring seal between the toilet and the drain flange has failed. This is a more involved repair, but it is still within DIY range.
 
-**Parts cost:** $5-$15 for a standard wax ring, $15-$30 for a wax-free gasket seal (I prefer these — they are repositionable and do not make a mess).
+**Parts cost:** $5-$15 for a standard wax ring, $15-$30 for a wax-free gasket seal (the better pick — they are repositionable and do not make a mess).
 
 **Time:** 45 minutes to 1.5 hours.
 
@@ -86,7 +86,7 @@ A toilet that does not flush properly is frustrating and can have several causes
 
 **Outdated low-flow toilet:** Some early low-flow toilets from the mid-1990s genuinely do not flush well. The technology was not good yet. If you have one of these, replacement with a modern 1.28 GPF toilet is the real fix. Modern low-flow toilets flush noticeably better than even the old 3.5 gallon models.
 
-If you are already thinking about a bathroom refresh while the toilet is apart, our [budget bathroom remodel guide](/blog/budget-bathroom-remodel-ideas/) covers how to stretch your dollars across the whole room.
+If you are already thinking about a bathroom refresh while the toilet is apart, the [budget bathroom remodel guide](/blog/budget-bathroom-remodel-ideas/) covers how to stretch your dollars across the whole room.
 
 ## Toilet Replacement: When Repair Is Not Enough
 
@@ -104,7 +104,7 @@ Sometimes the right repair is a new toilet. Replacement makes sense when:
 - Premium (one-piece, soft-close seat, dual-flush): $400-$800
 - High-end (wall-mount, integrated bidet, smart features): $800-$3,000+
 
-**DIY installation time:** 1-2 hours. The process is essentially the wax ring replacement described above, plus connecting a new supply line and bolting down the new toilet. If you can lift 80 pounds and follow instructions, this is a manageable project.
+**DIY installation time:** 1-2 hours. The process is basically the wax ring replacement described above, plus connecting a new supply line and bolting down the new toilet. If you can lift 80 pounds and follow instructions, this is a manageable project.
 
 **Pro installation:** $150-$350 for labor, not including the toilet. Many plumbers will charge less if you have already purchased the toilet and just need it installed.
 
@@ -150,6 +150,6 @@ A few simple habits keep toilet repairs rare:
 - Clean rim jets yearly with vinegar to prevent mineral buildup
 - Tighten loose base bolts before they cause the toilet to rock and break the wax seal
 
-If you are dealing with toilet issues as part of a larger bathroom project, our guides on [walk-in shower remodel costs](/blog/walk-in-shower-remodel-cost/), [bathroom vanity installation](/blog/bathroom-vanity-installation-cost/), and [master bathroom remodel costs](/blog/master-bathroom-remodel-cost/) can help you plan the full scope of work.
+If you are dealing with toilet issues as part of a larger bathroom project, the guides on [walk-in shower remodel costs](/blog/walk-in-shower-remodel-cost/), [bathroom vanity installation](/blog/bathroom-vanity-installation-cost/), and [master bathroom remodel costs](/blog/master-bathroom-remodel-cost/) can help you plan the full scope of work.
 
-Most toilet repairs are straightforward, the parts are inexpensive, and the satisfaction of fixing it yourself is real. Start with the simple stuff — flappers and fill valves — and work your way up to wax ring replacements as your confidence grows. Save the plumber's number for the jobs that involve drain pipes, subfloor damage, or anything that smells like it is coming from deeper in the system.
+Most toilet repairs are simple, the parts are inexpensive, and the satisfaction of fixing it yourself is real. Start with the simple stuff — flappers and fill valves — and work your way up to wax ring replacements as your confidence grows. Save the plumber's number for the jobs that involve drain pipes, subfloor damage, or anything that smells like it is coming from deeper in the system.

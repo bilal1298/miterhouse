@@ -57,7 +57,7 @@ Spun glass fibers. White or light pink, lighter than cellulose, and doesn't abso
 
 ## Depth by R-Value Target
 
-Your climate zone's target R-value determines how much material you need, which directly drives cost:
+Your climate zone's target R-value determines [how much material you need](/blog/attic-insulation-cost-what-to-expect-in-2026/), which directly drives cost:
 
 | Target R-Value | Cellulose Depth | Fiberglass Depth |
 |---|---|---|
@@ -74,7 +74,7 @@ Cellulose depths include a 15% overfill to compensate for settling.
 
 **Insulating a bare attic:** 1,500 sq ft, no existing insulation. Cellulose to R-49 (14 inches). DIY: $900–$1,500. Pro: $1,500–$3,500.
 
-**Wall cavity injection:** 1,200 sq ft of exterior wall area. Dense-pack cellulose through drilled holes. Professional only: $2,400–$4,200.
+**Wall cavity injection:** 1,200 sq ft of exterior wall area. [Dense-pack cellulose](/blog/insulation-installation-cost-what-to-expect-in-2026/) through drilled holes. Professional only: $2,400–$4,200.
 
 **Whole-house upgrade (attic + walls):** 1,200 sq ft attic plus 1,800 sq ft walls. Pro: $4,500–$8,000.
 

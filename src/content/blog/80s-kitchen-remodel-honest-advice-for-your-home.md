@@ -42,7 +42,7 @@ Open up the walls and you'll find a predictable set of issues:
 
 If the cabinet boxes are structurally sound, this route transforms the room without the cost and chaos of a gut job:
 
-**Paint the cabinets ($2,500–$5,500 professional spray job).** Single highest-impact change. Oak grain shows through paint, so prep matters: degloss, bonding primer, cabinet-grade enamel. Spraying beats brushing — roller texture on cabinets looks like roller texture on cabinets.
+**Paint the cabinets ($2,500–$5,500 professional spray job).** Single highest-impact change. Oak grain shows through paint, so prep matters: degloss, bonding primer, cabinet-grade enamel. [Spraying beats brushing](/blog/cabinet-painting-pricing-guide-for-homeowners/) — roller texture on cabinets looks like roller texture on cabinets.
 
 **Replace the countertops ($2,000–$6,000).** Even a laminate-to-[quartz upgrade](/blog/quartz-countertop-installation-pricing-guide-for-homeowners/) transforms the space. Rip out the old post-formed counters and install fresh on existing cabinets.
 
@@ -60,9 +60,9 @@ This is where most 80s kitchen remodels land. You're replacing major surfaces an
 
 **New cabinets ($8,000–$20,000).** Semi-custom shaker-style in white or soft gray, with soft-close hinges and full-extension drawer slides. The 80s oak goes to the curb.
 
-**New countertops ($3,000–$8,000).** [Quartz remains the default mid-range pick](/blog/quartz-countertop-installation-pricing-guide-for-homeowners/) — zero maintenance, consistent appearance, and durable enough for decades.
+**New countertops ($3,000–$8,000).** Quartz remains the default mid-range pick — zero maintenance, consistent appearance, and durable enough for decades.
 
-**New flooring ($2,000–$5,000).** Your 80s floor is sheet vinyl, ceramic tile in beige, or maybe linoleum. Luxury vinyl plank (LVP) is the practical replacement: waterproof, tough, and installs over most existing substrates.
+**New flooring ($2,000–$5,000).** Your 80s floor is sheet vinyl, ceramic tile in beige, or maybe linoleum. [Luxury vinyl plank (LVP)](/blog/lvp-flooring-installation-pricing-guide-for-homeowners/) is the practical replacement: waterproof, tough, and installs over most existing substrates.
 
 **Electrical upgrades ($1,500–$4,000).** Two 20-amp small appliance circuits, GFCI outlets on every countertop receptacle, under-cabinet LED lighting, and recessed cans to replace those bulky 80s fixtures.
 
@@ -78,7 +78,7 @@ This is for changing the layout entirely. The common goals in 80s homes:
 
 **Adding an island.** 80s footprints often have just enough room once the wall comes down. But plumbing and electrical to the island adds $2,000–$5,000. An island with a sink pushes higher due to drain and vent requirements.
 
-**Relocating the sink.** Moving it from under the window to an island or different wall means significant plumbing rerouting — $2,000–$4,000 just for the plumbing work.
+**Relocating the sink.** Moving it from under the window to an island or different wall means significant [plumbing rerouting](/blog/kitchen-plumbing-remodel-a-diyers-honest-take/) — $2,000–$4,000 just for the plumbing work.
 
 ## Hazardous Materials: Test Before You Touch
 
@@ -104,7 +104,7 @@ This is where 80s kitchens fall hardest behind current code:
 
 **Countertop circuits.** Code requires at least two 20-amp circuits with outlets every 4 feet and within 2 feet of any countertop edge. Your 80s kitchen has a single 15-amp circuit with wider spacing. New wire from the panel is required, and the panel itself may need upgrading if you're out of breaker spaces.
 
-**GFCI protection.** Every kitchen countertop outlet needs GFCI protection. Your 80s outlets don't have it. Swapping is straightforward — $15–$25 per outlet plus installation.
+**GFCI protection.** Every kitchen countertop outlet needs GFCI protection. Your 80s outlets don't have it. Swapping is simple — $15–$25 per outlet plus installation.
 
 **Dedicated appliance circuits.** Dishwasher, garbage disposal, and refrigerator each need dedicated circuits. If your 80s kitchen daisy-chains everything off one circuit, you need new dedicated lines.
 

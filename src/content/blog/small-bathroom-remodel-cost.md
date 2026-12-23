@@ -96,7 +96,7 @@ Heated floors, large-format 24x48 slab tile (which requires a precisely level su
 
 Every contractor has a story about what was behind the walls. In bathrooms, the common ones are:
 
-**Water damage and rot.** A slow drip at the tub spout or failed caulk at the tub-wall seam can mean rotted subfloor and framing. Replacing a subfloor section in a small bathroom adds $300–$900. Molded wall studs add $500–$2,000 and a delay.
+**Water damage and rot.** A slow drip at the tub spout or failed caulk at the tub-wall seam can mean rotted subfloor and framing. Replacing a subfloor section in a small bathroom adds $300–$900. [Molded wall studs](/blog/mold-damage-repairs-a-homeowners-guide/) add $500–$2,000 and a delay.
 
 **Out-of-code wiring.** Pre-1990 homes often have no GFCI protection in the bathroom, an undersized circuit, or a switch too close to the tub. An inspector will catch it. Budget $200–$600 for electrical upgrades in older homes.
 

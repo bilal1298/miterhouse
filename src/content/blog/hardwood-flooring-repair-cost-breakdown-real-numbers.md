@@ -116,7 +116,7 @@ The [National Wood Flooring Association](https://www.nwfa.org/) is the go-to res
 - Widespread structural damage or deep water staining
 - The floor has been sanded so many times the tongues are thin
 - You want to change species, plank width, or overall look
-- Repair costs approach 60–70% of replacement cost
+- Repair costs approach 60–70% of [replacement cost](/blog/install-hardwood-flooring-cost-what-to-expect-in-2026/)
 
 For a comparison of new flooring installation costs, check our [LVP flooring guide](/blog/lvp-flooring-installation-pricing-guide-for-homeowners/) or [vinyl flooring pricing breakdown](/blog/install-vinyl-flooring-pricing-guide-for-homeowners/) to see whether an alternative material might be a better investment than repairing aging hardwood.
 

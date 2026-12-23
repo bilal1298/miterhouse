@@ -105,7 +105,7 @@ Run industrial fans pointed into the open cavities and a dehumidifier in the roo
 
 **Use a pin-type moisture meter on the studs daily.** Wood framing should read below 15% moisture content before new drywall goes up. Some restoration companies use 16%, but lower is better.
 
-Do not rush this. Closing a wall cavity with elevated moisture is how $500 in flood cut work becomes $5,000 in mold remediation.
+Do not rush this. Closing a wall cavity with elevated moisture is how $500 in flood cut work becomes $5,000 in [mold remediation](/blog/mold-damage-repairs-a-homeowners-guide/).
 
 ### Step 7: Rebuild
 
@@ -117,7 +117,7 @@ Once moisture readings confirm dry framing:
 4. Tape the horizontal seam with paper tape bedded in joint compound.
 5. Apply three thin coats, feathering each wider than the last.
 6. Sand smooth between coats.
-7. Prime with PVA primer — or shellac-based (Zinsser BIN) if [water stains](/blog/water-stains-on-drywall-honest-advice-for-your-home/) remain on the upper section.
+7. Prime with PVA primer — or shellac-based (Zinsser BIN) if water stains remain on the upper section.
 8. Paint. Reinstall baseboards.
 
 For taping and finishing technique, the [ceiling repair guide](/blog/drywall-ceiling-repair-cost-breakdown-real-numbers/) covers the same 3-coat process in detail.

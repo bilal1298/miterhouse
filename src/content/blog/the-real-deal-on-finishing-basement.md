@@ -1,5 +1,5 @@
 ---
-title: "The Real Deal on Finishing Basement"
+title: "Finishing a Basement: Test for Moisture and Radon First"
 description: "Finishing a basement costs $25–$50/sq ft DIY versus $100–$200 for an addition. But moisture and radon testing must come before a single stud goes up."
 author: daniel-ware
 category: basement-attic
@@ -22,7 +22,7 @@ draft: false
 
 Finishing a basement is the single most cost-effective way to add livable square footage to your home. You already own the footprint, the walls, and the roof above it. Converting that raw concrete box into usable space costs $25 to $50 per square foot -- compared to $100 to $200 per square foot for a room addition. But the project has specific challenges that above-grade construction does not, and ignoring them leads to expensive failures.
 
-Here is what actually matters when finishing a basement, from someone who has been through the process multiple times.
+Here is what actually matters when finishing a basement.
 
 ## Start With the Foundation, Not the Floor Plan
 
@@ -40,7 +40,7 @@ Run these tests before spending a dollar on finishing:
 
 **Visual evidence:** White mineral deposits on the concrete (efflorescence), damp spots that appear after rain, and musty smells all indicate moisture.
 
-**During heavy rain:** Go down and inspect the walls and floor during and after a heavy rain. Water intrusion under hydrostatic pressure is different from vapor diffusion, and the solution is different too.
+**During heavy rain:** Go down and inspect the walls and floor during and after a heavy rain. Water intrusion under hydrostatic pressure is different from vapor diffusion, and the solution — [exterior or interior waterproofing](/blog/water-proofing-services-a-diyers-honest-take/) — is different too.
 
 ### Radon
 
@@ -97,9 +97,9 @@ Basement finishing has a strict order of operations. Deviate from it and you wil
 
 ### Ceiling Choice
 
-This seems minor but it affects everything. A drywall ceiling looks polished but means cutting into finished surfaces anytime you need to access plumbing, electrical, or HVAC above. A drop ceiling provides unlimited access but gives up 3 to 4 inches of headroom.
+This seems minor but it affects everything. A drywall ceiling looks polished but means cutting into finished surfaces anytime you need to access plumbing, electrical, or HVAC above. A [drop ceiling](/blog/ceiling-grid-installation-cost-what-to-expect-in-2026/) provides unlimited access but gives up 3 to 4 inches of headroom.
 
-My recommendation: drywall ceiling in living areas with strategic access panels, drop ceiling in utility and storage areas. If your ceiling height is under 8 feet, seriously consider a painted exposed ceiling -- it preserves every inch of height and costs almost nothing.
+The smart split: drywall ceiling in living areas with strategic access panels, drop ceiling in utility and storage areas. If your ceiling height is under 8 feet, seriously consider a painted exposed ceiling -- it preserves every inch of height and costs almost nothing.
 
 ### Flooring
 
@@ -122,7 +122,7 @@ If you plan to use the basement for a home theater, music room, or guest bedroom
 
 The most common basement finishing failures follow predictable patterns:
 
-**Finishing over moisture.** By far the most common and most expensive mistake. Mold develops behind finished walls and is not discovered until it has caused health problems or extensive damage. Always solve moisture first.
+**Finishing over moisture.** By far the most common and most expensive mistake. [Mold develops behind finished walls](/blog/mold-damage-repairs-a-homeowners-guide/) and is not discovered until it has caused health problems or extensive damage. Always solve moisture first.
 
 **Skipping permits.** Unpermitted work is a ticking time bomb at resale. It also means no inspections caught the electrical fire hazard, the plumbing code violation, or the structural concern.
 
@@ -132,6 +132,6 @@ The most common basement finishing failures follow predictable patterns:
 
 **Insufficient electrical capacity.** Adding 1,000 square feet of finished space with lighting, outlets, and possibly a bathroom and kitchen requires substantial electrical capacity. If your panel is already near full, budget $1,500 to $3,000 for a panel upgrade.
 
-For more specific cost data, see our [basement finishing pricing guide](/blog/cost-to-finish-a-basement/) and [price breakdown](/blog/cost-to-finish-a-basement/). If you are hiring the work out, our [contractor guide](/blog/hiring-a-basement-finishing-contractor-red-flags-and-tips/) covers the vetting process. For the overall cost analysis, check our [cost to finish a basement](/blog/cost-to-finish-a-basement/) guide, and ensure compliance with the [IRC building code](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) throughout.
+For more specific cost data, see our [basement finishing pricing guide](/blog/cost-to-finish-a-basement/) and price breakdown. If you are hiring the work out, our [contractor guide](/blog/hiring-a-basement-finishing-contractor-red-flags-and-tips/) covers the vetting process. For the overall cost analysis, check our cost to finish a basement guide, and ensure compliance with the [IRC building code](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) throughout.
 
 Finishing a basement is genuinely one of the best home improvement investments. But it requires doing things in the right order, addressing moisture before aesthetics, and not cutting corners on the invisible work behind the walls. Get those things right, and you will have a space your family uses every day for decades.

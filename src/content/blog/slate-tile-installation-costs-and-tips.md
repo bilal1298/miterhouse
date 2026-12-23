@@ -1,5 +1,5 @@
 ---
-title: "Slate Tile Installation: Costs and Tips"
+title: "Slate Tile Installation: $10–$30/SF and Harder Than Ceramic"
 description: "Slate tile costs $10–$30 per square foot installed. Its thickness variation gives it character but makes installation harder than ceramic — here's what that means."
 author: daniel-ware
 category: flooring-tile
@@ -59,7 +59,7 @@ Slate comes from quarries around the world, and quality varies significantly by 
 
 **Indian slate** is the most affordable ($3 to $6 per square foot). Quality ranges from excellent to unreliable. Some Indian slate delaminates over time, with layers peeling off the surface. Buy from a reputable supplier and inspect a sample for signs of flaking before committing to a batch.
 
-**Brazilian slate** ($5 to $10 per square foot) is generally denser and more consistent. Common colors include gray-green, black, and rust multicolor. It holds up well in high-traffic areas.
+**Brazilian slate** ($5 to $10 per square foot) is denser and more consistent. Common colors include gray-green, black, and rust multicolor. It holds up well in high-traffic areas.
 
 **Vermont and Pennsylvania slate** ($8 to $15 per square foot) is domestic, dense, and extremely durable. These slates have been used on American roofs and floors for over 200 years. The premium reflects quality control and lower shipping variability, not just brand value.
 
@@ -73,7 +73,7 @@ Slate is heavier than ceramic tile. A 12x12-inch slate tile weighs 3 to 5 pounds
 
 **Over plywood:** Minimum 3/4-inch plywood subfloor with 1/2-inch cement backer board. Joists should be spaced at 16 inches on center maximum. If your joists are 24 inches on center, add a layer of 1/2-inch plywood to stiffen the assembly before adding backer board.
 
-**Over concrete:** Ideal substrate. Clean, dry, and flat within 1/8 inch over 10 feet. Apply a crack isolation membrane if any cracks are present. Slate installed over a cracked slab will eventually crack in the same pattern.
+**Over concrete:** Ideal substrate. Clean, dry, and flat within 1/8 inch over 10 feet. Apply a crack isolation membrane if any cracks are present. Slate installed over a [cracked slab](/blog/replace-concrete-slab-cost-breakdown-real-numbers/) will eventually crack in the same pattern.
 
 **Deflection is the enemy.** The [Tile Council of North America](https://www.tcnatile.com/) specifies a maximum deflection of L/360 for stone tile installations (the subfloor should not flex more than 1 inch over a 30-foot span under load). If you are unsure about your floor's stiffness, have an installer or engineer evaluate it before you start.
 
@@ -81,7 +81,7 @@ Slate is heavier than ceramic tile. A 12x12-inch slate tile weighs 3 to 5 pounds
 
 ### Layout Planning
 
-Dry-lay your slate tiles before mixing anything. With natural cleft slate, you are essentially solving a puzzle. Arrange tiles to balance color variation across the room and position tiles with the most consistent thickness along visible edges and transition points.
+Dry-lay your slate tiles before mixing anything. With natural cleft slate, you are solving a puzzle. Arrange tiles to balance color variation across the room and position tiles with the most consistent thickness along visible edges and transition points.
 
 Number or photograph your layout so you can recreate it after picking up the tiles to spread thinset.
 
@@ -95,7 +95,7 @@ Press each tile into position and adjust by adding or reducing thinset on the ba
 
 ### Grouting
 
-Use sanded grout for slate. The joint widths are typically 3/16 inch to 1/4 inch to accommodate the natural variation in tile edges. Unsanded grout cracks in wider joints.
+Use sanded grout for slate. The joint widths are usually 3/16 inch to 1/4 inch to accommodate the natural variation in tile edges. Unsanded grout cracks in wider joints.
 
 The tricky part with clefted slate is cleaning grout off the textured surface. Grout gets trapped in the natural crevices. Two approaches help:
 
@@ -138,11 +138,11 @@ Slate installation is at the upper end of DIY difficulty for tile projects. The 
 - The floor needs structural evaluation or subfloor work
 - You want a polished or honed finish applied on-site
 
-A professional installer who specializes in natural stone typically charges more per square foot than a general tile installer. The premium is worth it. The skills are not identical.
+A professional installer who specializes in natural stone usually charges more per square foot than a general tile installer. The premium is worth it. The skills are not identical.
 
 ## Long-Term Maintenance
 
-Slate floors last essentially forever with proper care. The stone itself will outlast the house. What fails is the grout, the seal, and the subfloor support.
+Slate floors last practically forever with proper care. The stone itself will outlast the house. What fails is the grout, the seal, and the subfloor support.
 
 - Sweep or vacuum weekly (avoid beater-bar vacuum heads on clefted slate)
 - Damp-mop with a pH-neutral stone cleaner
@@ -152,4 +152,4 @@ Slate floors last essentially forever with proper care. The stone itself will ou
 
 A well-installed, well-maintained slate floor adds genuine value to a home and becomes more attractive as it ages. It is one of the few flooring choices where "character" actually improves over time rather than being a euphemism for wear.
 
-For another perspective on slate tile installation considerations, see our companion guide on slate tile installation essentials.
+For another perspective on slate tile installation considerations, see our companion guide on [tile installation costs](/blog/flooring-tiles-installation-cost-breakdown-real-numbers/).

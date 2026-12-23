@@ -1,6 +1,6 @@
 ---
-title: "Interior Services Installation Guide: DIY or Hire Out?"
-description: "Cut through the noise on interior installation services. Real reviews and recommendations from hundreds of hours of project work."
+title: "Interior Renovation Jobs Ranked: DIY, Borderline, or Hire"
+description: "Some interior jobs you should do yourself, some are borderline, and some cost more in mistakes than a pro's fee. A project-by-project breakdown with costs."
 author: daniel-ware
 category: tools-materials
 tags:
@@ -27,7 +27,7 @@ Before each project, run through three questions:
 
 1. **Does it require a permit or inspection?** If yes, check whether your jurisdiction allows homeowner permits or requires a licensed contractor. Most electrical and plumbing work falls here.
 2. **What does a mistake cost?** A crooked shelf costs you an hour and two new holes. A botched tile shower costs $3,000–$8,000 to tear out and redo.
-3. **Do I have (or can I rent) the right tools?** Skill can compensate for experience on many tasks. Lack of proper tools cannot.
+3. **Do you have (or can you rent) the right tools?** Skill can compensate for experience on many tasks. Lack of proper tools cannot.
 
 ## Project-by-Project Breakdown
 
@@ -67,7 +67,7 @@ Tile is where DIY gets risky. A bathroom floor done wrong means water damage beh
 **Difficulty:** Hanging 4/10, finishing 7/10
 **Savings over hiring:** 30–50%
 
-Hanging drywall is straightforward — measure, cut, screw to studs. A drywall lift ($40/day rental) makes ceiling sheets manageable solo.
+Hanging drywall is simple — measure, cut, screw to studs. A drywall lift ($40/day rental) makes ceiling sheets manageable solo.
 
 Finishing (taping, mudding, sanding) is where skill separates professionals from homeowners. A bad mud job shows through every paint job for the life of the house. Level 4 or 5 finish requires three coats of mud, progressive sanding, and good lighting to spot imperfections.
 
@@ -138,7 +138,7 @@ For related electrical work, see our [240V breaker installation guide](/blog/ins
 
 **DIY-safe:**
 - Replacing faucets and toilets
-- Swapping shut-off valves
+- [Swapping shut-off valves](/blog/how-to-install-water-shut-off-valve-for-toilet-the-right-way/)
 - Replacing a garbage disposal
 - Installing a new showerhead
 - Clearing drain clogs
@@ -173,7 +173,7 @@ If you're renovating an entire room or floor, order matters:
 3. **Insulation** — if walls were opened
 4. **Drywall** — hang and finish
 5. **Prime walls and ceiling** — before trim goes up
-6. **Install trim and molding** — baseboards go on after drywall, before flooring in most cases (or after, if you prefer)
+6. **Install trim and molding** — baseboards go on after drywall, usually before flooring (or after, if you prefer)
 7. **Paint** — walls, ceiling, and trim
 8. **Flooring** — last to go down to protect from construction damage
 9. **Fixtures** — outlets, switches, lights, plumbing fixtures

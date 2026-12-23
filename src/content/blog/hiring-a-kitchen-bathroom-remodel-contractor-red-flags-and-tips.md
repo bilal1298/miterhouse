@@ -1,5 +1,5 @@
 ---
-title: "Hiring a Kitchen Bathroom Remodel Contractor: Red Flags and Tips"
+title: "Kitchen and Bath Contractors: Who to Trust, Who to Skip"
 description: "Hiring a kitchen or bath remodel contractor? The red flags that predict problems before work starts — and the green flags that tell you who's worth trusting."
 author: daniel-ware
 category: kitchen-bath-remodeling
@@ -21,7 +21,7 @@ faq:
 draft: false
 ---
 
-The contractor you hire for a kitchen and bathroom remodel will have more impact on the outcome than any material selection, design choice, or budget decision you make. A skilled, honest contractor with a $20,000 budget will deliver a better result than a mediocre one with $30,000. A bad contractor will cost you more than the price difference — in rework, delays, stress, and potentially legal fees.
+The contractor you hire for a [kitchen and bathroom remodel](/blog/the-real-deal-on-remodel-kitchen-and-bath/) will have more impact on the outcome than any material selection, design choice, or budget decision you make. A skilled, honest contractor with a $20,000 budget will deliver a better result than a mediocre one with $30,000. A bad contractor will cost you more than the price difference — in rework, delays, stress, and potentially legal fees.
 
 Here are the specific red flags that predict problems, the green flags that indicate reliability, and the practical steps that protect you from the start.
 
@@ -137,11 +137,11 @@ Stay engaged without micromanaging. Here are the things worth checking:
 
 ## Common Contract Disputes and How to Avoid Them
 
-**Scope creep.** The kitchen demo reveals rotted subfloor under the sink. Is that included in the original scope? Define in the contract how "unforeseen conditions" are handled — typically as a documented change order with the homeowner's approval before proceeding.
+**Scope creep.** The kitchen demo reveals [rotted subfloor under the sink](/blog/the-real-deal-on-water-damaged-cabinets/). Is that included in the original scope? Define in the contract how "unforeseen conditions" are handled — usually as a documented change order with the homeowner's approval before proceeding.
 
 **Material substitutions.** The specified tile is on 8-week backorder. The contractor suggests a "similar" alternative. The contract should require written approval for any substitution and a price adjustment if the alternative is less expensive.
 
-**Timeline overruns.** Half of all kitchen and bath remodels run 1-3 weeks over the original estimate. Build this expectation into your planning, and make sure the contract addresses what happens when the timeline slips.
+**Timeline overruns.** Half of all kitchen and bath remodels run 1-3 weeks over the original estimate. Build this expectation into your [planning](/blog/bathroom-remodel-timeline/), and make sure the contract addresses what happens when the timeline slips.
 
 For insights on the financial side of kitchen and bathroom renovations, see our guide on [bathroom remodel costs](/blog/small-bathroom-remodel-cost/) — understanding what things should cost helps you evaluate whether a contractor's quote is reasonable.
 
@@ -150,7 +150,7 @@ For insights on the financial side of kitchen and bathroom renovations, see our 
 Your relationship with the contractor does not end at the final payment:
 
 - **Test everything thoroughly** during the walkthrough. Open every drawer, run every faucet, test every outlet, cycle every appliance.
-- **Create a punch list** in writing. Both parties sign it with a completion deadline (typically 2 weeks).
+- **Create a punch list** in writing. Both parties sign it with a completion deadline (usually 2 weeks).
 - **Collect all documentation:** permits, inspection reports, lien waivers, warranty information, paint colors and material specifications, appliance manuals.
 - **Leave an honest review.** Good contractors depend on referrals. If they earned it, a detailed positive review helps them and helps the next homeowner.
 

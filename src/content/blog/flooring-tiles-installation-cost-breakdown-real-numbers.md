@@ -42,7 +42,7 @@ Best for: kitchens, entryways, high-traffic areas, anywhere durability matters.
 
 ### Natural Stone Tile: $5 to $25 per Square Foot
 
-Marble, slate, travertine, and granite. Each has its own maintenance needs and installation quirks. Natural stone needs sealing, handles moisture differently by species, and weighs significantly more than manufactured tile. See our [slate tile installation guide](/blog/slate-tile-installation-costs-and-tips/) for a deep dive on one of the most popular natural stone options.
+Marble, slate, travertine, and granite. Each has its own maintenance needs and installation quirks. Natural stone needs sealing, handles moisture differently by species, and weighs significantly more than manufactured tile. See the [slate tile installation guide](/blog/slate-tile-installation-costs-and-tips/) for a deep dive on one of the most popular natural stone options.
 
 Best for: living rooms, foyers, homeowners who want a one-of-a-kind look.
 
@@ -62,7 +62,7 @@ Professional tile installation labor runs $4 to $12 per square foot, but that ra
 
 **Room complexity** drives the number of cuts. A rectangular room with one doorway needs far fewer cuts than an L-shaped kitchen with an island, peninsula, and three doorways. Every cut takes time, and difficult cuts around toilet flanges, floor vents, and curved surfaces take more time.
 
-**Demolition and haul-away** of existing flooring adds $1 to $5 per square foot. Our [tile flooring removal cost guide](/blog/tile-flooring-removal-cost-breakdown-real-numbers/) covers this step separately.
+**Demolition and haul-away** of existing flooring adds $1 to $5 per square foot. The [tile flooring removal cost guide](/blog/tile-flooring-removal-cost-breakdown-real-numbers/) covers this step separately.
 
 ## The Full Cost Table
 
@@ -99,7 +99,7 @@ Tile installation usually means removing baseboard. Reinstalling it after the ti
 
 ### Bathrooms
 
-Bathrooms require waterproofing around wet zones. In a shower floor or directly adjacent to a tub, a waterproof membrane beneath the tile is not optional. Factor $200 to $500 for waterproofing materials in a typical bathroom. Tile layouts in bathrooms also need a slight slope toward the drain (1/4 inch per foot), which requires a mud bed or pre-sloped shower pan. Our [bathroom tile installation cost guide](/blog/bathroom-tile-installation-cost/) breaks down these specifics further.
+Bathrooms require waterproofing around wet zones. In a shower floor or directly adjacent to a tub, a waterproof membrane beneath the tile is not optional. Factor $200 to $500 for waterproofing materials in a typical bathroom. Tile layouts in bathrooms also need a slight slope toward the drain (1/4 inch per foot), which requires a mud bed or pre-sloped shower pan. The [bathroom tile installation cost guide](/blog/bathroom-tile-installation-cost/) breaks down these specifics further.
 
 ### Kitchens
 
@@ -109,7 +109,7 @@ Kitchen tile endures dropped pots, standing water from spills, and heavy foot tr
 
 These areas need slip-resistant tile. Look for a dynamic coefficient of friction (DCOF) rating of 0.42 or higher. Textured surfaces, matte finishes, and smaller format tiles with more grout lines all improve wet traction.
 
-For a cost comparison with ceramic-specific options in these rooms, our [ceramic flooring installation guide](/blog/ceramic-flooring-installation-cost-what-to-expect-in-2026/) covers the details.
+For a cost comparison with ceramic-specific options in these rooms, the [ceramic flooring installation guide](/blog/ceramic-flooring-installation-cost-what-to-expect-in-2026/) covers the details.
 
 ## DIY Savings Potential
 

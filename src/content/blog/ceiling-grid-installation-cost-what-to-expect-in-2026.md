@@ -117,7 +117,7 @@ Plan one light source per 50 to 80 square feet. A 400-square-foot space needs 5 
 
 ## DIY: Genuinely Accessible
 
-Suspended ceiling installation is one of the more DIY-friendly home projects. The components snap together, mistakes are correctable without wasting material, and there are no wet trades or drying times.
+Suspended ceiling installation is one of the more DIY-friendly home projects, and it fits neatly into a [simple DIY basement finish](/blog/simple-basement-finishing-a-diyers-honest-take/). The components snap together, mistakes are correctable without wasting material, and there are no wet trades or drying times.
 
 **DIY saves $1.50–$3.50 per square foot** in labor — $600 to $1,400 on a 400-square-foot room. Budget a full weekend for a room that size, plus an evening for layout planning.
 
@@ -138,9 +138,9 @@ Suspended ceiling installation is one of the more DIY-friendly home projects. Th
 
 **Tiles that won't sit flat** — the grid isn't level, or cross tees aren't fully seated in their slots. Check level frequently as you build out.
 
-**Moisture damage** — standard mineral fiber tiles absorb moisture and stain or sag. If your basement runs a dehumidifier, you already know humidity is an issue. Use vinyl-faced tiles.
+**Moisture damage** — standard mineral fiber tiles absorb moisture and [stain or sag](/blog/water-damage-ceiling-tiles-honest-advice-for-your-home/). If your basement runs a dehumidifier, you already know humidity is an issue. Use vinyl-faced tiles.
 
-**Noise bleeding through** — a suspended ceiling alone provides minimal sound insulation. For a home theater or music room, add acoustic insulation batts above the tiles ($0.50–$1.50/sq ft) for real sound dampening.
+**Noise bleeding through** — a suspended ceiling alone provides minimal sound insulation. For a home theater or music room, add [acoustic insulation batts](/blog/insulation-installation-cost-what-to-expect-in-2026/) above the tiles ($0.50–$1.50/sq ft) for real sound dampening.
 
 ## Hire a Pro or DIY?
 

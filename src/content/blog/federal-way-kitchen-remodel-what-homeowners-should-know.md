@@ -20,7 +20,7 @@ faq:
 draft: false
 ---
 
-A kitchen remodel in Federal Way, Washington costs $25,000–$75,000 for a mid-range renovation, with the final number depending on whether you're refreshing surfaces or gutting the layout. The Seattle-Tacoma metro area runs about 10–15% higher than national averages for both labor and permits, and Federal Way sits right in that pricing zone.
+A kitchen remodel in Federal Way, Washington costs $25,000–$75,000 for a mid-range renovation, with the final number depending on one choice: refreshing surfaces or gutting the layout. The Seattle-Tacoma metro area runs about 10–15% higher than national averages for both labor and permits, and Federal Way sits right in that pricing zone.
 
 Here's how the project unfolds from first budget to final punch list, with the Federal Way-specific details that national guides miss.
 
@@ -32,7 +32,7 @@ Permit costs for a kitchen remodel in Federal Way run $300–$1,200 depending on
 
 The labor market here is competitive. Good contractors are booked 4–8 weeks out during spring and summer. Schedule your remodel for late fall or winter and you'll find better availability — and occasionally better pricing from crews looking to fill their schedule.
 
-If you're working with an older home in the Mirror Lake, Twin Lakes, or Camelot neighborhoods — many built in the 1970s through 1990s — expect specific challenges like dated electrical panels, galvanized plumbing, and cabinet layouts designed for a different era of cooking.
+If you're working with an older home in the Mirror Lake, Twin Lakes, or Camelot neighborhoods — [many built in the 1970s through 1990s](/blog/80s-kitchen-remodel-honest-advice-for-your-home/) — expect specific challenges like dated electrical panels, galvanized plumbing, and cabinet layouts designed for a different era of cooking.
 
 ## Step One: Set a Realistic Budget
 
@@ -60,8 +60,8 @@ Countertops eat 10–15% of your total kitchen remodel budget. For Federal Way h
 
 - **Laminate ($10–$40/sq ft installed):** Don't dismiss this option. Modern laminate looks dramatically better than what your parents had, and it's genuinely practical for a budget remodel.
 - **Butcher block ($40–$70/sq ft installed):** Warm, natural look. Requires maintenance but fits the Pacific Northwest aesthetic well.
-- **Quartz ($50–$120/sq ft installed):** The most popular mid-range choice. Zero maintenance, consistent appearance, and very durable. See our [detailed quartz countertop pricing breakdown](/blog/quartz-countertop-installation-pricing-guide-for-homeowners/) for specifics.
-- **Granite ($50–$150/sq ft installed):** Still a solid choice. Natural variation means every slab is unique.
+- **Quartz ($50–$120/sq ft installed):** The most popular mid-range choice. Zero maintenance, consistent appearance, and very durable. See the detailed quartz countertop pricing breakdown for specifics.
+- **Granite ($50–$150/sq ft installed):** Still a solid choice. Natural variation means every slab is unique — and here's what [replacing a granite countertop](/blog/replace-granite-countertop-cost-what-to-expect-in-2026/) costs.
 
 The [countertop installation process](/blog/countertop-pricing-guide-for-homeowners/) is one area where professional installation is almost always worth the cost — a botched template or cut on an expensive slab is not recoverable.
 

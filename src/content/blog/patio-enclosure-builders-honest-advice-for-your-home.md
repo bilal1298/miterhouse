@@ -1,5 +1,5 @@
 ---
-title: "Patio Enclosure Builders: Honest Advice for Your Home"
+title: "Patio Enclosure Builders: Screen Room vs. Sunroom Pricing"
 description: "Patio enclosure builders charge $8,000–$50,000+ depending on whether you want a screen room or a four-season sunroom. Here's how to tell them apart and hire right."
 author: daniel-ware
 category: outdoor-landscaping
@@ -32,10 +32,10 @@ An aluminum-framed structure with screen panels, built on an existing patio slab
 
 - **Cost:** $5,000 to $15,000 installed
 - **Timeline:** 2 to 5 days
-- **Permit:** Usually required but straightforward
+- **Permit:** Usually required but simple
 - **Best for:** Bug-free outdoor living, three-season use in mild climates
 
-Screen rooms are the simplest enclosure option. Pre-engineered aluminum framing systems (from companies like Screen Tight, Screeneze, or EZE-Breeze) bolt together on-site with minimal structural modification. The roof is typically aluminum panels or a polycarbonate sheet that ties into the existing roofline or extends from the house wall.
+Screen rooms are the simplest enclosure option. Pre-engineered aluminum framing systems (from companies like Screen Tight, Screeneze, or EZE-Breeze) bolt together on-site with minimal structural modification. The roof is usually aluminum panels or a polycarbonate sheet that ties into the existing roofline or extends from the house wall.
 
 ### Three-Season Room
 
@@ -50,7 +50,7 @@ Three-season rooms use window panels that slide or tilt to open, giving you the 
 
 ### Four-Season Sunroom (Premium)
 
-A fully insulated, climate-controlled room addition with glass walls, a proper roof, HVAC connection, and electrical service. Functionally, this is a room addition with more glass than typical.
+A fully insulated, climate-controlled room addition with glass walls, a proper roof, HVAC connection, and electrical service. Functionally, this is a [room addition](/blog/home-additions-and-renovations-what-homeowners-should-know/) with more glass than typical.
 
 - **Cost:** $25,000 to $80,000+ installed
 - **Timeline:** 4 to 12 weeks
@@ -92,7 +92,7 @@ General contractors offer more design freedom and use standard building material
 
 ## Cost Factors That Move the Number
 
-**Existing slab condition.** If your patio slab is level, structurally sound, and properly sized, you save $3,000 to $8,000 in foundation work. If it is cracked, settling, or too small, you may need a new slab or slab extension.
+**Existing slab condition.** If your patio slab is level, structurally sound, and properly sized, you save $3,000 to $8,000 in foundation work. If it is cracked, settling, or too small, you may need a [new slab](/blog/replace-concrete-slab-cost-breakdown-real-numbers/) or slab extension.
 
 **Roof integration.** Tying the enclosure roof into the existing roofline is cleaner and more weather-resistant than a standalone roof, but it costs more ($2,000 to $5,000 more) because it involves modifying the existing roof structure.
 
@@ -119,7 +119,7 @@ Some HOAs require architectural review committee approval in addition to municip
 
 ## DIY Feasibility
 
-**Screen room kit:** Feasible for a handy homeowner. Kits from companies like Screen Tight cost $2,000 to $6,000 for materials, and installation is essentially aluminum framing assembly. You save $3,000 to $8,000 in labor. The work involves measuring, cutting aluminum, assembling the frame, attaching screen, and basic roofing.
+**Screen room kit:** Feasible for a handy homeowner. Kits from companies like Screen Tight cost $2,000 to $6,000 for materials, and installation is mostly aluminum framing assembly. You save $3,000 to $8,000 in labor. The work involves measuring, cutting aluminum, assembling the frame, attaching screen, and basic roofing.
 
 **Three-season room kit:** Borderline DIY. The framing is similar to a screen room, but the window panels are heavier, the roof must be more substantial, and the tie-in to the existing house requires weatherproofing skill. A competent DIYer with construction experience can handle this, but a first-timer should not attempt it.
 
@@ -133,7 +133,7 @@ Before committing to a builder, think through how the enclosure interacts with y
 
 **Sight lines.** Will the enclosure block views from interior rooms? A glass or screen enclosure is transparent, but the framing members are not. Walk through the interior rooms with the proposed enclosure dimensions taped on the patio to visualize the impact.
 
-**Drainage.** Enclosing a patio changes drainage patterns. Roof runoff needs gutters and downspouts directing water away from the foundation. If the existing patio slopes toward the house (it should not, but it happens), correct this before enclosing.
+**Drainage.** Enclosing a patio changes drainage patterns. Roof runoff needs [gutters and downspouts](/blog/installing-professional-gutter-what-to-know-first/) directing water away from the foundation. If the existing patio slopes toward the house (it should not, but it happens), correct this before enclosing.
 
 **Furniture and function.** Plan the room's purpose before finalizing the size. A seating area for four people needs roughly 10x12 feet. A dining area for six needs 12x14 feet. A multi-use space with seating and dining needs 14x18 feet or larger.
 

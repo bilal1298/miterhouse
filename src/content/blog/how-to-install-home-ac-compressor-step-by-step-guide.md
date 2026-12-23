@@ -1,6 +1,6 @@
 ---
-title: "How to Install Home Ac Compressor: Step-by-Step Guide"
-description: "AC compressor replacement costs $1,800–$4,500 and requires EPA 608 certification. What the job involves, when repair beats replacement, and vet contractor tips."
+title: "Replacing a Home AC Compressor: Why This One Isn't DIY"
+description: "AC compressor replacement costs $1,800–$4,500 and needs EPA 608 certification. What the job involves, when repair beats replacement, and how to vet a contractor."
 author: daniel-ware
 category: tools-materials
 tags:
@@ -25,7 +25,7 @@ Here's what actually happens during an AC compressor replacement, what it costs,
 
 ## When a Compressor Needs Replacing
 
-Not every AC failure means the compressor is dead. Before signing off on a $2,000+ repair, rule out the cheaper possibilities.
+Not every AC failure means the compressor is dead. Before signing off on a $2,000+ repair, [rule out the cheaper possibilities](/blog/heat-pump-air-conditioner-repairs-a-homeowners-guide/).
 
 ### Symptoms That Point to Compressor Failure
 
@@ -75,7 +75,7 @@ A vacuum pump pulls the system down to 500 microns or below, removing all moistu
 
 ### Step 6: Testing
 
-The tech runs the system, checks superheat and subcooling readings, verifies amperage draw matches the new compressor's nameplate, and confirms the temperature split across the evaporator coil (typically 15–22°F difference between return and supply air).
+The tech runs the system, checks superheat and subcooling readings, verifies amperage draw matches the new compressor's nameplate, and confirms the temperature split across the evaporator coil (usually 15–22°F difference between return and supply air).
 
 ## Cost Breakdown
 
@@ -95,13 +95,13 @@ The wide range comes down to compressor size (tonnage), brand, and regional labo
 
 ## Repair vs. Replace: The Real Math
 
-The general rule: if the compressor replacement costs more than 50% of a new condensing unit, and your system is over 10 years old, replace the whole outdoor unit.
+The general rule: if the compressor replacement costs more than 50% of a new condensing unit, and your system is over 10 years old, [replace the whole outdoor unit](/blog/ac-condenser-installation-cost-breakdown-real-numbers/).
 
 Here's why:
 
 - A new compressor in a 12-year-old system still has a 12-year-old condenser coil, fan motor, and electrical components
 - Refrigerant compatibility matters — older R-22 systems can't take new compressors designed for R-410A without a full retrofit
-- Warranty on a compressor-only swap is typically 1 year labor, 5 years part. A new unit gets 5–10 year comprehensive coverage
+- Warranty on a compressor-only swap is usually 1 year labor, 5 years part. A new unit gets 5–10 year full-unit coverage
 - Efficiency gains from a new unit (14–18 SEER2 vs. older 10–13 SEER) can save $200–$500 annually on cooling costs
 
 If your system is under 8 years old and still under manufacturer warranty, a compressor replacement makes clear financial sense. Check your warranty paperwork — many compressor warranties are 5–10 years from install date.
@@ -113,7 +113,7 @@ The compressor swap itself: no. You need EPA 608 certification to handle refrige
 What you can DIY to support the process:
 
 - **Clean the condenser coils** seasonally to prevent compressor stress — garden hose and coil cleaner ($8), 20 minutes
-- **Replace the capacitor** if it tests bad ($15–$40 part, basic multimeter skills) — see our guide on [installing a 240V breaker](/blog/installing-240v-breaker-what-to-know-first/) for working safely with electrical
+- **Replace the capacitor** if it tests bad ($15–$40 part, basic multimeter skills) — see the guide on [installing a 240V breaker](/blog/installing-240v-breaker-what-to-know-first/) for working safely with electrical
 - **Change the air filter monthly** — restricted airflow is the #1 cause of premature compressor failure
 - **Check the disconnect box** for burned or pitted contacts
 - **Keep 2 feet of clearance** around the outdoor unit — vegetation and debris restrict airflow
@@ -148,7 +148,7 @@ A new compressor should last 10–15 years with proper maintenance:
 4. **Keep the area around the outdoor unit clear** of leaves, mulch, and pet waste
 5. **Listen for changes** — new sounds from the outdoor unit after a quiet period mean something shifted
 
-For related projects, our [smart home system installation guide](/blog/smart-home-system-installation-guide-diy-or-hire-out/) covers integrating a smart thermostat that can protect your new compressor by preventing short-cycling and monitoring system performance remotely.
+For related projects, the [smart home system installation guide](/blog/smart-home-system-installation-guide-diy-or-hire-out/) covers integrating a smart thermostat that can protect your new compressor by preventing short-cycling and monitoring system performance remotely.
 
 ## Bottom Line
 

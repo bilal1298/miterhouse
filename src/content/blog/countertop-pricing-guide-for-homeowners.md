@@ -126,7 +126,7 @@ For a 40-linear-foot perimeter, upgrading from eased to ogee adds $600–$1,200.
 
 ## Bathroom Vanity Countertops
 
-Smaller surfaces (3–8 sq ft) but higher cost per square foot because fabrication and installation minimums apply regardless of size.
+Smaller surfaces (3–8 sq ft) but [higher cost per square foot](/blog/bathroom-vanity-countertop-installation-costs-and-tips/) because fabrication and installation minimums apply regardless of size.
 
 | Vanity Size | Pre-Fab (cultured marble) | Custom Granite/Quartz |
 |---|---|---|

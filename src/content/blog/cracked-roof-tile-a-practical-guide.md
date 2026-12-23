@@ -21,7 +21,7 @@ faq:
 draft: false
 ---
 
-Replacing a single cracked roof tile costs $20–$75 in materials and a roofer's time. The repair itself is minor. What's not minor is what happens when you ignore it — water infiltration through even a small crack damages underlayment, decking, insulation, and interior finishes, escalating a $50 fix into a $2,000–$5,000 restoration.
+Replacing a single cracked roof tile costs $20–$75 in materials and a roofer's time. The repair itself is minor. What's not minor is what happens when you ignore it — water infiltration through even a small crack [damages underlayment, decking, insulation](/blog/water-damage-in-attic-a-diyers-honest-take/), and interior finishes, escalating a $50 fix into a $2,000–$5,000 restoration.
 
 Here's every type of crack, what each one means, and when you can fix it yourself versus when you need a pro.
 
@@ -91,14 +91,14 @@ Most roofers charge a $150–$300 minimum regardless of job size. Bundling multi
 
 ## Prevention
 
-**Limit roof traffic.** Anyone who needs roof access should step on the lower third of the tile where it's supported by the tile beneath, wearing soft-soled shoes. Better yet: ask whether the work can be done from a ladder or lift without walking on the roof at all.
+**Limit roof traffic.** Anyone who needs [roof access](/blog/roof-tile-inspection-honest-advice-for-your-home/) should step on the lower third of the tile where it's supported by the tile beneath, wearing soft-soled shoes. Better yet: ask whether the work can be done from a ladder or lift without walking on the roof at all.
 
 **Trim overhanging branches.** Keep trees at least 6 feet from the roof edge. Rubbing branches cause abrasion; falling branches cause impact damage.
 
 **Maintain underlayment.** The underlayment is the true waterproofing layer. Even with intact tiles, degraded underlayment lets water reach decking. Budget for underlayment replacement every 20–30 years.
 
-**Keep gutters flowing.** Backed-up water at eaves wicks under tiles, accelerating underlayment degradation.
+**Keep gutters flowing.** [Backed-up water at eaves](/blog/installing-professional-gutter-what-to-know-first/) wicks under tiles, accelerating underlayment degradation.
 
 Homes built before 1978 should be checked for [lead paint](https://www.epa.gov/lead) on exterior surfaces near the work area, and older buildings may contain [asbestos](https://www.epa.gov/asbestos) in some roofing materials. The [IRC](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) provides roofing installation standards.
 
-If a cracked tile has already caused interior water damage, our [hardwood flooring repair guide](/blog/hardwood-flooring-repair-cost-breakdown-real-numbers/) covers what to expect for water-damaged floors, and the [laminate installation guide](/blog/laminate-flooring-installation-cost-breakdown-real-numbers/) breaks down replacement costs when damage is too extensive to repair.
+If a cracked tile has already caused interior water damage, the [hardwood flooring repair guide](/blog/hardwood-flooring-repair-cost-breakdown-real-numbers/) covers what to expect for water-damaged floors, and the [laminate installation guide](/blog/laminate-flooring-installation-cost-breakdown-real-numbers/) breaks down replacement costs when damage is too extensive to repair.

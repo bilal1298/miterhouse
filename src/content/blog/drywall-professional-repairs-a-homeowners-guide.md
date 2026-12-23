@@ -103,7 +103,7 @@ These include materials, labor, and priming. Painting is separate unless bundled
 
 ## Finding the Right Contractor
 
-For anything beyond nail pops and small patches, look for a dedicated drywall finisher — not a general handyman. The difference in invisible results is dramatic.
+For anything beyond nail pops and small patches, look for a [dedicated drywall finisher](/blog/drywall-arlington-repair-guide-what-to-know/) — not a general handyman. The difference in invisible results is dramatic.
 
 If your home was built before 1978, any work that disturbs painted surfaces must follow [EPA Lead RRP rules](https://www.epa.gov/lead). Contractors need EPA Lead-Safe Certification. Ask for the certification number and verify it. This is federal law, and more importantly, lead dust is genuinely hazardous.
 

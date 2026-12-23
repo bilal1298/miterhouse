@@ -1,5 +1,5 @@
 ---
-title: "Water Damage in Attic: A DIYer's Honest Take"
+title: "Attic Water Damage: Catch the $30 Fix Before It's $5,000"
 description: "Attic water damage costs $500 for a minor fix or $10,000+ if mold spreads. Most check once a year — by then a $30 shingle repair has become a $5,000 problem."
 author: daniel-ware
 category: plumbing-electrical
@@ -63,7 +63,7 @@ Several attic water damage repairs are well within DIY capability, provided you 
 
 **Replacing damaged shingles or flashing (exterior):**
 
-A missing or cracked shingle over the leak point is a straightforward repair. A bundle of matching shingles costs $30 to $50, and the job takes about an hour for a small area. Flashing repair around vents or chimneys is slightly more involved but manageable with roofing cement and new flashing material ($20-40 in materials).
+A missing or cracked shingle over the leak point is a simple repair. A bundle of matching shingles costs $30 to $50, and the job takes about an hour for a small area. [Flashing repair](/blog/composite-roof-repair-guide-what-to-know/) around vents or chimneys is slightly more involved but manageable with roofing cement and new flashing material ($20-40 in materials).
 
 **Replacing a plumbing vent boot:**
 
@@ -136,7 +136,7 @@ An annual attic inspection takes 15 minutes and can catch problems before they b
 
 **After any major storm:** A quick visual check of the attic with a flashlight takes five minutes and can catch a new leak before it causes damage.
 
-Keep an eye on your [attic insulation](/blog/water-damage-ceiling-tiles-honest-advice-for-your-home/) condition during these inspections. Compressed, displaced, or water-stained insulation loses effectiveness and should be addressed before energy costs climb and moisture problems compound.
+Keep an eye on your attic insulation condition during these inspections. Compressed, displaced, or water-stained insulation loses effectiveness and should be addressed before energy costs climb and moisture problems compound.
 
 ## Bottom Line
 

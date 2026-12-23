@@ -1,5 +1,5 @@
 ---
-title: "Water Stains on Drywall: Honest Advice for Your Home"
+title: "Water Stains on Drywall Need Shellac Primer, Not Paint"
 description: "Regular paint won't cover water stains — you need shellac-based primer first. But before you prime, find and fix the leak or the stain will be back within weeks."
 author: daniel-ware
 category: painting-walls
@@ -33,9 +33,9 @@ Not all water stains are created equal, and the shape, location, and color give 
 
 **Streaks running down a wall:** Water is entering from above — possibly a window leak, a failed seal where an upper-floor fixture penetrates the wall, or condensation from pipes inside the wall cavity. The streak pattern follows gravity.
 
-**Widespread discoloration at the base of walls:** Rising moisture from a foundation issue, poor grading outside, or a slab leak. This is the most expensive scenario because the source is structural.
+**Widespread discoloration at the base of walls:** Rising moisture from a foundation issue, [poor grading outside](/blog/preventing-water-damage-a-practical-guide/), or a slab leak. This is the most expensive scenario because the source is structural.
 
-**Dark spots with a musty smell:** Mold is growing behind or on the drywall. This is a different situation entirely. The [EPA's mold guidance](https://www.epa.gov/lead) covers when you can handle cleanup yourself (under 10 square feet) versus when you need a professional.
+**Dark spots with a musty smell:** Mold is growing behind or on the drywall. This is a different situation entirely. The EPA's mold guidance covers when you can handle cleanup yourself (under 10 square feet) versus when you need a professional.
 
 **Bubbling or peeling paint over a discolored area:** Water is trapped behind the paint layer. The drywall underneath may still be saturated even if the surface looks dry.
 
@@ -43,7 +43,7 @@ Not all water stains are created equal, and the shape, location, and color give 
 
 This is the step most people skip, and it is the most important one.
 
-**For ceiling stains:** Go into the attic if you can. Look for daylight, wet insulation, condensation on roof sheathing, or plumbing runs above the stain. Water travels along rafters and joists before dripping, so the entry point may be several feet from where the stain appears.
+**For ceiling stains:** Go into the attic if you can. Look for daylight, [wet insulation](/blog/water-damage-in-attic-a-diyers-honest-take/), condensation on roof sheathing, or plumbing runs above the stain. Water travels along rafters and joists before dripping, so the entry point may be several feet from where the stain appears.
 
 **For wall stains:** Check the room above for any plumbing fixtures. Run water in sinks, tubs, and showers one at a time and watch for changes. Inspect window frames and exterior walls for caulk failures. If you have no second floor, the issue is likely in the wall cavity — a leaking pipe, condensation, or exterior water intrusion.
 
@@ -84,7 +84,7 @@ You need a stain-blocking primer. Your options, ranked by effectiveness:
 2. **Oil-based primer (Zinsser Cover Stain, Kilz Original):** Nearly as effective as shellac. Better for large areas where BIN's fast dry time works against you. Stronger odor, longer dry time (1 to 2 hours).
 3. **Water-based stain-blocking primer (Zinsser 123 Plus, Kilz 2):** Convenient and low-odor, but will not block severe water stains. Fine for very light discoloration.
 
-For water stains, I use shellac-based BIN every time. It costs about $14 per quart, and one quart covers a lot of spot-priming. The reliability is worth the cleanup hassle.
+For water stains, use shellac-based BIN every time. It costs about $14 per quart, and one quart covers a lot of spot-priming. The reliability is worth the cleanup hassle.
 
 ### Application Steps
 
@@ -113,7 +113,7 @@ If the drywall failed the firmness test, here is the replacement process.
 1. Cut out the damaged section. Go past the visible damage by at least 6 inches on each side. Use the moisture meter to confirm you are cutting into dry drywall.
 2. Inspect the framing behind it. Look for mold, rot, or ongoing moisture. This is your one chance to see what is happening inside the wall. If framing is compromised, that needs attention before the new drywall goes up.
 3. Let the cavity dry completely if any moisture remains. A fan blowing into the open cavity speeds this up.
-4. Install the new drywall piece, tape the seams, and apply compound in layers. For detailed patching instructions, see our [drywall repair guide](/blog/drywall-repair-diy-or-call-a-pro/).
+4. Install the new drywall piece, tape the seams, and apply compound in layers. For detailed patching instructions, see the [drywall repair guide](/blog/drywall-repair-diy-or-call-a-pro/).
 5. Prime the entire repaired area (not just the seams) with stain-blocking primer.
 6. Paint to match.
 
@@ -128,7 +128,7 @@ Water stains and mold often go together. The [EPA's renovation guidelines](https
 - You do not have respiratory conditions
 - The mold is on the surface, not deep in the wall cavity
 
-**When to hire a mold remediation pro:**
+**When to hire a [mold remediation pro](/blog/mold-damage-repairs-a-homeowners-guide/):**
 - Mold covers more than 10 square feet
 - It is inside the wall cavity
 - Sewage or contaminated water caused the damage
@@ -145,7 +145,7 @@ Homeowner's insurance often covers sudden water damage (burst pipe, appliance fa
 3. Contact your insurance company before starting repairs if the damage is significant.
 4. Save receipts for all materials and contractor work.
 
-If the damage resulted from a covered event, insurance typically pays for both the source repair and the drywall restoration. If it is from gradual neglect, you are covering the cost yourself.
+If the damage resulted from a covered event, insurance usually pays for both the source repair and the drywall restoration. If it is from gradual neglect, you are covering the cost yourself.
 
 ## Prevention Going Forward
 
@@ -161,6 +161,6 @@ A $25 moisture meter and 30 minutes of inspection twice a year will catch proble
 
 ## What It All Costs
 
-For a straightforward stain that just needs priming and painting over solid drywall, you are looking at $15 to $40 in materials. If [a specialist is needed](/blog/drywall-professional-repairs-a-homeowners-guide/) for drywall replacement, expect $200 to $800 depending on the extent of damage. Add the cost of fixing the water source on top of that — which ranges from $0 (reapplying exterior caulk) to several thousand (replumbing or roof repair).
+For a simple stain that just needs priming and painting over solid drywall, you are looking at $15 to $40 in materials. If a specialist is needed for drywall replacement, expect $200 to $800 depending on the extent of damage. Add the cost of fixing the water source on top of that — which ranges from $0 (reapplying exterior caulk) to several thousand (replumbing or roof repair).
 
 The stain itself is cheap to fix. The lesson every homeowner learns the hard way is that the stain is just the messenger.

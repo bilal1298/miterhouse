@@ -26,7 +26,7 @@ A concrete pier foundation costs $200 to $600 per pier installed, with a standar
 
 ### Deck Piers
 
-The most common residential use. A 300-square-foot deck needs roughly 9 piers.
+The most common residential use. A [300-square-foot deck](/blog/building-a-deck-guide-a-practical-guide/) needs roughly 9 piers.
 
 **Sonotube piers (DIY-friendly):** $30–$80 per pier in materials. Dig the hole, set a cardboard form tube, pour concrete. Depth depends on your frost line — 36–48 inches in most northern states.
 
@@ -78,7 +78,7 @@ Total for a 1,500-square-foot home: $25,000–$55,000.
 | Speed | Moderate | Fast | Slow |
 | DIY feasibility | Deck piers only | Small slabs only | Not recommended |
 
-Piers win on difficult sites — slopes, bad soil, high water tables. On flat, stable ground, a slab or stem wall costs less per square foot and is the simpler build.
+Piers win on difficult sites — slopes, bad soil, high water tables. On flat, stable ground, [a slab or stem wall](/blog/concrete-foundation-installation-guide-diy-or-hire-out/) costs less per square foot and is the simpler build.
 
 ## DIY Sonotube Piers: Step by Step
 
@@ -97,7 +97,7 @@ For deck piers, DIY is entirely reasonable if your frost line is 4 feet or less,
 
 ## Foundation Repair With Piers
 
-One of the most common uses for piers is stabilizing existing foundations that have settled or shifted. Push piers or helical piers are driven alongside or beneath the existing foundation.
+One of the most common uses for piers is [stabilizing existing foundations](/blog/underpinning-foundation-repairs-a-homeowners-guide/) that have settled or shifted. Push piers or helical piers are driven alongside or beneath the existing foundation.
 
 - **Push piers:** $1,000–$2,000 per pier, 8–15 piers per home
 - **Helical piers for repair:** $1,200–$2,500 per pier

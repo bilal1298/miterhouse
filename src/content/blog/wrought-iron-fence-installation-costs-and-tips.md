@@ -1,5 +1,5 @@
 ---
-title: "Wrought Iron Fence Installation: Costs and Tips"
+title: "Wrought Iron Fence: $30–$100 per Foot (It's Mostly Steel)"
 description: "Wrought iron fence costs $30–$100 per linear foot installed. Most residential 'wrought iron' is ornamental steel — here's what that means for price and upkeep."
 author: daniel-ware
 category: outdoor-landscaping
@@ -21,7 +21,7 @@ faq:
 draft: false
 ---
 
-Wrought iron fence installation costs $30 to $100 per linear foot installed, depending on height, design complexity, and whether you are buying true custom fabrication or pre-made ornamental steel panels. A 100-foot perimeter with a single gate typically runs $3,500 to $10,000 for the complete job. That makes wrought iron the most expensive mainstream fencing option — two to three times the cost of wood or chain link — but it also lasts 50 to 100 years with proper maintenance, making the lifetime cost surprisingly competitive.
+Wrought iron fence installation costs $30 to $100 per linear foot installed, depending on height, design complexity, and whether you are buying true custom fabrication or pre-made ornamental steel panels. A 100-foot perimeter with a single gate runs $3,500 to $10,000 for the complete job. That makes wrought iron the most expensive mainstream fencing option — two to three times the cost of [wood](/blog/privacy-fence-installation-costs-and-tips/) or chain link — but it also lasts 50 to 100 years with proper maintenance, making the lifetime cost surprisingly competitive.
 
 The trick with wrought iron is understanding what you are actually buying, because the term covers a wide range of products at very different price points.
 
@@ -59,7 +59,7 @@ Here is what a typical 100-foot ornamental steel fence at 5 feet tall actually c
 
 Professional installation of pre-manufactured panels runs $15 to $35 per linear foot for labor alone. For 100 linear feet, that is $1,500 to $3,500. The labor cost is higher than wood or chain link because:
 
-- Steel posts require larger, deeper holes (typically 10 to 12 inches wide and 30 to 42 inches deep)
+- Steel posts require larger, deeper holes (usually 10 to 12 inches wide and 30 to 42 inches deep)
 - Panels must be precisely level — even small deviations are visible on rigid metal
 - Attachment brackets must be drilled and bolted to posts, not simply nailed
 - Gate installation requires exact plumb to function correctly
@@ -72,7 +72,7 @@ Most homeowners hire this out, and for good reason. But understanding the proces
 
 ### Layout and Post Holes
 
-Posts are set at exactly the panel width apart — typically 72 or 96 inches on center. There is no fudge room like with wood fencing. If a post is off by an inch, the panel will not mount correctly.
+Posts are set at exactly the panel width apart — usually 72 or 96 inches on center. There is no fudge room like with wood fencing. If a post is off by an inch, the panel will not mount correctly.
 
 Post holes need to be deeper than wood fence posts. The general rule for ornamental steel is to bury one-third of the total post length below grade. For a 5-foot fence with posts that extend 18 inches below the panel bottom, the post is roughly 7.5 feet total, meaning the hole is 30 inches deep.
 
@@ -84,7 +84,7 @@ The concrete should crown above grade to shed water away from the post base. Eve
 
 ### Panel Attachment
 
-Pre-made panels typically mount to posts using U-shaped brackets that bolt through the post wall. The panel rails sit in the brackets and are secured with tamper-resistant screws. This is the part where precision matters most — if posts are not exactly parallel, the panels will not sit square, and you will see gaps or stress marks at the brackets.
+Pre-made panels usually mount to posts using U-shaped brackets that bolt through the post wall. The panel rails sit in the brackets and are secured with tamper-resistant screws. This is the part where precision matters most — if posts are not exactly parallel, the panels will not sit square, and you will see gaps or stress marks at the brackets.
 
 Some higher-end systems use a welded-in-place approach where the installer field-welds each panel to the posts. This creates a seamless connection but makes future panel replacement much harder. Bracket-mounted systems allow you to replace a damaged panel without cutting.
 
@@ -96,16 +96,16 @@ Good installers set gate posts in oversized holes (14 to 16 inches wide) with ex
 
 ## The DIY Question
 
-Let me be straightforward: wrought iron fence installation is not a good DIY project for most homeowners. Here is why:
+Straight answer: wrought iron fence installation is not a good DIY project for most homeowners. Here is why:
 
 - The panels weigh 50 to 80 pounds each and are awkward to handle alone
 - Post placement tolerance is tight — 1/4 inch off and the panel brackets will not align
 - Cutting or modifying steel panels requires an angle grinder with a metal cutoff wheel, and every cut needs to be re-coated to prevent rust
 - Any welding repairs require equipment and skills most homeowners do not have
 
-**The exception:** If you are installing a short run (under 50 feet) of pre-made panels on flat ground with no gates, and you have a helper, it is doable. The post-setting process is the same as for any fence — dig, plumb, concrete. The panel mounting is just bracket bolting. But keep your expectations realistic about timeline and difficulty.
+**The exception:** If you are installing a short run (under 50 feet) of pre-made panels on flat ground with no gates, and you have a helper, it is doable. The post-setting process is the same as for [any fence](/blog/residential-fence-installation-guide-diy-or-hire-out/) — dig, plumb, concrete. The panel mounting is just bracket bolting. But keep your expectations realistic about timeline and difficulty.
 
-If you are comparing this to other fence types for your yard, our guides on [chain link fencing](/blog/chain-link-fence-installation-costs-and-tips/) and [cedar fencing](/blog/cedar-fence-installation-guide-diy-or-hire-out/) cover those alternatives in detail.
+If you are comparing this to other fence types for your yard, the guides on [chain link fencing](/blog/chain-link-fence-installation-costs-and-tips/) and [cedar fencing](/blog/cedar-fence-installation-guide-diy-or-hire-out/) cover those alternatives in detail.
 
 ## Maintenance: The Long Game
 
@@ -149,4 +149,4 @@ For a front yard, a short decorative run, or a pool enclosure — absolutely. Th
 
 For a full-perimeter backyard fence, the math gets harder to justify unless appearance is the top priority. At $80 per linear foot installed for 300 feet, you are looking at $24,000 — a substantial investment that a cedar fence would accomplish for $7,000 to $12,000.
 
-The smart play for many properties is a combination: wrought iron for the visible front and side yards, and a more economical material ([cedar](/blog/cedar-fence-installation-guide-diy-or-hire-out/) or [chain link with privacy slats](/blog/chain-link-fence-installation-costs-and-tips/)) for the backyard. That gets you curb appeal where it counts without blowing the entire budget on fencing nobody sees from the street.
+The smart play for many properties is a combination: wrought iron for the visible front and side yards, and a more economical material (cedar or chain link with privacy slats) for the backyard. That gets you curb appeal where it counts without blowing the entire budget on fencing nobody sees from the street.

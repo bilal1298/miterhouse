@@ -81,7 +81,7 @@ Hanging drywall is one of the better DIY candidates here if you have a helper an
 
 Basement electrical bids are chronically low in the rough scope phase, and contractors who don't do a panel check upfront can blow your budget.
 
-A finished 1,000 sq ft basement typically adds:
+A finished 1,000 sq ft basement usually adds:
 - 2–4 general-purpose 15A circuits (outlets spaced every 12 feet per NEC)
 - 1 dedicated 20A circuit for a future mini-fridge or microwave in a wet bar area
 - 1 circuit for recessed lighting
@@ -168,7 +168,7 @@ Most homeowners finishing a 1,000 sq ft basement with one bathroom and one egres
 
 ## Where DIY Saves Real Money
 
-A hybrid approach — hiring the rough trades, doing finish work yourself — is the highest-leverage strategy if you're handy. Here's what's worth doing yourself and what isn't:
+A hybrid approach — hiring the rough trades, doing finish work yourself — is the smartest money move if you're handy. Here's what's worth doing yourself and what isn't:
 
 **DIY-friendly:**
 - Painting (save $1,500–$3,000) — this is where [painting a room like a pro](/blog/how-to-paint-a-room-like-a-pro/) pays off

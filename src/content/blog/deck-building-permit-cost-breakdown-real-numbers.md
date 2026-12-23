@@ -94,7 +94,7 @@ Decks attached to the house tie into the ledger board and, through it, your home
 
 **Use prescriptive code tables.** The IRC includes span tables and footing size charts. If your design fits within these prescriptive limits, you avoid the $300–$800 cost of a structural engineer.
 
-**Keep it simple.** Single-level decks under 200 sq ft and below 30 inches sometimes qualify for reduced requirements. Multi-level decks, roofed structures, and hot tub loads all escalate review complexity.
+**Keep it simple.** Single-level decks under 200 sq ft and below 30 inches sometimes qualify for reduced requirements. Multi-level decks, [roofed structures](/blog/patio-enclosure-builders-honest-advice-for-your-home/), and hot tub loads all escalate review complexity.
 
 **Bundle permits.** If you're also doing other permitted work like [waterproofing](/blog/water-proofing-services-a-diyers-honest-take/), ask whether a combined permit saves on fees.
 

@@ -1,5 +1,5 @@
 ---
-title: "Plumbing Water Leak Repair Guide: What to Know"
+title: "Finding a Plumbing Leak: $5 Washer to $10,000 Slab Repair"
 description: "Plumbing leaks range from a $5 faucet washer fix to a $10,000 slab repair. Here's how to find where water is coming from and what each repair costs."
 author: daniel-ware
 category: plumbing-electrical
@@ -41,7 +41,7 @@ Write down the meter reading, wait two hours without using any water, and read i
 
 **Toilets:** Drop food coloring into the tank. Wait 15 minutes without flushing. If color appears in the bowl, the flapper is leaking. This silent leak can waste 200 gallons per day and is a $10 fix.
 
-**Water heater:** Check the pressure relief valve, drain valve, and all connections at the top. Corrosion around fittings or water pooling at the base indicates a problem. Our [water heater leak guide](/blog/the-real-deal-on-water-leaking-from-ac-vent-in-ceiling/) covers diagnosis in detail.
+**Water heater:** Check the pressure relief valve, drain valve, and all connections at the top. Corrosion around fittings or water pooling at the base indicates a problem. Our [water heater leak guide](/blog/is-it-normal-for-water-heater-to-leak-honest-guide/) covers diagnosis in detail.
 
 **Behind walls:** Listen for running water when nothing is on. Look for unexplained damp spots, bubbling paint, or warped baseboards. A thermal imaging camera (rentable from most tool rental shops for $50 to $75 per day) can reveal temperature differences behind drywall that indicate hidden moisture.
 
@@ -64,7 +64,7 @@ Drain leaks are gravity-fed, so they only leak when water is flowing through the
 
 - **P-trap leak:** Tighten slip-nut connections by hand or replace the P-trap for $10 to $20.
 - **Cracked drain pipe:** Replace the damaged section. PVC drain pipe is cheap — $5 to $15 in materials. Labor adds $150 to $300 if you call a plumber.
-- **Main drain line leak:** This typically requires professional repair. Costs range from $500 for an accessible section to several thousand for a [sewer line repair](/blog/plumbing-drain-repair-diy-or-call-a-pro/).
+- **Main drain line leak:** This usually requires professional repair. Costs range from $500 for an accessible section to several thousand for a [sewer line repair](/blog/sewer-plumbing-repair-guide-what-to-know/).
 
 ### Slab Leaks
 
@@ -116,7 +116,7 @@ Some leaks are strictly professional territory:
 - **Leaks inside finished walls** — accessing and repairing without excessive demolition takes experience
 - **Whole-house repiping** — if you have galvanized pipes with multiple leaks, spot repairs are band-aids
 
-When hiring, follow the guidance in our [plumbing company guide](/blog/plumbing-repair-diy-or-call-a-pro/) for vetting contractors. For emergency situations, see our [24-hour plumbing resource](/blog/how-to-install-xwfe-water-filter-the-right-way/).
+When hiring, follow the guidance in our [plumbing company guide](/blog/plumbing-repair-diy-or-call-a-pro/) for vetting contractors. For emergency situations, see our [24-hour plumbing resource](/blog/24-hour-plumbing-repair-diy-or-call-a-pro/).
 
 Always follow [OSHA safety practices](https://www.osha.gov/) when working around plumbing, especially in confined spaces or near electrical equipment. The [NFPA 70](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70) standard is relevant whenever plumbing work is near electrical wiring.
 
@@ -130,13 +130,13 @@ Prevention is cheaper than repair every time:
 
 **Know your shutoffs.** Every adult in your household should know where the main water shutoff is and how to operate it. In an emergency, shutting off the water in 30 seconds versus 10 minutes can be the difference between a wet floor and a destroyed ceiling.
 
-**Address hard water.** If your water is hard (above 120 mg/L of dissolved minerals), mineral buildup accelerates pipe deterioration and valve failure. A whole-house water softener costs $1,000 to $3,000 installed and extends the life of your entire plumbing system. The [EPA WaterSense program](https://www.ul.com/) provides guidelines on water quality that are worth reviewing.
+**Address hard water.** If your water is hard (above 120 mg/L of dissolved minerals), mineral buildup accelerates pipe deterioration and valve failure. A whole-house water softener costs $1,000 to $3,000 installed and extends the life of your entire plumbing system. The EPA WaterSense program provides guidelines on water quality that are worth reviewing.
 
-**Insulate exposed pipes.** Pipes in unheated spaces — garages, crawl spaces, exterior walls — are freeze risks. Foam pipe insulation costs under $1 per linear foot and takes minutes to install. A single frozen and burst pipe can cause $5,000 to $50,000 in water damage.
+**Insulate exposed pipes.** Pipes in unheated spaces — garages, crawl spaces, exterior walls — are freeze risks. Foam pipe insulation costs under $1 per linear foot and takes minutes to install. A single [frozen and burst pipe](/blog/plumbing-burst-pipe-repair-diy-or-call-a-pro/) can cause $5,000 to $50,000 in water damage.
 
 ## Understanding Your Insurance Coverage
 
-Homeowners insurance typically covers sudden, accidental water damage — a burst pipe, a failed supply line, or an appliance malfunction. It generally does **not** cover:
+Homeowners insurance usually covers sudden, accidental water damage — a burst pipe, a failed supply line, or an appliance malfunction. It does **not** cover:
 
 - Gradual leaks you knew about or should have noticed
 - Damage from deferred maintenance
@@ -147,6 +147,6 @@ Document everything with photos before you touch anything. Call your insurance c
 
 ## The Bottom Line
 
-Most residential water leaks are either quick DIY fixes or straightforward professional repairs. The expensive ones are the ones you ignore — a slow drip behind a wall that goes unnoticed for months will cause more damage than a dramatic burst pipe you catch immediately.
+Most residential water leaks are either quick DIY fixes or routine professional repairs. The expensive ones are the ones you ignore — a slow drip behind a wall that goes unnoticed for months will cause more damage than a dramatic burst pipe you catch immediately.
 
 Check your water meter periodically. Inspect under sinks and around toilets during your regular cleaning. Replace aging supply lines before they fail. These simple habits catch leaks early, when they are cheap to fix.

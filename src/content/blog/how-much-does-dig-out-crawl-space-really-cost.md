@@ -91,7 +91,7 @@ The permit process also means inspections at multiple stages — before new foot
 
 **5. Underpinning.** New concrete is poured to extend foundation walls to the new depth. Each section must cure before the adjacent section is excavated. This phased approach is slow but non-negotiable for structural safety.
 
-**6. Floor system.** A new concrete slab is poured over compacted gravel and a vapor barrier. The slab includes embedded drainage channels leading to a sump pit.
+**6. Floor system.** A [new concrete slab](/blog/replace-concrete-slab-cost-breakdown-real-numbers/) is poured over compacted gravel and a vapor barrier. The slab includes embedded drainage channels leading to a sump pit.
 
 **7. Waterproofing and finishing.** Interior and exterior waterproofing, insulation, and any finishing work — similar to what you'd do for any [basement finishing project](/blog/hiring-a-basement-finishing-contractor-red-flags-and-tips/).
 

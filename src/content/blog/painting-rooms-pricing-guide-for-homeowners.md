@@ -1,5 +1,5 @@
 ---
-title: "Painting Rooms Pricing Guide for Homeowners"
+title: "Cost to Paint a Room: $100 in Supplies or $800 Hired"
 description: "DIY room painting costs $100–$300 in materials; hiring a pro runs $300–$800. Here's the prep, sheen choices, and technique tips that change the outcome."
 author: daniel-ware
 category: painting-walls
@@ -20,7 +20,7 @@ faq:
 draft: false
 ---
 
-Painting a room yourself costs between $100 and $300 in materials for an average-sized bedroom (10x12 feet), while hiring a professional runs $300 to $800 per room. The wide range depends on ceiling height, the number of windows and doors, wall condition, and whether you are doing a simple color refresh or a dramatic change that requires extra primer coats.
+Painting a room yourself costs between $100 and $300 in materials for an [average-sized bedroom](/blog/painting-bedroom-pricing-guide-for-homeowners/) (10x12 feet), while hiring a professional runs $300 to $800 per room. The wide range depends on ceiling height, the number of windows and doors, wall condition, and whether you are doing a simple color refresh or a dramatic change that requires extra primer coats.
 
 ## Cost Breakdown: Room by Room
 
@@ -55,7 +55,7 @@ The supplies you buy for the first room carry over to the next ones, so painting
 
 Sheen selection is not just about aesthetics — it directly affects durability and how easy the walls are to clean.
 
-**Flat/matte:** Hides imperfections well but marks easily and is hard to clean. Best for adult bedrooms, formal dining rooms, and ceilings. Not suitable for kitchens, bathrooms, or kids' rooms.
+**Flat/matte:** Hides imperfections well but marks easily and is hard to clean. Best for adult bedrooms, formal dining rooms, and [ceilings](/blog/ceiling-painting-services-a-practical-guide/). Not suitable for kitchens, bathrooms, or kids' rooms.
 
 **Eggshell:** Slight sheen, still hides minor imperfections, easier to wipe clean. The most popular choice for living rooms, bedrooms, and hallways. This is the all-around default for most rooms.
 
@@ -69,7 +69,7 @@ A common mistake is using flat paint in a kids' room or hallway because it looks
 
 ## Prep Work That Actually Matters
 
-Professional painters spend half their time on prep, and there is a good reason. Paint does not hide problems — it highlights them. The shinier the paint, the worse unrepaired walls look.
+Professional painters [spend half their time on prep](/blog/how-to-paint-a-room-like-a-pro/), and there is a good reason. Paint does not hide problems — it highlights them. The shinier the paint, the worse unrepaired walls look.
 
 **Cleaning the walls.** Dust, cobwebs, and kitchen grease prevent paint from adhering properly. Wipe walls down with a damp cloth or use TSP (trisodium phosphate) for greasy kitchen walls. Let everything dry completely.
 
@@ -100,7 +100,7 @@ DIY painting is one of the most accessible home improvement projects, but certai
 - **High ceilings or stairwells.** Painting a two-story foyer or a stairwell requires scaffolding or extension ladders in awkward positions. This is both physically difficult and legitimately dangerous for a homeowner without experience.
 - **Extensive wall repair.** If the drywall has significant damage — large holes, widespread cracking, or water damage — a pro can repair and skim-coat the walls as part of the painting job. See our guide to [professional painting costs](/blog/professional-painting-cost-what-to-expect-in-2026/) for what that adds to the bill.
 - **Lead paint.** Homes built before 1978 may have [lead-based paint](https://www.epa.gov/lead). Disturbing lead paint through sanding or scraping creates hazardous dust. Professionals certified in lead-safe work practices know how to handle this safely.
-- **Time pressure.** A professional crew of two or three painters can knock out a room in a day, including prep. A solo DIYer typically needs two to three days per room, working evenings and weekends.
+- **Time pressure.** A professional crew of two or three painters can knock out a room in a day, including prep. A solo DIYer usually needs two to three days per room, working evenings and weekends.
 - **Whole-house repaints.** Painting one room yourself is a weekend project. Painting eight rooms is a multi-week commitment that tests your patience. For whole-house jobs, the pro cost often makes more sense when you factor in your time.
 
 ## Saving Money Without Cutting Corners

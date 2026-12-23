@@ -1,5 +1,5 @@
 ---
-title: "Smart Home System Installation Guide: DIY or Hire Out?"
+title: "Smart Home Setup: $2,250 DIY vs. $4,700+ Professional"
 description: "A DIY smart home package costs about $2,250 versus $4,700–$7,000 professional. Here's which components — thermostat, locks, sensors — are genuinely DIY-safe."
 author: daniel-ware
 category: tools-materials
@@ -39,15 +39,15 @@ Before discussing installation, let's establish which smart home products actual
 - Smart garage door controller: convenience and security confirmation
 - Smart irrigation controller: water savings of 20-40%
 - Indoor/outdoor cameras: security and monitoring
-- Smart smoke/CO detectors (Nest Protect): phone alerts and interconnected alarms
+- [Smart smoke/CO detectors](/blog/how-to-install-smoke-detectors-the-right-way/) (Nest Protect): phone alerts and interconnected alarms
 
 **Low practical value for most homes:**
 - Smart refrigerators and ovens (underused features)
 - Smart window blinds ($200-$500 per window, minimal daily utility gain)
 - Robot vacuum integration (works fine without smart home connection)
-- Voice-controlled everything (a solution looking for a problem in most cases)
+- Voice-controlled everything (usually a solution looking for a problem)
 
-Our [essential tools for home renovation](/blog/essential-tools-for-home-renovation/) guide covers the basic toolkit that supports any home technology project alongside traditional renovation work.
+The [essential tools for home renovation](/blog/essential-tools-for-home-renovation/) guide covers the basic toolkit that supports any home technology project alongside traditional renovation work.
 
 ## DIY-Friendly Smart Home Installations
 
@@ -69,7 +69,7 @@ Modern smart thermostats come with step-by-step photo guides and compatibility c
 **Difficulty:** Easy
 **Tools:** Phillips screwdriver, possibly a chisel for minor mortise adjustments
 
-Smart locks replace your existing deadbolt using the same door prep (boring and mortise cuts). If your current deadbolt is a standard size, the swap is straightforward. Measure your door thickness (most smart locks support 1-3/8" to 1-3/4") and backset (2-3/8" or 2-3/4") before purchasing.
+Smart locks replace your existing deadbolt using the same door prep (boring and mortise cuts). If your current deadbolt is a standard size, the swap is simple. Measure your door thickness (most smart locks support 1-3/8" to 1-3/4") and backset (2-3/8" or 2-3/4") before purchasing.
 
 **When to hire out:** If your door frame is misaligned or the strike plate does not align with the new lock. A locksmith charges $75-$150 to install a smart lock including door adjustments.
 
@@ -93,7 +93,7 @@ Smart switches replace standard light switches and require a neutral wire in the
 
 **When to hire out:** If you are uncomfortable working with electrical wiring, do not own a voltage tester, or your switch boxes lack neutral wires. An electrician charges $75-$150 per switch to install smart switches.
 
-For context on DIY electrical capabilities, our [installing 240V breaker](/blog/installing-240v-breaker-what-to-know-first/) guide covers the electrical knowledge threshold in more detail.
+For context on DIY electrical capabilities, the [installing 240V breaker](/blog/installing-240v-breaker-what-to-know-first/) guide covers the electrical knowledge threshold in more detail.
 
 ### Water Leak Detectors ($30-$80 each)
 
@@ -111,7 +111,7 @@ These projects either involve specialized wiring, require integration expertise,
 
 Running Cat6 Ethernet, coaxial, and speaker wire to every room creates the backbone for a high-performance smart home. This is a renovation-stage project best done when walls are open. Retrofitting structured wiring in a finished home is 2-3x more expensive due to the labor of fishing wires through enclosed walls.
 
-A low-voltage installer charges $150-$300 per drop (one cable run to a wall plate). A typical home needs 15-30 drops for comprehensive coverage.
+A low-voltage installer charges $150-$300 per drop (one cable run to a wall plate). A typical home needs 15-30 drops for full coverage.
 
 ### Whole-Home Audio Systems ($1,500-$10,000+)
 
@@ -179,7 +179,7 @@ Smart home technology evolves quickly. Three principles protect your investment:
 
 3. **Start with high-impact, low-cost devices.** A $200 thermostat and $50 water leak sensor deliver more practical value than a $2,000 automated lighting system. Scale up based on what you actually use, not what looks impressive.
 
-Our [how to install compression fitting](/blog/how-to-install-compression-fitting-the-right-way/) guide covers a similarly practical approach to plumbing work, and our [flooded home repair](/blog/water-damage-repair-diy-or-call-a-pro/) piece explains why water leak detectors should be high on your smart home priority list.
+The [flooded home repair](/blog/water-damage-repair-diy-or-call-a-pro/) piece explains why water leak detectors should be high on your smart home priority list.
 
 ## The Bottom Line
 

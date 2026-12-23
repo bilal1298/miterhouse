@@ -26,7 +26,7 @@ faq:
 
 A mid-range bathroom remodel runs $10,000–$18,000, and roughly half of that budget is gone before any tile is set. That half is labor — and once you understand the full breakdown, you'll negotiate quotes better, make smarter material choices, and stop getting surprised by contractor invoices.
 
-What follows is the line-by-line cost breakdown for a $12,000 primary bathroom gut-and-replace: the kind that swaps everything out without moving walls. These numbers reflect real contractor invoices, not ballpark estimates, and they match what you'll find when you [dig into the full 2026 cost picture](/blog/bathroom-remodel-cost-estimate/).
+What follows is the line-by-line cost breakdown for a $12,000 primary bathroom gut-and-replace: the kind that swaps everything out without moving walls. These numbers are itemized the way a contractor invoice is, not lumped into a ballpark, and they match what you'll find when you [dig into the full 2026 cost picture](/blog/bathroom-remodel-cost-estimate/).
 
 ---
 
@@ -60,7 +60,7 @@ Your contractor hauls out the old tile, vanity, toilet, and tub surround, plus r
 
 **Rough plumbing: $400–$800**
 
-Shutoffs, supply line updates, minor drain work. If you don't move anything — and you shouldn't, which we'll get to — this stays at the low end. The moment you say "can we just shift the toilet six inches?" this number jumps by $800–$2,000.
+Shutoffs, supply line updates, minor drain work. If you don't move anything — and you shouldn't, more on that below — this stays at the low end. The moment you say "can we just shift the toilet six inches?" this number jumps by $800–$2,000.
 
 **Backer board and waterproofing membrane: $350–$700**
 
@@ -132,7 +132,7 @@ A $900 Kohler Numi toilet sitting on $1/sq ft peel-and-stick floor tile is a was
 
 **Choose a straight tile pattern.** Same tile, 20–30% less labor. Herringbone looks great in magazine photos. It doesn't look $600 better in your actual bathroom.
 
-**Use stock vanities, not custom.** A stock 36" vanity from the home center with an aftermarket quartz top looks nearly identical to semi-custom cabinetry at a third of the price. Custom cabinetry makes sense in a kitchen where you're staring at it in daylight every day. In a bathroom, almost nobody notices.
+**Use stock vanities, not custom.** A stock 36" vanity from the home center with an [aftermarket quartz top](/blog/bathroom-vanity-countertop-installation-costs-and-tips/) looks nearly identical to semi-custom cabinetry at a third of the price. Custom cabinetry makes sense in a kitchen where you're staring at it in daylight every day. In a bathroom, almost nobody notices.
 
 **Consider a partial remodel.** If your existing tile is structurally sound and you just hate how it looks, a surround resurface plus new vanity and flooring can transform the room for $3,000–$5,000 instead of $12,000. Our [budget bathroom remodel ideas](/blog/budget-bathroom-remodel-ideas/) guide covers what's worth keeping and what needs to go.
 
@@ -153,6 +153,6 @@ A contractor who won't answer those clearly is a contractor who will be difficul
 
 One more thing: get the permit. The permit exists so an inspector verifies that the electrical and plumbing were done correctly. Skipping it saves a few hundred dollars and creates a problem when you sell the house or file an insurance claim. It's not worth it.
 
-For a broader look at how these numbers scale — cosmetic refresh versus gut renovation versus high-end master bath — see the [full bathroom remodel cost estimate](/blog/bathroom-remodel-cost-estimate/). And if you're weighing how to pay for this, the [bathroom remodel financing options](/blog/bathroom-remodel-financing-options/) breakdown covers HELOCs, personal loans, and when each one makes sense.
+For a broader look at how these numbers scale — cosmetic refresh versus gut renovation versus high-end master bath — see the full bathroom remodel cost estimate. And if you're weighing how to pay for this, the [bathroom remodel financing options](/blog/bathroom-remodel-financing-options/) breakdown covers HELOCs, personal loans, and when each one makes sense.
 
 The goal here isn't to squeeze every dollar out of the job. Good work at fair wages is how you get a bathroom that holds up for 15 years. The goal is knowing where your money goes so your tradeoffs are intentional, not surprises.

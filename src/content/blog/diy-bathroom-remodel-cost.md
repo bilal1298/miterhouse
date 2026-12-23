@@ -107,7 +107,7 @@ A bathroom exhaust fan on an existing circuit is DIY. A new 20-amp GFCI circuit 
 
 Moving a load-bearing wall to expand a bathroom, or any change to the floor joists, requires a structural engineer and a permit. No exceptions here. If you're not sure whether a wall is load-bearing, hire someone to assess it before you touch it.
 
-## A Real Project Breakdown: $2,600 for a Full Gut Remodel
+## A Sample Project Breakdown: $2,600 for a Full Gut Remodel
 
 Here's what a complete 5x8 guest bathroom gut-and-rebuild actually costs in materials when you DIY the labor:
 
@@ -127,9 +127,9 @@ Here's what a complete 5x8 guest bathroom gut-and-rebuild actually costs in mate
 | Tool rental (tile saw + oscillating tool) | $50 |
 | **Total** | **$2,600** |
 
-A general contractor quoted this same scope at $7,800. The $5,200 difference worked out to about six full weekend days. That's not a bad hourly rate.
+For comparison, a general contractor quote for this same scope can land around $7,800. The $5,200 difference works out to about six full weekend days. That's not a bad hourly rate.
 
-A few line items worth explaining: the $680 tile budget covered a 4x12 white subway tile for the shower and a 12x24 porcelain floor tile, both from Floor & Decor. The $520 vanity came from Home Depot — a 30-inch Glacier Bay with a cultured marble top already attached, plus a Delta faucet. The $280 shower fixture line covers a Delta Monitor pressure-balanced valve with trim, a rain showerhead, and a handheld. You can go cheaper, but pressure-balanced valves are worth the extra $80 — they prevent scalding and meet code in most states.
+A few line items worth explaining: the $680 tile budget covers a 4x12 white subway tile for the shower and a 12x24 porcelain floor tile, both from Floor & Decor. The $520 vanity is from Home Depot — a 30-inch Glacier Bay with a cultured marble top already attached, plus a Delta faucet. The $280 shower fixture line covers a Delta Monitor pressure-balanced valve with trim, a rain showerhead, and a handheld. You can go cheaper, but pressure-balanced valves are worth the extra $80 — they prevent scalding and meet code in most states.
 
 ## The Tools You'll Actually Need
 

@@ -40,7 +40,7 @@ Your tile choice doesn't just set the material cost — it also drives labor, be
 
 **Ceramic** is the right call for most bathroom floors if you're not trying to impress anyone. It's soft, cuts fast, and a competent installer moves through it quickly — that's good for your labor bill. Floor & Decor's ceramic selection starts around $0.79/sq ft and the quality is perfectly fine for a guest bath or a rental. You do need to seal it in wet areas.
 
-**Porcelain** is what I'd use in my own bathroom. It's denser than ceramic, nearly impervious to water without sealing, and doesn't punish you as hard if grout lines fail. Daltile and MSI both make porcelain tile that's well-calibrated and consistent from tile to tile — that matters when you're setting 1/16" joints. The downside is that porcelain fights back when you cut it, which slows installation and adds a bit to labor. Large-format porcelain (24"×24" and up) needs a skilled installer who knows how to achieve full back-coverage — otherwise you get hollow spots and cracked tiles.
+**Porcelain** is the better pick for a bathroom you'll live with. It's denser than ceramic, nearly impervious to water without sealing, and doesn't punish you as hard if grout lines fail. Daltile and MSI both make porcelain tile that's well-calibrated and consistent from tile to tile — that matters when you're setting 1/16" joints. The downside is that porcelain fights back when you cut it, which slows installation and adds a bit to labor. Large-format porcelain (24"×24" and up) needs a skilled installer who knows how to achieve full back-coverage — otherwise you get hollow spots and cracked tiles.
 
 **Natural stone** — marble, travertine, slate, limestone — looks genuinely beautiful and holds its value. It's also unforgiving. Stone is porous, needs sealing immediately on install and again annually, and requires a substrate that's dead-flat. If a marble tile cracks because the subfloor had a soft spot, you're either sourcing a matching replacement from the same dye lot or living with a mismatched patch. Expect to pay a premium for installers who know what they're doing with stone.
 
@@ -72,7 +72,7 @@ Shower tile is the most expensive surface to install, at $12–$25+/sq ft, and i
 4. Tile set in modified thinset
 5. Epoxy grout (standard grout in a shower is a slow-motion mistake)
 
-Skip or rush any of those steps and you'll have mold or structural damage within a few years — and a full shower demo is a $3,000–$8,000 problem. When you're getting quotes on shower tile work, ask each installer to walk you through their waterproofing process specifically. Anyone who gets vague or defensive isn't someone you want waterproofing your shower.
+Skip or rush any of those steps and you'll have [mold or structural damage](/blog/the-real-deal-on-water-damage-in-bathroom-walls/) within a few years — and a full shower demo is a $3,000–$8,000 problem. When you're getting quotes on shower tile work, ask each installer to walk you through their waterproofing process specifically. Anyone who gets vague or defensive isn't someone you want waterproofing your shower.
 
 For total shower project costs, [Walk-In Shower Remodel Cost](/blog/walk-in-shower-remodel-cost/) breaks down everything beyond the tile work.
 
@@ -118,7 +118,7 @@ Where DIY gets expensive fast:
 
 **Large-format tile.** 18"×18" and larger requires back-buttering every tile and achieving close to 100% mortar coverage. Hollow spots beneath large tiles crack under point loads — a chair leg, a dropped shampoo bottle, someone stepping wrong.
 
-My recommendation: for a basic floor with no tricky angles, DIY is a reasonable bet. For a full shower surround, consider hiring a pro for the waterproofing and backer board work, then tiling yourself once the substrate is done. You keep the critical failure points in professional hands and still save half the labor cost.
+Bottom line: for a basic floor with no tricky angles, DIY is a reasonable bet. For a full shower surround, consider hiring a pro for the waterproofing and backer board work, then tiling yourself once the substrate is done. You keep the critical failure points in professional hands and still save half the labor cost.
 
 ## Two Sample Cost Breakdowns
 

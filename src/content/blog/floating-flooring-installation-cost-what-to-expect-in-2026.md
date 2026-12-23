@@ -34,14 +34,14 @@ Each floating floor material occupies a different price tier, and the right choi
 **Professional installation:** $1.50–$3.00/sq ft
 **Total installed:** $2.50–$6.50/sq ft
 
-Laminate remains the original click-lock floating floor and the most affordable option with a wood appearance. Current products have dramatically better water resistance than laminate from even five years ago, though true waterproofing still belongs to LVP. For detailed laminate pricing, our [laminate flooring installation cost guide](/blog/laminate-flooring-installation-cost-breakdown-real-numbers/) breaks down the numbers further.
+Laminate remains the original click-lock floating floor and the most affordable option with a wood appearance. Current products have dramatically better water resistance than laminate from even five years ago, though true waterproofing still belongs to LVP. For detailed laminate pricing, the [laminate flooring installation cost guide](/blog/laminate-flooring-installation-cost-breakdown-real-numbers/) breaks down the numbers further.
 
 ### Luxury Vinyl Plank (LVP)
 **Material cost:** $2.00–$5.00/sq ft
 **Professional installation:** $1.50–$3.00/sq ft
 **Total installed:** $3.50–$8.00/sq ft
 
-LVP dominates the floating floor market for good reason. Rigid-core LVP (SPC or WPC) is genuinely waterproof, handles temperature swings better than laminate, and the click systems are intuitive. Budget options like LifeProof or SmartCore deliver solid performance at the lower end of this range. Our [vinyl flooring pricing guide](/blog/install-vinyl-flooring-pricing-guide-for-homeowners/) covers the full range of vinyl options.
+LVP dominates the floating floor market for good reason. Rigid-core LVP (SPC or WPC) is genuinely waterproof, handles temperature swings better than laminate, and the click systems are intuitive. Budget options like LifeProof or SmartCore deliver solid performance at the lower end of this range. The [vinyl flooring pricing guide](/blog/install-vinyl-flooring-pricing-guide-for-homeowners/) covers the full range of vinyl options.
 
 ### Engineered Hardwood (Click-Lock)
 **Material cost:** $3.00–$8.00/sq ft
@@ -117,7 +117,7 @@ One of the biggest cost advantages of floating installation is the ability to go
 - The old floor is carpet (floating floors need a hard, flat surface)
 - You suspect [moisture or mold issues](https://www.epa.gov/mold) beneath the current surface
 
-For bathroom applications where you're comparing flooring options as part of a broader renovation, our [bathroom tile installation cost guide](/blog/bathroom-tile-installation-cost/) covers how floating floors compare to traditional tile in wet areas.
+For bathroom applications where you're comparing flooring options as part of a broader renovation, the [bathroom tile installation cost guide](/blog/bathroom-tile-installation-cost/) covers how floating floors compare to traditional tile in wet areas.
 
 ## Comparing Floating Floor to Nail-Down and Glue-Down
 
@@ -156,4 +156,4 @@ Floating floors require minimal maintenance but do have lifespans that vary by m
 
 All floating floors benefit from felt furniture pads, regular sweeping or dry mopping, and prompt cleanup of spills. Avoid wet mopping laminate (steam mops are especially damaging). LVP handles more moisture but still shouldn't have standing water.
 
-The replaceable nature of floating floors is actually a long-term advantage. When it's time to update, you can pull up a floating floor in a few hours and install new material the same day — no demolition, no scraping adhesive, no waiting for mortar to cure.
+The replaceable nature of floating floors is actually a long-term advantage. When it's time to update, you can [pull up a floating floor](/blog/laminate-flooring-replacement-cost-breakdown-real-numbers/) in a few hours and install new material the same day — no demolition, no scraping adhesive, no waiting for mortar to cure.

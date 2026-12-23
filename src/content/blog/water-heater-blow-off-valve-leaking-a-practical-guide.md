@@ -1,5 +1,5 @@
 ---
-title: "Water Heater Blow Off Valve Leaking: A Practical Guide"
+title: "Leaking Water Heater Blow-Off Valve: Diagnose, Then Replace"
 description: "A leaking T&P valve is protecting your tank or has failed. A $10–$20 replacement takes 20 minutes — but first diagnose why it's leaking."
 author: daniel-ware
 category: plumbing-electrical
@@ -52,9 +52,9 @@ But many homes have a check valve or pressure reducing valve that creates a "clo
 
 **Signs it is thermal expansion:** The T&P valve drips during or shortly after a heating cycle, then stops. You may also notice fluctuating water pressure when the heater is firing.
 
-**The fix:** Install a thermal expansion tank. This is a small tank (typically 2–5 gallons) that mounts on the cold water supply line above the water heater. It contains a rubber bladder backed by compressed air — when water expands, it pushes into the bladder instead of building pressure.
+**The fix:** Install a thermal expansion tank. This is a small tank (usually 2–5 gallons) that mounts on the cold water supply line above the water heater. It contains a rubber bladder backed by compressed air — when water expands, it pushes into the bladder instead of building pressure.
 
-Expansion tanks cost $30–$60 for residential sizes. Installation is straightforward — it threads onto a tee fitting on the cold water line. Professional installation: $150–$250. The tank's air charge must match your water pressure (use a tire gauge on the Schrader valve at the top; adjust with a bicycle pump).
+Expansion tanks cost $30–$60 for residential sizes. Installation is simple — it threads onto a tee fitting on the cold water line. Professional installation: $150–$250. The tank's air charge must match your water pressure (use a tire gauge on the Schrader valve at the top; adjust with a bicycle pump).
 
 Expansion tanks have a limited life — the bladder fails after 5–8 years. A waterlogged expansion tank (heavy when you tap it, instead of partially hollow-sounding) needs replacement.
 
@@ -87,7 +87,7 @@ If the water heater thermostat is set above 140 degrees, the T&P valve may relea
 
 The pipe attached to the T&P valve is not optional — it directs released water safely to the floor or an exterior drain instead of spraying scalding water toward anyone standing nearby. Code requirements for the discharge pipe per [NFPA standards](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70):
 
-- Must be the same diameter as the valve outlet (typically 3/4")
+- Must be the same diameter as the valve outlet (usually 3/4")
 - Must terminate within 6 inches of the floor or drain
 - Must not have any valves, caps, or restrictions installed
 - Must slope downward continuously from the valve
@@ -97,7 +97,7 @@ If your discharge pipe is missing, terminated in the wrong location, or made of 
 
 ## When to Call a Professional
 
-Handle the T&P valve replacement yourself if you are comfortable with basic plumbing — it is genuinely straightforward. Call a professional when:
+Handle the T&P valve replacement yourself if you are comfortable with basic plumbing — it is genuinely simple. Call a professional when:
 
 - The valve keeps leaking after replacement (indicating a systemic pressure or temperature problem)
 - You need a PRV installed on the main line

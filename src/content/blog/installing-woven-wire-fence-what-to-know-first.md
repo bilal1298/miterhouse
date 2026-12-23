@@ -1,5 +1,5 @@
 ---
-title: "Installing Woven Wire Fence: What to Know First"
+title: "Woven Wire Fence: Brace and Stretch It So It Stays Tight"
 description: "Woven wire fencing costs $2–$5/ft — about half the price of chain link. Here's how to set corner bracing and tension wire so the fence stays tight for 20 years."
 author: daniel-ware
 category: outdoor-landscaping
@@ -23,7 +23,7 @@ draft: false
 
 Woven wire fencing — sometimes called field fence or farm fence — is one of the most versatile and affordable fencing options for rural and semi-rural properties. It handles livestock containment, garden protection, and property boundary marking at $2 to $5 per linear foot for materials alone, making it roughly half the cost of chain link and a quarter the cost of wood privacy fencing.
 
-Installing it properly, though, is less straightforward than it looks. The wire wants to do its own thing, posts need to be right, and corners are where most DIY installations fall apart. Here is what you actually need to know.
+Installing it properly, though, is harder than it looks. The wire wants to do its own thing, posts need to be right, and corners are where most DIY installations fall apart. Here is what you actually need to know.
 
 ## Understanding Woven Wire Specifications
 
@@ -58,7 +58,7 @@ For a 200-linear-foot run of woven wire fence, plan on these materials:
 
 This is the most important part of the entire installation. Woven wire under tension pulls hard on corner and end posts — if they are not properly braced, they will lean inward within the first year.
 
-**Post depth.** Set corner posts at least 3 feet deep, with 6 inches of gravel at the bottom for drainage. Fill with concrete, crown the concrete so water sheds away from the post. Let cure at least 48 hours before stretching wire.
+**Post depth.** Set corner posts at least 3 feet deep (deeper where the [frost line](/blog/frost-fence-installation-costs-and-tips/) demands it), with 6 inches of gravel at the bottom for drainage. Fill with concrete, crown the concrete so water sheds away from the post. Let cure at least 48 hours before stretching wire.
 
 **Bracing.** Each corner needs a horizontal brace running from the corner post to the first line post (or a dedicated brace post set 8 feet away). The brace should be a 4-inch or larger piece of lumber or a galvanized pipe, seated in notches cut into both posts.
 

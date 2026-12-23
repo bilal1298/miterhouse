@@ -35,7 +35,7 @@ Each one adds significant cost and complexity compared to building at grade.
 
 ## The Structural Assessment ($500–$1,500)
 
-Before any design work, a structural engineer evaluates whether your roof can support a deck. Most building departments require an engineer's stamp on rooftop deck plans, so this isn't just smart — it's required.
+Before any design work, a structural engineer evaluates whether your roof can support a deck. Most building departments require an engineer's stamp on rooftop deck plans as part of the [deck permit process](/blog/deck-building-permit-cost-breakdown-real-numbers/), so this isn't just smart — it's required.
 
 **What the engineer checks:**
 - Roof joist or truss sizing, spacing, and span
@@ -128,4 +128,4 @@ Rooftop decks demand more attention than ground-level because everything is more
 - Inspect sealant around all penetrations every spring
 - Clean the decking surface to prevent organic matter from retaining moisture
 
-A rooftop deck transforms dead roof space into premium outdoor living, and the results can be stunning. But this is a project that demands professional involvement from start to finish. Budget $25,000–$75,000, start with a structural engineer, and hire contractors experienced specifically with rooftop construction — not just general deck builders. The consequences of getting it wrong are too expensive and too dangerous.
+A rooftop deck transforms dead roof space into premium outdoor living, and the results can be stunning. But this is a project that demands professional involvement from start to finish. Budget $25,000–$75,000, start with a structural engineer, and [vet contractors](/blog/hiring-a-deck-building-contractor-what-to-look-for/) experienced specifically with rooftop construction — not just general deck builders. The consequences of getting it wrong are too expensive and too dangerous.

@@ -32,7 +32,7 @@ Skip the general "contractor finder" websites where anyone can pay for a listing
 
 - **Neighbor referrals.** Walk through your neighborhood and look at decks that appear well-built and well-maintained. Knock on the door and ask who built it. People are surprisingly willing to share — especially after a good experience.
 - **Lumber yard referrals.** Local lumber yards (not big-box stores) know which contractors buy quality materials, pay their bills, and build competently. Ask the sales staff who they'd hire. These referrals carry weight because lumber yards see the contractor's habits firsthand.
-- **Material manufacturer directories.** Composite decking brands like Trex, TimberTech, and Fiberon maintain lists of certified or preferred installers. These contractors have completed manufacturer training and have more experience with specific materials.
+- **Material manufacturer directories.** Composite decking brands like Trex, TimberTech, and Fiberon maintain lists of certified or preferred installers. These contractors have completed manufacturer training and have more experience with specific materials — useful if you're set on [composite decking](/blog/composite-deck-building-a-diyers-honest-take/).
 - **Local building department.** Some departments can tell you which contractors pull the most permits and which have the fewest code violation callbacks. This is public information in most jurisdictions.
 
 **Sources to use cautiously:**
@@ -115,7 +115,7 @@ The [deck layout guide](/blog/the-real-deal-on-custom-deck-building/) can help y
 
 Once the project starts, stay engaged without micromanaging. Check progress daily and look for these quality indicators:
 
-- **Footings are the right depth** and have gravel below the concrete
+- **[Footings](/blog/concrete-pier-foundation-cost-breakdown-real-numbers/) are the right depth** and have gravel below the concrete
 - **Ledger flashing is properly installed** under the siding, not just caulked over it
 - **Joist hangers at every connection** (not just toenailed)
 - **All hardware rated for the lumber treatment** (ACQ-compatible for pressure-treated)

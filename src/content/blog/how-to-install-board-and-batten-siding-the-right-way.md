@@ -1,6 +1,6 @@
 ---
-title: "How to Install Board and Batten Siding the Right Way"
-description: "A hands-on guide to how to install board and batten siding with actual project costs, timelines, and what to watch out for."
+title: "Board and Batten Siding: The Install Steps Most Guides Skip"
+description: "Board and batten siding costs $5–$12 per square foot installed. How to pick the material, the prep steps most guides skip, and the install mistakes to avoid."
 author: daniel-ware
 category: outdoor-landscaping
 tags:
@@ -32,7 +32,7 @@ The material choice drives everything: cost, maintenance, lifespan, and installa
 - **Cost:** $4 to $10 per square foot for materials
 - **Lifespan:** 20 to 40 years with maintenance
 - **Pros:** Authentic look, can be stained or painted, repairable by replacing individual boards
-- **Cons:** Requires regular maintenance (stain/paint every 3 to 7 years), susceptible to rot and insects if not properly protected
+- **Cons:** Requires regular maintenance ([stain/paint](/blog/exterior-house-painting-pricing-guide-for-homeowners/) every 3 to 7 years), susceptible to rot and insects if not properly protected
 - **Best board dimensions:** 1x10 or 1x12 for boards, 1x2 or 1x3 for battens
 
 Cedar is the traditional choice because of its natural rot resistance. Pine is cheaper but requires more aggressive treatment (pressure-treated or thoroughly primed and painted on all six sides before installation).
@@ -73,9 +73,9 @@ The rain screen dramatically improves the siding's longevity by preventing trapp
 
 ### Flashing Details
 
-Every window, door, and penetration needs head flashing that directs water over and away from the opening. Z-flashing at horizontal joints (where the siding meets the foundation or a band board) prevents water from wicking behind the lower course.
+Every [window](/blog/installing-replacement-window-companies-what-to-know-first/), door, and penetration needs head flashing that directs water over and away from the opening. Z-flashing at horizontal joints (where the siding meets the foundation or a band board) prevents water from wicking behind the lower course.
 
-These details take time and add materials cost, but they are non-negotiable. Every siding failure I have seen traces back to a flashing shortcut.
+These details take time and add materials cost, but they are non-negotiable. Most siding failures trace back to a flashing shortcut.
 
 ## Installation: Step by Step
 

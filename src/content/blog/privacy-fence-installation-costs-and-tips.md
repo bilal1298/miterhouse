@@ -1,5 +1,5 @@
 ---
-title: "Privacy Fence Installation: Costs and Tips"
+title: "Privacy Fence Installation: $20–$55 per Foot by Material"
 description: "Privacy fence installation costs $20–$55 per linear foot, or $3,000–$8,250 for a 150-foot yard. Here's the honest material comparison and longevity details."
 author: daniel-ware
 category: outdoor-landscaping
@@ -72,7 +72,7 @@ If code limits you to 6 feet but you need more screening, add a lattice topper (
 
 ### Post Spacing and Sizing
 
-For privacy fences up to 6 feet tall, use 4x4 posts spaced every 8 feet, set in concrete at least 2 feet deep (deeper in frost areas). For 8-foot fences, upgrade to 6x6 posts — the added height creates significantly more wind leverage on the post.
+For privacy fences up to 6 feet tall, use 4x4 posts spaced every 8 feet, set in concrete at least 2 feet deep ([deeper in frost areas](/blog/frost-fence-installation-costs-and-tips/)). For 8-foot fences, upgrade to 6x6 posts — the added height creates significantly more wind leverage on the post.
 
 Gate posts should always be 6x6, regardless of fence height. Gates swing, slam, and bear load in ways that regular fence posts do not. Undersized gate posts are the most common premature failure point in privacy fences.
 

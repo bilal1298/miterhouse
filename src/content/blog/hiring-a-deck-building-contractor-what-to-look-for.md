@@ -61,9 +61,9 @@ Past the paperwork, the real signal is technical knowledge. Push on the structur
 
 **Ask how they handle the ledger connection.** This is where more decks fail than anywhere else. The ledger — the board bolted to your house — needs proper flashing to prevent water from getting behind your siding and rotting the rim joist. Ask them to describe their flashing detail. If they don't have a specific answer, their decks are going to cause moisture problems within a few years.
 
-**Ask about joist tape.** Self-adhesive joist tape applied to the top edge of every joist is a straightforward detail that dramatically extends deck life. It's not expensive. A contractor who uses it knows what they're doing. One who doesn't or hasn't heard of it is skipping maintenance prevention basics.
+**Ask about joist tape.** Self-adhesive joist tape applied to the top edge of every joist is a simple detail that dramatically extends deck life. It's not expensive. A contractor who uses it knows what they're doing. One who doesn't or hasn't heard of it is skipping maintenance prevention basics.
 
-If you're considering handling parts of the project yourself, our [DIY deck building guide](/blog/how-to-build-a-diy-deck-on-a-budget/) walks through the full structural scope so you understand exactly what a contractor should be managing.
+If you're considering handling parts of the project yourself, the [DIY deck building guide](/blog/how-to-build-a-diy-deck-on-a-budget/) walks through the full structural scope so you understand exactly what a contractor should be managing.
 
 ## References — What to Actually Ask
 
@@ -87,7 +87,7 @@ Some patterns reliably predict problems:
 
 **The contract is one page.** A real deck contract should cover scope of work, material specs, total price with itemized breakdown, payment schedule tied to milestones, start and completion dates, the change order process, permit responsibility, cleanup terms, workmanship warranty (minimum one year), and dispute resolution. If what they hand you doesn't hit most of those, negotiate the contract before you sign — or find someone else.
 
-For comparison, hiring for other exterior projects follows a similar vetting logic. When we covered [chain link fence installation costs](/blog/chain-link-fence-installation-costs-and-tips/), the same contractor-selection principles applied: verify license, check insurance, compare itemized quotes.
+For comparison, hiring for other exterior projects follows a similar vetting logic. In the guide to [chain link fence installation costs](/blog/chain-link-fence-installation-costs-and-tips/), the same contractor-selection principles apply: verify license, check insurance, compare itemized quotes.
 
 ## What the Contract Must Include
 

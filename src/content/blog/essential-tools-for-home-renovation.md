@@ -46,7 +46,7 @@ Anything shorter than 4 feet is close to useless for cabinets, shelving, and til
 
 ### Stud Finder — $20–$55
 
-Electronic stud finders aren't magic, but they're better than knocking and guessing. The Zircon StudSensor HD55 (~$30) finds studs reliably in standard drywall and also signals live AC wires — which you want to know about before you drill into any wall. Calibrate it every time by starting over a stud-free section of wall.
+Electronic stud finders aren't magic, but they're better than knocking and guessing. The Zircon StudSensor HD55 (~$30) finds studs reliably in standard drywall and also signals live AC wires — which you want to know about before you drill into any wall (here's [how to confirm a cable is live](/blog/the-real-deal-on-active-electrical-cables/) before cutting). Calibrate it every time by starting over a stud-free section of wall.
 
 ---
 

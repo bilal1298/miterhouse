@@ -22,7 +22,7 @@ draft: false
 
 The number-one cause of structural deck failure isn't cheap lumber or undersized joists — it's missing ledger flashing. A $30 piece of Z-flashing installed during construction prevents water from rotting the rim joist behind the ledger board. Skip it, and you're looking at a $2,000–$6,000 repair in 5–8 years. Every other deck-building decision matters less than getting this one right.
 
-That said, a well-built 12×16 pressure-treated deck adds $10,000–$20,000 in home value while costing $2,000–$5,000 in materials for a DIY build. The return makes it one of the best outdoor investments — but only if the structure is sound.
+That said, a well-built 12×16 pressure-treated deck adds $10,000–$20,000 in home value while costing $2,000–$5,000 in materials for a [DIY build](/blog/how-to-build-a-diy-deck-on-a-budget/). The return makes it one of the best outdoor investments — but only if the structure is sound.
 
 ## Before You Buy a Single Board
 
@@ -44,7 +44,7 @@ That said, a well-built 12×16 pressure-treated deck adds $10,000–$20,000 in h
 
 You don't need an architect, but you need dimensioned drawings showing deck size and height, footing locations (6–8 feet apart), beam and joist layout, stair location, railing details, and ledger connection. Many municipalities accept hand-drawn plans for simple decks.
 
-Permits run $100–$500 and include inspections at footings (before pouring), framing (before decking), and final. Don't skip this. Those inspections catch structural mistakes before they become dangerous problems. [IRC code requirements](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) govern deck construction — your local building department checks plans against these.
+[Permits](/blog/deck-building-permit-cost-breakdown-real-numbers/) run $100–$500 and include inspections at footings (before pouring), framing (before decking), and final. Don't skip this. Those inspections catch structural mistakes before they become dangerous problems. [IRC code requirements](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) govern deck construction — your local building department checks plans against these.
 
 ## Materials and Costs
 
@@ -137,7 +137,7 @@ For pressure-treated lumber, wait 3–6 months before staining. New PT wood is t
 
 **Professional:** 3–5 days for a crew of 2–3. Complex multi-level designs: 5–10 days.
 
-Build in early spring or mid-fall. Summer heat makes outdoor construction miserable, and winter freezing delays concrete curing. For specialty builds, see our guide on [custom deck construction](/blog/the-real-deal-on-custom-deck-building/).
+Build in early spring or mid-fall. Summer heat makes outdoor construction miserable, and winter freezing delays concrete curing. For specialty builds, see the guide on [custom deck construction](/blog/the-real-deal-on-custom-deck-building/).
 
 ## Five Mistakes That Cost Real Money
 

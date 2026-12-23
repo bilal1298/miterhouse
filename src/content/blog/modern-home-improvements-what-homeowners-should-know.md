@@ -1,5 +1,5 @@
 ---
-title: "Modern Home Improvements: What Homeowners Should Know"
+title: "Modern Home Improvements That Pay Off, and Trends to Skip"
 description: "Modern home improvements that pay off solve functional problems and cut ongoing costs. Here's where to spend and what to skip in 2026."
 author: daniel-ware
 category: budget-planning
@@ -34,7 +34,7 @@ The lesson: modern improvements that work are the ones that solve problems, not 
 
 Energy improvements stand apart from other home projects because they generate measurable, ongoing savings. Here are the ones with the best payback periods.
 
-**Insulation upgrades.** If your home was built before 2000, there is a strong chance your insulation is underperforming. Adding blown-in insulation to attic spaces typically costs $1,500-$3,500 for a standard home and can cut heating and cooling costs by 15-25%. The payback period is usually 2-4 years, which is faster than almost any other home improvement. For a deeper look at numbers, our [bathroom remodel return on investment](/blog/bathroom-remodel-return-on-investment/) guide covers how to think about ROI calculations for home projects.
+**Insulation upgrades.** If your home was built before 2000, there is a strong chance your insulation is underperforming. Adding blown-in insulation to attic spaces costs $1,500-$3,500 for a standard home and can cut heating and cooling costs by 15-25%. The payback period is usually 2-4 years, which is faster than almost any other home improvement. For a deeper look at numbers, the [bathroom remodel return on investment](/blog/bathroom-remodel-return-on-investment/) guide covers how to think about ROI calculations for home projects.
 
 **Heat pump HVAC systems.** Ducted heat pumps have become the default recommendation for whole-home heating and cooling in most climate zones. Installation runs $12,000-$20,000 for a ducted system, but federal tax credits (up to $2,000) and utility rebates can reduce that by 20-30%. In moderate climates, heat pumps cut energy costs by 30-50% compared to traditional furnace/AC combos.
 
@@ -52,13 +52,13 @@ Kitchens and bathrooms still drive the most renovation spending, but the approac
 
 **Water-efficient fixtures.** Low-flow toilets, faucets, and showerheads reduce water consumption by 20-40% with negligible impact on performance. At current water rates, a household of four saves $100-$200 annually. The fixtures themselves add $0 to $200 per unit over standard options.
 
-If you are weighing the financial side of bathroom work specifically, our [bathroom remodel financing options](/blog/bathroom-remodel-financing-options/) guide breaks down how to fund these projects without draining your savings.
+If you are weighing the financial side of bathroom work specifically, the [bathroom remodel financing options](/blog/bathroom-remodel-financing-options/) guide breaks down how to fund these projects without draining your savings.
 
 ## Outdoor Living Spaces
 
 Outdoor improvements have seen the strongest demand growth since 2020, and the trend shows no sign of slowing.
 
-**Composite decking.** Composite materials (Trex, TimberTech, Fiberon) cost 2-3x more than pressure-treated lumber upfront but eliminate the annual staining, sealing, and board replacement that wood demands. Over 15 years, composite decking often costs less when you account for maintenance. If you are planning a deck, check our [deck building permit cost breakdown](/blog/deck-building-permit-cost-breakdown-real-numbers/) to budget for the full project.
+**Composite decking.** Composite materials (Trex, TimberTech, Fiberon) cost 2-3x more than pressure-treated lumber upfront but eliminate the annual staining, sealing, and board replacement that wood demands. Over 15 years, composite decking often costs less when you account for maintenance. If you are planning a deck, check the [deck building permit cost breakdown](/blog/deck-building-permit-cost-breakdown-real-numbers/) to budget for the full project.
 
 **Concrete patio resurfacing.** If your existing patio is structurally sound but cosmetically tired, resurfacing with stamped or stained concrete overlays costs $3-$10 per square foot versus $8-$15 per square foot for a complete tear-out and replacement. The overlay adds 10-15 years of life to an otherwise serviceable slab.
 
@@ -70,7 +70,7 @@ The modern homeowner's time is scarce, and exterior maintenance eats weekends. T
 
 **Fiber cement siding.** James Hardie and similar fiber cement products cost $8-$14 per square foot installed, compared to $3-$8 for vinyl. But fiber cement lasts 30-50 years, resists fire and insects, and holds paint 2-3x longer than wood. For a home you plan to keep, the math favors fiber cement.
 
-**Metal roofing.** Standing seam metal roofing costs $10-$18 per square foot versus $4-$8 for asphalt shingles. But metal lasts 40-70 years versus 20-30 for asphalt, reflects heat to reduce cooling costs, and requires almost zero maintenance. On a 30-year ownership horizon, metal roofing costs less per year.
+**Metal roofing.** [Standing seam metal roofing](/blog/standing-seam-metal-roof-how-installation-costs-and-tips/) costs $10-$18 per square foot versus $4-$8 for asphalt shingles. But metal lasts 40-70 years versus 20-30 for asphalt, reflects heat to reduce cooling costs, and requires almost zero maintenance. On a 30-year ownership horizon, metal roofing costs less per year.
 
 **PVC and composite trim.** Exterior wood trim requires painting every 5-7 years and eventually rots. PVC trim (Azek, TrimBoard) costs 20-40% more but never rots, never needs painting, and installs with the same tools.
 
@@ -87,7 +87,7 @@ Smart home technology is worth the investment when it solves a specific problem.
 
 **Usually not worth it:**
 - Smart appliances (the "smart" features in refrigerators and ovens rarely get used)
-- Whole-home automation systems requiring proprietary hubs ($5,000-$15,000 for a system most people underutilize)
+- Whole-home automation systems requiring proprietary hubs ($5,000-$15,000 for a system most people underuse)
 - Smart window blinds ($200-$500 per window for motorized shades)
 
 The best smart home investment is the one you actually use daily. Start with security and water protection, then add comfort features based on your habits.

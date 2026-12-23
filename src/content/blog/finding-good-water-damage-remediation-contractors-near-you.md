@@ -20,7 +20,7 @@ faq:
 draft: false
 ---
 
-Your basement is flooding at 2 a.m., you're panicking, and the first Google result for "water damage company near me" is a predatory operator who will overcharge you by thousands. This is the worst possible time to vet a contractor — and the water damage remediation industry knows it. Companies count on your panic to close deals fast, before you ask questions. Here's how to avoid that trap and hire someone legitimate, whether you're in crisis mode right now or planning ahead.
+Your basement is flooding at 2 a.m., you're panicking, and the first Google result for "water damage company near me" is a predatory operator who will overcharge you by thousands. This is the worst possible time to vet a contractor — and the water damage remediation industry knows it. Companies count on your panic to close deals fast, before you ask questions. Here's how to avoid that trap and hire someone legitimate — in crisis mode right now or planning ahead.
 
 ## The Problem: You're Making a $5,000 Decision in a Panic
 
@@ -142,7 +142,7 @@ Once remediation is complete and the structure is verified dry, reconstruction b
 - New flooring installation
 - Cabinet repair or replacement if affected
 
-For related repair guidance, see our guides on [water heater repair](/blog/water-heater-plano-repair-diy-or-call-a-pro/) and [water heater troubleshooting](/blog/water-heater-constantly-running-a-diyers-honest-take/) — water heater failures are one of the most common causes of residential water damage.
+For related repair guidance, see the guides on [water heater repair](/blog/water-heater-plano-repair-diy-or-call-a-pro/) and [water heater troubleshooting](/blog/water-heater-constantly-running-a-diyers-honest-take/) — water heater failures are one of the most common causes of residential water damage.
 
 The [NFPA 70 electrical code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70) has specific requirements for electrical systems after water exposure. Any wiring, outlets, or panels that were submerged or exposed to significant moisture need professional evaluation before power is restored to those circuits.
 

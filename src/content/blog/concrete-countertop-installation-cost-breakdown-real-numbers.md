@@ -22,7 +22,7 @@ faq:
 draft: false
 ---
 
-Concrete countertops cost $65 to $135 per square foot installed by a professional — $2,600 to $5,400 for a 40-square-foot kitchen. That's competitive with granite and quartz on price, but concrete offers something neither can match: every slab is built specifically for your kitchen, in whatever shape, color, thickness, or embedded material you want.
+Concrete countertops cost $65 to $135 per square foot installed by a professional — $2,600 to $5,400 for a 40-square-foot kitchen. That's competitive with [granite and quartz](/blog/quartz-countertop-vs-granite-pricing-guide-for-homeowners/) on price, but concrete offers something neither can match: every slab is built specifically for your kitchen, in whatever shape, color, thickness, or embedded material you want.
 
 Here's how the project unfolds from first quote to finished surface.
 

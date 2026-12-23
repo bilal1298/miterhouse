@@ -23,7 +23,7 @@ draft: false
 
 Butcher block countertops cost $40–$100 per square foot installed, making them one of the most affordable solid-surface options and the most DIY-friendly countertop material available. For a standard 35-square-foot kitchen, you're looking at $1,400–$3,500 total — and you can cut that 30–50% by doing the install yourself.
 
-The hidden advantage over every other countertop material: butcher block is refinishable. A stained, scratched, or water-damaged section gets sanded down and restored to new. You can't do that with quartz, granite, laminate, or solid surface. A well-maintained butcher block lasts 25–50+ years.
+The hidden advantage over every other countertop material: butcher block is refinishable. A stained, scratched, or water-damaged section gets sanded down and restored to new. You can't do that with quartz, granite, [laminate](/blog/laminate-countertop-replacement-cost-breakdown-real-numbers/), or solid surface. A well-maintained butcher block lasts 25–50+ years.
 
 ## Material Costs by Wood Species
 
@@ -93,7 +93,7 @@ Water is butcher block's enemy, and the sink area is the battlefield:
 
 The honest assessment: if you routinely leave standing water around the sink and don't want to think about maintenance, butcher block near the sink will disappoint you. Water ring stains, darkening, and eventual softening around the sink area are the number-one complaint.
 
-**Alternative:** Install butcher block everywhere except the sink area, using a small section of quartz or stainless steel there. This hybrid approach adds $500–$1,000 for the stone section but eliminates the biggest maintenance concern entirely.
+**Alternative:** Install butcher block everywhere except the sink area, using a small section of [quartz](/blog/quartz-countertop-vs-granite-pricing-guide-for-homeowners/) or stainless steel there. This hybrid approach adds $500–$1,000 for the stone section but eliminates the biggest maintenance concern entirely.
 
 ## Long-Term Costs
 
@@ -113,4 +113,4 @@ The honest assessment: if you routinely leave standing water around the sink and
 
 **Using a non-food-safe finish on a prep surface:** Some polyurethanes contain chemicals not rated for food contact. Verify the finish is food-safe when cured if you'll be cutting directly on it.
 
-For more countertop options, see our guides on [countertop removal costs](/blog/countertop-removal-cost-what-to-expect-in-2026/) and [granite installation](/blog/granite-countertop-installation-pricing-guide-for-homeowners/). Review [EPA lead safety guidelines](https://www.epa.gov/lead) if removing existing countertops in pre-1978 homes.
+For more countertop options, see the guides on [countertop removal costs](/blog/countertop-removal-cost-what-to-expect-in-2026/) and [granite installation](/blog/granite-countertop-installation-pricing-guide-for-homeowners/). Review [EPA lead safety guidelines](https://www.epa.gov/lead) if removing existing countertops in pre-1978 homes.

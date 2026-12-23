@@ -1,5 +1,5 @@
 ---
-title: "Residential Fence Installation Guide: DIY or Hire Out?"
+title: "DIY Fence Installation: Save $1,500–$3,500, Spend 40 Hours"
 description: "DIY fence installation on a 200-foot lot saves $1,500–$3,500 but takes 25–40 hours. Here's the material comparison and post-setting details that determine longevity."
 author: daniel-ware
 category: outdoor-landscaping
@@ -33,7 +33,7 @@ Skipping planning is the most expensive mistake in fence building. These steps t
 
 This is not optional. A fence built even a few inches over the property line is your neighbor's fence, legally. They can demand removal at your expense.
 
-**Option 1: Find your survey pins.** Most properties have iron pins at the corners, typically 12 to 18 inches below grade. A metal detector ($30 rental) helps locate them.
+**Option 1: Find your survey pins.** Most properties have iron pins at the corners, usually 12 to 18 inches below grade. A metal detector ($30 rental) helps locate them.
 
 **Option 2: Order a new survey.** Costs $300 to $600. Worth it if you cannot find pins, if you have had any boundary disputes, or if the property line is ambiguous.
 
@@ -43,11 +43,11 @@ Most fence codes require a setback of 2 to 6 inches from the property line. Some
 
 ### Understand Local Codes
 
-Fence regulations typically cover:
+Fence regulations usually cover:
 
 - **Maximum height.** Front yard: usually 3 to 4 feet. Side and rear yard: usually 6 feet. Some jurisdictions allow 8 feet with a variance.
 - **Setback from property line.** Varies from 0 to 12 inches.
-- **Setback from sidewalks and streets.** Sight-line triangles at intersections and driveways typically restrict fence placement.
+- **Setback from sidewalks and streets.** Sight-line triangles at intersections and driveways often restrict fence placement.
 - **Material restrictions.** Some areas prohibit chain link in front yards. HOA rules may limit material and color choices further.
 - **Permit requirements.** Most jurisdictions require a permit for fences over 4 feet. Fees range from $50 to $200. The [International Residential Code](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) provides baseline standards that most local codes reference.
 
@@ -61,7 +61,7 @@ Your climate, budget, and intended use narrow the material choice quickly.
 
 ### Wood
 
-The most popular residential fence material. Available in dozens of styles from simple picket to board-on-board privacy.
+The most popular residential fence material. Available in dozens of styles from simple picket to [board-on-board privacy](/blog/privacy-fence-installation-costs-and-tips/).
 
 **Pressure-treated pine.** The budget option. Costs $12 to $22 per linear foot installed. Lasts 15 to 20 years with regular staining or sealing. Susceptible to warping and splitting if not maintained.
 
@@ -71,7 +71,7 @@ The most popular residential fence material. Available in dozens of styles from 
 
 ### Vinyl/PVC
 
-Zero-maintenance alternative to wood. Costs $22 to $40 per linear foot installed. Does not rot, warp, or need painting. Available in white, tan, gray, and wood-grain textures. Lasts 20 to 30 years. Drawback: cracks in extreme cold and can look artificial up close.
+[Zero-maintenance alternative](/blog/installing-pvc-fence-what-to-know-first/) to wood. Costs $22 to $40 per linear foot installed. Does not rot, warp, or need painting. Available in white, tan, gray, and wood-grain textures. Lasts 20 to 30 years. Drawback: cracks in extreme cold and can look artificial up close.
 
 ### Chain Link
 
@@ -114,7 +114,7 @@ If you decide to build it yourself, here is the process for a standard 6-foot wo
 
 **4. Set line posts.** With the string line running between the set corner posts, align each intermediate post to the string. This ensures a straight fence line. Plumb, brace, and concrete each one.
 
-**5. Attach rails.** Typically three horizontal 2x4 rails: one 6 inches from the top, one 6 inches from the bottom, and one centered. Use galvanized or stainless steel brackets or toe-screw them into the posts. Check level as you go.
+**5. Attach rails.** Usually three horizontal 2x4 rails: one 6 inches from the top, one 6 inches from the bottom, and one centered. Use galvanized or stainless steel brackets or toe-screw them into the posts. Check level as you go.
 
 **6. Attach pickets.** Start at a corner or gate post. Use a spacer (a 16d nail works well) between pickets for consistent gaps that allow wood expansion. Use two screws per rail per picket (6 screws per picket for 3-rail construction). Check plumb every 10 pickets.
 
@@ -135,7 +135,7 @@ Here is the bottom line for a typical 200-linear-foot residential fence installa
 | DIY invisible fence | $200 - $500 | 6 - 12 hours |
 | Pro invisible fence | $1,000 - $2,500 | 0 hours |
 
-DIY saves 40 to 60 percent but requires 2 to 4 weekends of physical labor. The savings are real, but so is the time commitment. For a deeper dive into hiring a pro, see our fence company installation guide and installing fence companies guide.
+DIY saves 40 to 60 percent but requires 2 to 4 weekends of physical labor. The savings are real, but so is the time commitment. For a deeper dive into hiring a pro, see our guide to [comparing fence installation quotes](/blog/quotes-fence-installation-costs-and-tips/).
 
 ## Maintenance by Material
 

@@ -1,6 +1,6 @@
 ---
-title: "How to Install Compression Fitting the Right Way"
-description: "A no-nonsense guide to how to install compression fitting: what to buy, what to skip, and what actually matters for home projects."
+title: "How to Install a Compression Fitting Without Leaks"
+description: "Compression fittings seal copper and supply tubes without solder. How they work, the tools you need, the install step by step, and the mistakes that cause drips."
 author: daniel-ware
 category: tools-materials
 tags:
@@ -32,9 +32,9 @@ The beauty of compression fittings is that they require no heat, no flux, and no
 
 You will find compression fittings throughout residential plumbing:
 
-- **Under-sink supply connections:** The supply tubes that run from the shut-off valves to your faucet typically use compression fittings at the valve end
-- **Toilet supply lines:** The connection at the shut-off valve is usually a compression fitting
-- **Ice maker lines:** The 1/4-inch copper or braided line to your refrigerator connects with compression fittings
+- **Under-sink supply connections:** The supply tubes that run from the shut-off valves to your faucet use compression fittings at the valve end
+- **Toilet supply lines:** The connection at the [toilet shut-off valve](/blog/how-to-install-water-shut-off-valve-for-toilet-the-right-way/) is usually a compression fitting
+- **Ice maker lines:** The 1/4-inch copper or braided line to your refrigerator connects with compression fittings (the fridge's own [water filter cartridge](/blog/how-to-install-xwfe-water-filter-the-right-way/) is a separate, tool-free swap)
 - **Shut-off valve installation:** Many straight and angle stop valves use compression connections to the supply pipe
 - **Repair couplings:** When you need to splice into a copper line without soldering
 
@@ -122,7 +122,7 @@ Adapter fittings are available for connecting different sizes (e.g., 1/2-inch co
 
 **Mixing materials.** Brass compression fittings on copper tube work well because the metals are compatible. Brass fittings on galvanized steel pipe create galvanic corrosion that leads to failure. If you are connecting dissimilar metals, use a dielectric union or transition fitting, not a compression fitting.
 
-For related plumbing projects around the house, our [kitchen renovation services](/blog/kitchen-remodel-services-a-practical-guide/) and [sustainable home renovation](/blog/sustainable-home-renovation-what-homeowners-should-know/) guides cover plumbing upgrade decisions within larger renovation contexts.
+For related plumbing projects around the house, the [kitchen renovation services](/blog/kitchen-remodel-services-a-practical-guide/) and [sustainable home renovation](/blog/sustainable-home-renovation-what-homeowners-should-know/) guides cover plumbing upgrade decisions within larger renovation contexts.
 
 ## Compression Fittings vs. Other Connection Methods
 
@@ -140,7 +140,7 @@ Compression fittings occupy the sweet spot: reliable, affordable, no special too
 
 ## When to Call a Plumber
 
-While compression fittings are straightforward, call a plumber if:
+While compression fittings are simple, call a plumber if:
 
 - You are working on main water lines larger than 3/4 inch
 - The existing piping is corroded, brittle, or galvanized
@@ -150,7 +150,7 @@ While compression fittings are straightforward, call a plumber if:
 
 [UL (Underwriters Laboratories)](https://www.ul.com/) certifications on plumbing components confirm they meet safety standards. Verify any fittings you purchase carry appropriate listings.
 
-Our [bathroom remodeling guide](/blog/bathroom-remodeling-salem-what-homeowners-should-know/) covers when plumbing scope crosses from DIY territory into licensed-professional territory.
+The [bathroom remodeling guide](/blog/bathroom-remodeling-salem-what-homeowners-should-know/) covers when plumbing scope crosses from DIY territory into licensed-professional territory.
 
 ## The Bottom Line
 

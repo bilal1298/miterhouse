@@ -22,7 +22,7 @@ draft: false
 
 Ceiling paint punishes bad technique instantly. Drips, roller marks, and uneven coverage that you'd barely notice on a wall are impossible to miss overhead, where raking light hits every imperfection. The actual painting takes a few hours per room — it's the prep and method that separate a clean result from one you'll stare at for years.
 
-Here's how the project goes from start to finish, whether you're hiring out or doing it yourself.
+Here's how the project goes from start to finish, hired out or DIY.
 
 ## What a Professional Ceiling Job Looks Like
 
@@ -114,4 +114,4 @@ The DIY approach works for flat ceilings in good condition where you're comforta
 
 **Peeling after a few months** — a moisture problem, not a paint problem. In bathrooms, check that the exhaust fan's CFM rating matches the room. In other rooms, investigate roof leaks or condensation before repainting — paint over active moisture just peels again.
 
-If you're bundling ceiling work with a broader interior repaint, [wall painting costs](/blog/interior-house-painting-services-what-homeowners-should-know/) drop when a crew is already set up in your home. Understanding the [labor cost breakdown](/blog/labor-painting-cost-breakdown-real-numbers/) helps you evaluate whether quotes are fair. And if the project extends to exterior work, the cost structure changes significantly — see our [exterior painting guide](/blog/exterior-house-painting-pricing-guide-for-homeowners/).
+If you're bundling ceiling work with a broader interior repaint, [wall painting costs](/blog/interior-house-painting-services-what-homeowners-should-know/) drop when a crew is already set up in your home. Understanding the [labor cost breakdown](/blog/labor-painting-cost-breakdown-real-numbers/) helps you evaluate whether quotes are fair. And if the project extends to exterior work, the cost structure changes significantly — see the [exterior painting guide](/blog/exterior-house-painting-pricing-guide-for-homeowners/).

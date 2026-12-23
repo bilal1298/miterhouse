@@ -1,5 +1,5 @@
 ---
-title: "Roof Tile Inspection: Honest Advice for Your Home"
+title: "Tile Roof Inspection: $150–$500 Now or a Leak Later"
 description: "A roof tile inspection costs $150–$500 and catches problems before they leak. Here's what inspectors check and how to evaluate your roof yourself."
 author: daniel-ware
 category: flooring-tile
@@ -23,7 +23,7 @@ draft: false
 
 A professional roof tile inspection costs between $150 and $500 depending on your roof size, material, and location. It takes 1 to 3 hours for a thorough inspection and can save you thousands by catching problems before they turn into leaks, structural damage, or emergency repairs. If your tile roof is more than 10 years old and has never been inspected, schedule one now — it is the most cost-effective maintenance you can do.
 
-This guide covers what inspectors actually check, what the common problems are, how much repairs cost when issues are found, and what you can safely check yourself between professional inspections.
+Here's what inspectors actually check, what the common problems are, how much repairs cost when issues are found, and what you can safely check yourself between professional inspections.
 
 ## Why Tile Roofs Need Specific Inspection
 
@@ -39,13 +39,13 @@ A thorough inspection evaluates the entire roofing system, not just the visible 
 The inspector checks every accessible tile for cracks, chips, displacement, and deterioration. Concrete tiles can develop surface erosion over time as the cement binder weathers. Clay tiles may crack from impact or freeze-thaw cycles. The inspector notes the percentage of tiles needing replacement and whether matching tiles are still available.
 
 ### Underlayment Evaluation
-Beneath the tiles, a waterproof underlayment (typically felt paper or synthetic membrane) provides the actual waterproofing layer. Over 20 to 30 years, this underlayment degrades even under intact tiles. Inspectors check exposed sections at edges and penetrations, and may lift a few tiles in suspected problem areas to assess the underlayment condition directly.
+Beneath the tiles, a waterproof underlayment (usually felt paper or synthetic membrane) provides the actual waterproofing layer. Over 20 to 30 years, this underlayment degrades even under intact tiles. Inspectors check exposed sections at edges and penetrations, and may lift a few tiles in suspected problem areas to assess the underlayment condition directly.
 
 ### Flashing Inspection
-Every roof penetration — chimneys, vents, skylights, walls — has flashing that seals the junction. Flashing is typically the first component to fail, even on a tile roof. The inspector checks for corrosion, separation, cracked sealant, and proper overlap. Flashing repair or replacement on a tile roof costs $200 to $800 per area.
+Every roof penetration — chimneys, vents, skylights, walls — has flashing that seals the junction. Flashing is usually the first component to fail, even on a tile roof. The inspector checks for corrosion, separation, cracked sealant, and proper overlap. Flashing repair or replacement on a tile roof costs $200 to $800 per area.
 
 ### Ridge and Hip Tiles
-The tiles along the ridge (peak) and hip (angled edge) lines are typically set in mortar. Over time, this mortar cracks and crumbles, allowing water to enter beneath the tiles. Re-pointing (applying new mortar) is a common maintenance need for tile roofs, costing $15 to $30 per linear foot.
+The tiles along the ridge (peak) and hip (angled edge) lines are usually set in mortar. Over time, this mortar cracks and crumbles, allowing water to enter beneath the tiles. Re-pointing (applying new mortar) is a common maintenance need for tile roofs, costing $15 to $30 per linear foot.
 
 ### Drainage Assessment
 The inspector evaluates whether water flows properly off the roof and into gutters. Debris accumulation in valleys, behind chimneys, or in low spots can dam water and force it under tiles. Proper drainage is critical for tile roofs because the tiles themselves are not waterproof — they shed bulk water by overlapping, but standing water defeats this system.
@@ -55,9 +55,9 @@ The inspector looks for sagging roof planes, which can indicate failing support 
 
 ## Common Problems Found During Inspection
 
-Based on what I have seen and what roofing professionals report, here are the most frequent findings and their typical repair costs.
+Based on what roofing professionals report, here are the most frequent findings and their typical repair costs.
 
-**Cracked or broken tiles ($10–$50 per tile, plus labor).** Individual broken tiles are the easiest fix. The challenge is often finding matching replacement tiles, especially for discontinued styles. Keep spare tiles from your original installation if you have them.
+**Cracked or broken tiles ($10–$50 per tile, plus labor).** Individual [broken tiles](/blog/cracked-roof-tile-a-practical-guide/) are the easiest fix. The challenge is often finding matching replacement tiles, especially for discontinued styles. Keep spare tiles from your original installation if you have them.
 
 **Deteriorated underlayment ($1,500–$5,000 to replace on a typical roof).** This is the big one. If the underlayment has failed under intact tiles, the entire roof section needs to be stripped — tiles carefully removed, underlayment replaced, tiles reinstalled. It is labor-intensive because each tile must be handled individually.
 
@@ -73,9 +73,9 @@ You do not need to wait for a professional to catch obvious problems. From the g
 
 **Use binoculars.** Walk around your home and examine the roof surface with binoculars. You can spot cracked tiles, displaced tiles, and deteriorated mortar without climbing on the roof. Do this after every major storm.
 
-**Check the attic.** Go into your attic during daylight. If you can see daylight through the roof, you have a problem. Look for water stains on the underside of the decking, wet insulation, or signs of mold. Check after heavy rain for active drips.
+**Check the attic.** Go into your attic during daylight. If you can see daylight through the roof, you have a problem. Look for [water stains on the underside of the decking](/blog/water-damage-in-attic-a-diyers-honest-take/), wet insulation, or signs of mold. Check after heavy rain for active drips.
 
-**Inspect gutters.** Tile fragments in your gutters indicate that tiles are deteriorating. Excessive debris from mortar crumbling is also a warning sign.
+**Inspect gutters.** Tile fragments in your [gutters](/blog/installing-professional-gutter-what-to-know-first/) indicate that tiles are deteriorating. Excessive debris from mortar crumbling is also a warning sign.
 
 **Watch for displaced tiles.** From the ground, look for tiles that appear to be sitting differently than their neighbors — higher, lower, or at a different angle.
 

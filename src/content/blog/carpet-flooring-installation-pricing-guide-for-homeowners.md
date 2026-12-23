@@ -26,7 +26,7 @@ Here's the part most people get wrong: the padding underneath matters as much as
 
 ## What Goes Into the Price
 
-**Carpet material** runs $1–$5 per square foot at retail. Builder-grade polyester sits at the low end. Mid-range nylon with stain treatment occupies $2–$3.50, and wool or premium branded nylon pushes past $4. For most living spaces, mid-range nylon hits the sweet spot between durability and cost.
+**Carpet material** runs $1–$5 per square foot at retail. Builder-grade polyester sits at the low end. Mid-range nylon with stain treatment occupies $2–$3.50, and wool or premium branded nylon pushes past $4. For most living spaces, [mid-range nylon](/blog/fair-carpets-cost-what-to-expect-in-2026/) hits the sweet spot between durability and cost.
 
 **Padding** costs $0.50–$1.50 per square foot. This is where going cheap backfires. Thin, low-density padding wears out faster, makes carpet feel flat within a year, and actually voids some carpet warranties. A 7/16-inch, 6-pound density pad costs maybe $0.30 more per square foot than bottom-tier — that's $60 extra on a 200-square-foot room for a noticeably better result that lasts years longer. Spend it.
 
@@ -34,7 +34,7 @@ Here's the part most people get wrong: the padding underneath matters as much as
 
 ## Hidden Costs the Quote Doesn't Mention
 
-**Old flooring removal:** $0.50–$1.50/sq ft. Old carpet and pad are straightforward. Old tile or hardwood before carpeting costs more and creates hauling-worthy debris.
+**Old flooring removal:** $0.50–$1.50/sq ft. Old carpet and pad are the easy part. [Old tile](/blog/tile-flooring-removal-cost-breakdown-real-numbers/) or hardwood before carpeting costs more and creates hauling-worthy debris.
 
 **Subfloor repair:** $1–$3/sq ft for affected areas. Water damage, soft spots, or squeaks need fixing first. Ignoring subfloor problems shows up within months as lumps, dips, and squeaks that telegraph through even thick carpet.
 

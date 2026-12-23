@@ -50,7 +50,7 @@ Starting from bare joists? You're paying for the full depth.
 
 ### Access and Layout
 
-A pull-down ladder, open floor plan, and decent headroom? Straightforward job. A tiny scuttle hole, multiple levels, HVAC equipment blocking the path, and low eaves where the roof meets the floor? That takes twice the time and adds 20–40% to the bill.
+A pull-down ladder, open floor plan, and decent headroom? Easy job. A tiny scuttle hole, multiple levels, HVAC equipment blocking the path, and low eaves where the roof meets the floor? That takes twice the time and adds 20–40% to the bill.
 
 Spray foam contractors price access difficulty explicitly because the hoses and spray gun need room to maneuver. Tight spaces add $0.50–$1.50 per square foot.
 
@@ -62,11 +62,11 @@ If your contractor doesn't mention air sealing, ask about it. If they seem confu
 
 ### Hazardous Material Removal
 
-Vermiculite insulation (often contaminated with asbestos), moldy insulation, or rodent-infested material all need removal before new insulation goes in. That adds $1,000–$4,000 depending on contamination level. Asbestos requires licensed abatement — don't touch it yourself. See our [insulation removal guide](/blog/attic-insulation-removal-pricing-guide-for-homeowners/) for detailed pricing.
+Vermiculite insulation (often contaminated with asbestos), moldy insulation, or rodent-infested material all need removal before new insulation goes in. That adds $1,000–$4,000 depending on contamination level. Asbestos requires licensed abatement — don't touch it yourself. See the [insulation removal guide](/blog/attic-insulation-removal-pricing-guide-for-homeowners/) for detailed pricing.
 
 ## Regional Price Swings
 
-Insulation costs vary more by geography than most home projects because of climate-driven demand and local labor rates.
+[Insulation costs](/blog/insulation-installation-cost-what-to-expect-in-2026/) vary more by geography than most home projects because of climate-driven demand and local labor rates.
 
 **Northeast and Upper Midwest:** More contractors and competitive pricing, but higher R-value requirements (R-49 to R-60) mean more material. Expect the upper ranges.
 
@@ -107,7 +107,7 @@ Every quote should specify:
 
 A quote that says "insulate attic — $2,000" tells you nothing. Insist on the details.
 
-For material-specific deep dives, check our guide to [blown-in insulation costs per square foot](/blog/blown-in-insulation-per-square-foot-cost-what-to-expect-in-2026/).
+For material-specific deep dives, check the guide to [blown-in insulation costs per square foot](/blog/blown-in-insulation-per-square-foot-cost-what-to-expect-in-2026/).
 
 ## The Bottom Line
 

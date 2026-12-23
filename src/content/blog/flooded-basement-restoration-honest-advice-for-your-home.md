@@ -75,7 +75,7 @@ Once the space is dry, assess what can be saved and what needs to go. Getting th
 
 ### Mold Assessment
 
-Mold can begin growing within 24 to 48 hours in warm, humid conditions. After a flood, watch for:
+[Mold can begin growing](/blog/mold-damage-repairs-a-homeowners-guide/) within 24 to 48 hours in warm, humid conditions. After a flood, watch for:
 
 - Visible mold growth (black, green, or white fuzzy patches)
 - Musty odors that persist after drying

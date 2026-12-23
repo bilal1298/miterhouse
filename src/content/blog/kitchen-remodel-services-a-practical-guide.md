@@ -1,5 +1,5 @@
 ---
-title: "Kitchen Remodel Services: A Practical Guide"
+title: "The Trades Behind a Kitchen Remodel, in the Right Order"
 description: "Kitchen remodels involve roughly a dozen distinct trades. Here's which services you actually need, what each costs, and the sequencing that prevents rework."
 author: daniel-ware
 category: kitchen-bath-remodeling
@@ -50,7 +50,7 @@ Caution: in homes built before 1978, [test for lead paint](https://www.epa.gov/l
 
 **Options and costs:**
 - **Cabinet refacing:** $4,000 to $10,000. Keeps existing cabinet boxes, replaces doors and drawer fronts, applies new veneer to visible surfaces. Takes 3 to 5 days.
-- **Cabinet refinishing/painting:** $2,000 to $6,000. Professional spray-painting of existing cabinets. Takes 5 to 8 days for a proper job with primer, paint, and cure time.
+- **Cabinet refinishing/painting:** $2,000 to $6,000. Professional [spray-painting](/blog/cabinet-painting-pricing-guide-for-homeowners/) of existing cabinets. Takes 5 to 8 days for a proper job with primer, paint, and cure time.
 - **Stock cabinet replacement:** $3,000 to $8,000 for materials plus $2,000 to $5,000 for installation. Available immediately from home centers. Limited size options may not fit non-standard openings.
 - **Semi-custom cabinets:** $5,000 to $15,000 for materials plus installation. Built to order with more configuration options. Lead time: 4 to 8 weeks.
 - **Custom cabinets:** $12,000 to $30,000+ for materials plus installation. Built to exact specifications. Lead time: 8 to 16 weeks.
@@ -101,7 +101,7 @@ Per [NFPA NEC code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-de
 
 ### Appliance Installation
 
-**Cost:** $100 to $300 per appliance for professional installation. Most standard appliances (refrigerator, dishwasher, range) are straightforward to install yourself. Built-in appliances (wall ovens, cooktops, built-in microwaves) benefit from professional installation due to precise fitting requirements and electrical connections.
+**Cost:** $100 to $300 per appliance for professional installation. Most standard appliances (refrigerator, dishwasher, range) are easy to install yourself. Built-in appliances (wall ovens, cooktops, built-in microwaves) benefit from professional installation due to precise fitting requirements and electrical connections.
 
 ## How to Sequence Kitchen Remodel Services
 
@@ -130,7 +130,7 @@ Skipping or reordering these steps is how projects get expensive. Installing bac
 
 You have two main approaches to hiring:
 
-**Full-service general contractor:** One company manages everything. They hire and coordinate subcontractors for each trade. You pay a premium (15 to 25% markup on sub costs) for the convenience of a single point of contact. Best for complex remodels involving multiple trades.
+**Full-service general contractor:** One [kitchen contractor](/blog/contractor-to-remodel-kitchen-what-to-know/) manages everything. They hire and coordinate subcontractors for each trade. You pay a premium (15 to 25% markup on sub costs) for the convenience of a single point of contact. Best for complex remodels involving multiple trades.
 
 **A la carte / self-managed:** You hire each specialist directly — a cabinet installer, a countertop fabricator, a plumber, an electrician, a tile setter. You save the GC markup but take on the scheduling and coordination burden yourself. Best for simpler projects with 2 to 3 trades involved.
 
@@ -140,6 +140,6 @@ For compliance with residential building standards, the [ICC code](https://www.i
 
 ## Bottom Line
 
-Most kitchen remodels require 4 to 6 distinct services from the list above. A mid-range project that updates cabinets, countertops, backsplash, and fixtures while keeping the layout intact typically costs $15,000 to $35,000 and takes 4 to 8 weeks.
+Most kitchen remodels require 4 to 6 distinct services from the list above. A mid-range project that updates cabinets, countertops, backsplash, and fixtures while keeping the layout intact usually [costs $15,000 to $35,000](/blog/estimated-remodel-kitchen-cost-breakdown-real-numbers/) and takes 4 to 8 weeks.
 
 Know which services you actually need, get the sequence right, and hire specialists for the work that requires licenses and expertise. Handle the rest yourself if you have the time and basic skills. That combination delivers the best result per dollar spent.

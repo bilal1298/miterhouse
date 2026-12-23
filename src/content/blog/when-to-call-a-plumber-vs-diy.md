@@ -81,7 +81,7 @@ Turn off the main water supply to the house, drain the line, remove the old valv
 
 ### Toilet Replacement
 
-This one looks harder than it is. The whole job comes down to one measurement: the rough-in distance, which is the distance from the wall to the center of the drain flange—typically 12 inches, sometimes 10 or 14. Measure before you buy, then match it exactly on the new toilet's spec sheet. Mismatching rough-in dimensions is the most common and expensive beginner mistake.
+This one looks harder than it is. The whole job comes down to one measurement: the rough-in distance, which is the distance from the wall to the center of the drain flange—usually 12 inches, sometimes 10 or 14. Measure before you buy, then match it exactly on the new toilet's spec sheet. Mismatching rough-in dimensions is the most common and expensive beginner mistake.
 
 Use a new wax ring every time. A Fluidmaster 7530 ring works for standard flanges; if your flange sits below the finished floor, go with a double-thickness ring or a foam gasket ring with an extension. Tighten the flange bolts slowly and evenly—alternating sides—until the toilet doesn't rock. Over-tightening cracks the base.
 
@@ -123,7 +123,7 @@ Don't touch gas lines. Any modification, extension, or repair requires a license
 
 This is what catches DIYers during bathroom renovations. Moving a toilet 12 inches, adding a second sink, or relocating a shower drain all involve cutting into the drain-waste-vent system—a network that requires a precise 1/4-inch-per-foot slope, proper venting, and permits in almost every municipality.
 
-If you're budgeting a [DIY bathroom remodel](/blog/diy-bathroom-remodel-cost/) and considering repositioning fixtures, rough-in costs are where the budget typically blows past estimates. The fixture itself is the visible line item; the drain relocation underneath it is where the real money goes. A more complete look at what you're getting into is in this [bathroom remodel cost breakdown](/blog/bathroom-remodel-cost-breakdown/).
+If you're budgeting a [DIY bathroom remodel](/blog/diy-bathroom-remodel-cost/) and considering repositioning fixtures, rough-in costs are where the budget most often blows past estimates. The fixture itself is the visible line item; the drain relocation underneath it is where the real money goes. A more complete look at what you're getting into is in this [bathroom remodel cost breakdown](/blog/bathroom-remodel-cost-breakdown/).
 
 **Plumber cost:** $500–$3,000+ depending on what's involved.
 

@@ -73,7 +73,7 @@ Shingles fail in predictable patterns, and knowing what you're looking at helps 
 
 This isn't a single number — it's a combination of factors:
 
-**Age of the roof.** Composite shingles have a functional lifespan of 20–30 years. A "30-year shingle" doesn't always last 30 years in practice — UV exposure, ventilation quality, and weather extremes all shorten or extend that window. If your roof is within 5 years of its expected lifespan and needs significant repairs, replacement is the smarter investment.
+**Age of the roof.** Composite shingles have a functional lifespan of 20–30 years. A "30-year shingle" doesn't always last 30 years in practice — UV exposure, ventilation quality, and weather extremes all shorten or extend that window. If your roof is within 5 years of its expected lifespan and needs significant repairs, [replacement](/blog/standing-seam-metal-roof-how-installation-costs-and-tips/) is the smarter investment.
 
 **Repair cost relative to replacement.** When repair costs exceed 30–40% of a full re-roof, you're investing heavily in aging material that needs full replacement soon anyway.
 
@@ -85,7 +85,7 @@ This isn't a single number — it's a combination of factors:
 
 Roof repair contractors are abundant, which means quality varies wildly. Here's how to filter:
 
-**Demand a proper inspection.** A contractor should get on the roof (or use a drone for steep or fragile roofs) and document specific damage. A quote based on a ground-level glance is guesswork — and usually guesses high.
+**Demand a proper inspection.** A contractor should [get on the roof](/blog/roof-tile-inspection-honest-advice-for-your-home/) (or use a drone for steep or fragile roofs) and document specific damage. A quote based on a ground-level glance is guesswork — and usually guesses high.
 
 **Ask about the repair warranty.** Reputable contractors warranty repair work for 1–5 years. If the same leak returns within the warranty period, they fix it at no charge.
 
@@ -97,8 +97,8 @@ Roof repair contractors are abundant, which means quality varies wildly. Here's 
 
 ## Preventing Secondary Damage
 
-A roof leak left unaddressed causes damage that quickly exceeds the original repair cost. Water entering through a compromised roof destroys attic insulation, stains ceiling drywall, rots wall framing, and can reach flooring below.
+A roof leak left unaddressed causes damage that quickly exceeds the original repair cost. Water entering through a compromised roof [destroys attic insulation](/blog/water-damage-in-attic-a-diyers-honest-take/), stains ceiling drywall, rots wall framing, and can reach flooring below.
 
 If your repair involves structural components, [Simpson Strong-Tie](https://www.strongtie.com/) manufactures the connectors and fasteners used in roof framing repair — specifying proper hardware matters for long-term integrity.
 
-The [EPA's WaterSense program](https://www.epa.gov/watersense) covers water management around your home — gutters, downspouts, and grading all work together with your roof to keep water where it belongs. For other exterior work that often coincides with roofing, our guides cover [cedar fence installation](/blog/cedar-fence-installation-guide-diy-or-hire-out/) and [chain link fencing](/blog/chain-link-fence-installation-costs-and-tips/).
+Your roof is only half the water-management system. Gutters, downspouts, and grading carry the water away once it leaves the shingles, so check all three whenever you repair the roof.

@@ -66,7 +66,7 @@ Your plumber relocates drain lines (if you're moving the toilet or reconfiguring
 
 With licensed trades working consecutively, rough-in takes 2–4 days. DIY plumbing and electrical vary by state: some jurisdictions allow homeowners to pull their own permits and do their own rough work; others require licensed trades regardless of who owns the house. Check local code before assuming.
 
-**The inspection choke point:** Rough plumbing and electrical both require inspection before you close the walls. Don't wait to schedule it. Call the building department the same day rough-in finishes. In a busy season, inspectors book out 3–5 days. If you close the walls before inspection passes, you may be required to open them back up — every contractor I know has a story about someone who did this.
+**The inspection choke point:** Rough plumbing and electrical both require inspection before you close the walls. Don't wait to schedule it. Call the building department the same day rough-in finishes. In a busy season, inspectors book out 3–5 days. If you close the walls before inspection passes, you may be required to open them back up — it happens more often than you'd think, and it's an expensive do-over.
 
 **Subcontractor sequencing is where contractor projects lose a week.** Your plumber finishes Thursday. Your electrician can't come until the following Wednesday. That's six days with an open, uninhabitable bathroom and nothing moving. When you're booking trades, confirm back-to-back availability before locking the schedule. This is worth a phone call, not just a text.
 

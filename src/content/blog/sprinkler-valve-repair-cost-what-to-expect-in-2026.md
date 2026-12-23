@@ -1,5 +1,5 @@
 ---
-title: "Sprinkler Valve Repair Cost: What to Expect in 2026"
+title: "Sprinkler Valve Repair: Try the $15 Solenoid First"
 description: "Sprinkler valve repair costs $75–$250 DIY or $150–$400 with a tech. A solenoid swap takes 15 minutes at $15–$30 — here's when that fixes it and when it won't."
 author: daniel-ware
 category: outdoor-landscaping
@@ -21,13 +21,13 @@ faq:
 draft: false
 ---
 
-Repairing a sprinkler valve costs $75 to $250 for a DIY fix or $150 to $400 when you hire an irrigation technician. Full valve replacement — when repair is not practical — runs $200 to $500 installed. These are small numbers compared to the cost of replacing dead sod or dealing with water damage from a stuck-open valve, so this is not a repair to put off.
+Repairing a sprinkler valve costs $75 to $250 for a DIY fix or $150 to $400 when you hire an irrigation technician. Full valve replacement — when repair is not practical — runs $200 to $500 installed. These are small numbers compared to the cost of [replacing dead sod](/blog/charge-install-sod-pricing-guide-for-homeowners/) or dealing with water damage from a stuck-open valve, so this is not a repair to put off.
 
 Sprinkler valves are the gatekeepers of your irrigation system. When one fails, you either get a zone that will not turn on (dead grass) or a zone that will not shut off (flooded yard and a painful water bill). Either way, diagnosing and fixing the problem quickly saves you money.
 
 ## How Sprinkler Valves Work
 
-Before diving into costs, it helps to understand what you are dealing with. Each irrigation zone has a valve — typically a diaphragm valve — that opens and closes in response to electrical signals from the controller (timer).
+Before diving into costs, it helps to understand what you are dealing with. Each irrigation zone has a valve — usually a diaphragm valve — that opens and closes in response to electrical signals from the controller (timer).
 
 The main components:
 - **Valve body:** The plastic housing that connects to the main water line and the zone piping
@@ -81,7 +81,7 @@ Most sprinkler valve repairs are well within DIY range. Here is the general proc
 
 **3. Identify the valve.** If multiple valves are in one box, turn on the zone from the controller and feel which solenoid clicks or which valve pipe vibrates.
 
-**4. Start with the solenoid.** Unscrew the solenoid from the valve body (it twists off by hand or with gentle plier pressure). If the solenoid is obviously corroded or the plunger inside is stuck, replace it. Solenoids are typically interchangeable within a brand but not always between brands.
+**4. Start with the solenoid.** Unscrew the solenoid from the valve body (it twists off by hand or with gentle plier pressure). If the solenoid is obviously corroded or the plunger inside is stuck, replace it. Solenoids are usually interchangeable within a brand but not always between brands.
 
 **5. Check the diaphragm if the solenoid is not the issue.** Remove the screws holding the valve bonnet (top cap). Lift off the bonnet and carefully remove the diaphragm. Inspect for tears, holes, warping, or embedded debris. The rubber should be flexible and uniform — if it is stiff, cracked, or torn, replace it.
 
@@ -107,11 +107,11 @@ Valve replacement is more involved because it requires cutting and regluing PVC 
 - PVC fittings and cement: $10 to $20
 - Professional installation labor: $100 to $250
 
-If you are comfortable with PVC solvent welding (cutting pipe, priming, and cementing joints), DIY valve replacement saves $100 to $250 in labor. The work is straightforward but requires letting the cement cure before pressurizing — usually 2 hours for standard PVC cement, less for hot/wet formula.
+If you are comfortable with [PVC solvent welding](/blog/plumbing-burst-pipe-repair-diy-or-call-a-pro/) (cutting pipe, priming, and cementing joints), DIY valve replacement saves $100 to $250 in labor. The work is simple but requires letting the cement cure before pressurizing — usually 2 hours for standard PVC cement, less for hot/wet formula.
 
 ## Hiring an Irrigation Technician
 
-For valve repairs you cannot diagnose or do not want to tackle, an irrigation service call typically includes:
+For valve repairs you cannot diagnose or do not want to tackle, an irrigation service call usually includes:
 
 - **Service call/diagnostic fee:** $50 to $100 (often waived if you authorize the repair)
 - **Solenoid or diaphragm replacement:** $75 to $150 total

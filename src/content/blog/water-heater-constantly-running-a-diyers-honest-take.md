@@ -1,5 +1,5 @@
 ---
-title: "Water Heater Constantly Running: A DIYer's Honest Take"
+title: "Water Heater Running Constantly? Six Causes to Check"
 description: "A water heater running constantly wastes $20–$60/month. Sediment, a broken dip tube, or a hidden leak are the most likely causes — here's how to find out."
 author: daniel-ware
 category: plumbing-electrical
@@ -45,7 +45,7 @@ According to [the Department of Energy](https://www.energy.gov/energysaver/water
 
 ## Cause #2: Sediment Buildup
 
-Heavy sediment on the tank bottom acts as insulation between the burner (or lower element) and the water. The heater runs longer because it is heating sediment before it heats water. You may also hear popping or rumbling sounds — that is water trapped under the sediment layer boiling and bursting through.
+Heavy sediment on the tank bottom acts as insulation between the burner (or lower element) and the water. The heater runs longer because it is heating sediment before it heats water. You may also hear [popping or rumbling sounds](/blog/the-real-deal-on-why-is-water-heater-making-noise/) — that is water trapped under the sediment layer boiling and bursting through.
 
 **The fix:** [Flush the tank](/blog/how-often-should-i-flush-my-water-heater-honest-guide/). Connect a garden hose to the drain valve, drain the tank, and flush until the water runs clear. For severe buildup, you may need to repeat the process or use a deliming solution.
 
@@ -75,7 +75,7 @@ This is the sneaky one. If hot water is constantly draining from the system — 
 
 If your household's hot water demand has increased (new bathroom, more family members, new dishwasher) but the water heater is the same size, it may be running constantly because it simply cannot keep up.
 
-**How to check:** Note how many people are showering, running the dishwasher, and doing laundry simultaneously during peak usage. A 40-gallon tank can typically serve 2 to 3 people. A family of 4 to 5 needs a 50 to 60-gallon tank.
+**How to check:** Note how many people are showering, running the dishwasher, and doing laundry simultaneously during peak usage. A 40-gallon tank can usually serve 2 to 3 people. A family of 4 to 5 needs a 50 to 60-gallon tank.
 
 **The fix:** Either reduce simultaneous demand (stagger showers and appliance use) or [upgrade to a larger tank](/blog/installing-tank-water-heater-what-to-know-first/). A tank upgrade costs $800 to $2,000 installed, but it resolves the constant-running issue while improving comfort.
 
@@ -91,7 +91,7 @@ The dip tube is a plastic pipe inside the tank that routes cold incoming water t
 
 A water heater in an uninsulated garage, crawlspace, or exposed basement loses heat to the surrounding air faster than one in a heated utility room. In cold weather, the standby heat loss increases and the heater cycles more frequently.
 
-**The fix:** Add a water heater insulation blanket ($20 to $40). Also insulate the first 6 feet of hot and cold water pipes leaving the heater with foam pipe insulation ($5 to $15). These measures can reduce standby heat loss by 25% to 45% and significantly reduce cycling frequency per [EPA WaterSense recommendations](https://www.epa.gov/watersense).
+**The fix:** Add a water heater insulation blanket ($20 to $40). Also insulate the first 6 feet of hot and cold water pipes leaving the heater with foam pipe insulation ($5 to $15). These measures can reduce standby heat loss by 25% to 45% and significantly reduce cycling frequency per EPA WaterSense recommendations.
 
 ## When Constant Running Signals Replacement Time
 
@@ -99,6 +99,6 @@ If your water heater is 10+ years old, runs constantly, and none of the above fi
 
 The crossover point where repair stops making sense is roughly when repair costs exceed 50% of a new unit. At that point, a new water heater with modern insulation and efficiency pays for itself within a few years through reduced energy costs.
 
-Check out our guides on water heater issues that keep running and [common plumbing repairs](/blog/plumbing-repair-diy-or-call-a-pro/) for more troubleshooting resources. And if you notice the heater running constantly alongside any leaking, address the [leak first](/blog/the-real-deal-on-water-leaking-from-ac-vent-in-ceiling/) — water damage from a failing water heater can cost far more than the heater itself.
+Check out our guides on water heater issues that keep running and [common plumbing repairs](/blog/plumbing-repair-diy-or-call-a-pro/) for more troubleshooting resources. And if you notice the heater running constantly alongside any leaking, address the [leak first](/blog/is-it-normal-for-water-heater-to-leak-honest-guide/) — water damage from a failing water heater can cost far more than the heater itself.
 
-Start with the free fixes: check the thermostat, look for leaks, and [flush the sediment](/blog/how-often-should-i-flush-my-water-heater-honest-guide/). You may solve the problem without spending a dime. If those do not work, the diagnostic steps above will at least tell you exactly what your plumber needs to fix, saving you the cost of an exploratory service call.
+Start with the free fixes: check the thermostat, look for leaks, and flush the sediment. You may solve the problem without spending a dime. If those do not work, the diagnostic steps above will at least tell you exactly what your plumber needs to fix, saving you the cost of an exploratory service call.

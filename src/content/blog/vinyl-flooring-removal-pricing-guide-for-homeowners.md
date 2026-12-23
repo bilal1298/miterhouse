@@ -1,5 +1,5 @@
 ---
-title: "Vinyl Flooring Removal Pricing Guide for Homeowners"
+title: "Vinyl Floor Removal: $1–$4/SF, but Test for Asbestos First"
 description: "Vinyl flooring removal costs $1–$4 per sq ft pro. Pre-1986 vinyl may contain asbestos — a $30 test before you start prevents a $5,000 surprise."
 author: daniel-ware
 category: flooring-tile
@@ -21,9 +21,9 @@ faq:
 draft: false
 ---
 
-Vinyl flooring removal costs $1 to $4 per square foot when done by a professional, or essentially free (minus your time and a few tool rentals) as a DIY project. A 200-square-foot kitchen runs $200 to $800 for professional removal, plus disposal fees of $50 to $150. The catch — and it is a significant one — is that vinyl installed before the mid-1980s may contain asbestos, which changes the entire cost equation to $5 to $20 per square foot for certified abatement.
+Vinyl flooring removal costs $1 to $4 per square foot when done by a professional, or nearly free (minus your time and a few tool rentals) as a DIY project. A 200-square-foot kitchen runs $200 to $800 for professional removal, plus disposal fees of $50 to $150. The catch — and it is a significant one — is that vinyl installed before the mid-1980s may contain asbestos, which changes the entire cost equation to $5 to $20 per square foot for certified abatement.
 
-Removing old vinyl is often the unglamorous first step before installing new flooring. It is straightforward labor in most cases, but the adhesive underneath can turn a simple afternoon into a multi-day battle if you are not prepared.
+Removing old vinyl is often the unglamorous first step before [installing new flooring](/blog/lvp-flooring-installation-pricing-guide-for-homeowners/). It is simple labor most of the time, but the adhesive underneath can turn a simple afternoon into a multi-day battle if you are not prepared.
 
 ## What Determines Removal Cost
 
@@ -56,7 +56,7 @@ Vinyl flooring manufactured before the mid-1980s commonly contained asbestos in 
 1. Do not rip it up until it has been tested
 2. Collect a sample (cut a small piece from an inconspicuous area using a spray bottle of water to keep fibers from going airborne) and send it to a certified lab ($25 to $50 per sample)
 3. If positive for asbestos, you have two options:
-   - **Encapsulation:** Install new flooring directly over the asbestos-containing material ($0 additional cost if the new flooring is compatible). This is the most common approach and is acceptable under [EPA asbestos regulations](https://www.epa.gov/asbestos) as long as the existing floor is in stable condition.
+   - **Encapsulation:** Install [new flooring directly over](/blog/floating-flooring-installation-cost-what-to-expect-in-2026/) the asbestos-containing material ($0 additional cost if the new flooring is compatible). This is the most common approach and is acceptable under [EPA asbestos regulations](https://www.epa.gov/asbestos) as long as the existing floor is in stable condition.
    - **Abatement:** Hire a certified asbestos removal contractor ($5 to $20 per square foot, minimum charge of $1,500 to $3,000). Required if the old floor is in poor condition (crumbling, cracking, heavily damaged) or if the new flooring requires adhesive removal.
 
 Asbestos abatement can turn a $200 removal job into a $3,000 to $5,000 project. Testing first — before you start tearing anything up — is the smart move.
@@ -123,7 +123,7 @@ Hire a professional when:
 - Asbestos testing came back positive
 - The adhesive is extremely stubborn (old cutback)
 - The area exceeds 300 square feet
-- You need the subfloor in perfect condition for tile or hardwood installation
+- You need the subfloor in perfect condition for tile or [hardwood installation](/blog/install-hardwood-flooring-cost-what-to-expect-in-2026/)
 - Your time is worth more than the labor savings
 
 ## Disposal
@@ -135,7 +135,7 @@ Vinyl flooring is not recyclable through standard municipal programs. Disposal o
 - **Landfill drop-off** ($30 to $80 per load at most transfer stations)
 - **Asbestos-containing material** requires disposal at a certified facility, which the abatement contractor handles as part of their service
 
-Most [new flooring installers](/blog/install-vinyl-flooring-pricing-guide-for-homeowners/) will remove the old vinyl as part of their quote — often at a lower cost than hiring a separate removal crew, since they are already on-site with the tools and [vehicle for hauling debris](/blog/install-vinyl-flooring-pricing-guide-for-homeowners/).
+Most [new flooring installers](/blog/install-vinyl-flooring-pricing-guide-for-homeowners/) will remove the old vinyl as part of their quote — often at a lower cost than hiring a separate removal crew, since they are already on-site with the tools and vehicle for hauling debris.
 
 Check the [IRC building code](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) for your area's specific requirements regarding subfloor condition after removal — the code specifies flatness tolerances and moisture levels that must be met before new flooring is installed. The [NWFA standards](https://www.nwfa.org/) also provide detailed subfloor preparation guidelines applicable to any flooring type.
 

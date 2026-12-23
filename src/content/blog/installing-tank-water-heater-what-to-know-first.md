@@ -1,5 +1,5 @@
 ---
-title: "Installing Tank Water Heater: What to Know First"
+title: "Tank Water Heater Installation: What's DIY and What Isn't"
 description: "Tank water heater installation costs $300–$800 labor for a straight swap. Here's what's DIY-safe and where gas connections make a pro non-negotiable."
 author: daniel-ware
 category: plumbing-electrical
@@ -23,17 +23,17 @@ draft: false
 
 A tank water heater installation is one of those projects that sits right on the line between DIY-possible and call-a-pro-mandatory, depending on your fuel type, local codes, and comfort level with plumbing and gas connections. Getting it wrong is not just inconvenient — a poorly installed water heater can leak hundreds of gallons, produce carbon monoxide, or in rare cases, fail catastrophically. Here is what you need to understand before you start.
 
-A new 40 to 50-gallon tank water heater costs $400 to $1,200 for the unit itself. Professional installation adds $300 to $1,000 for a straightforward swap, or $1,000 to $3,000 if the job involves moving the location, converting fuel types, or bringing the installation up to current code.
+A new 40 to 50-gallon tank water heater costs $400 to $1,200 for the unit itself. Professional installation adds $300 to $1,000 for a simple swap, or $1,000 to $3,000 if the job involves moving the location, converting fuel types, or bringing the installation up to current code.
 
 ## Gas vs. Electric: The Fundamental Choice
 
 This decision affects everything from cost to installation complexity to operating expense.
 
-**Gas water heaters** (natural gas or propane) heat water faster, cost less to operate in most markets, and continue working during power outages. But they require a gas line, combustion air supply, and a flue or vent for exhaust gases. Installation is more complex and typically requires a permit and inspection.
+**Gas water heaters** (natural gas or propane) heat water faster, cost less to operate in most markets, and continue working during power outages. But they require a gas line, combustion air supply, and a flue or vent for exhaust gases. Installation is more complex and usually requires a permit and inspection.
 
-**Electric water heaters** are simpler to install — no venting, no gas connections, no combustion air requirements. They just need a dedicated 240-volt circuit (typically 30 amps for a 40 to 50-gallon unit). They cost less upfront but more to operate in areas where electricity is expensive relative to natural gas.
+**Electric water heaters** are simpler to install — no venting, no gas connections, no combustion air requirements. They just need a [dedicated 240-volt circuit](/blog/installing-240v-breaker-what-to-know-first/) (usually 30 amps for a 40 to 50-gallon unit). They cost less upfront but more to operate in areas where electricity is expensive relative to natural gas.
 
-According to [the Department of Energy](https://www.energy.gov/energysaver/water-heating), water heating accounts for roughly 20% of a home's energy budget. Over a 12-year lifespan, a gas heater typically costs $3,000 to $5,000 to operate, while an electric unit costs $4,000 to $7,000, though this varies significantly by region and utility rates.
+According to [the Department of Energy](https://www.energy.gov/energysaver/water-heating), water heating accounts for roughly 20% of a home's energy budget. Over a 12-year lifespan, a gas heater costs $3,000 to $5,000 to operate, while an electric unit costs $4,000 to $7,000, though this varies significantly by region and utility rates.
 
 ## Sizing the Tank
 
@@ -74,14 +74,14 @@ Before the new unit goes in, address these items:
 
 1. Position the new tank on the drain pan. Ensure it is level — shim if necessary.
 2. Connect the cold water inlet and hot water outlet. Use dielectric unions if you are connecting copper pipes to a steel tank — this prevents galvanic corrosion.
-3. Install the TPR valve (if not pre-installed) and route the discharge pipe to within 6 inches of the floor or to the exterior. The discharge pipe must not be reduced in size, capped, or threaded at the end.
+3. Install the [TPR valve](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/) (if not pre-installed) and route the discharge pipe to within 6 inches of the floor or to the exterior. The discharge pipe must not be reduced in size, capped, or threaded at the end.
 4. For gas units: connect the gas supply using a flexible gas connector (approved for your fuel type), reconnect the flue, and verify the draft with a match or smoke test after startup.
 5. For electric units: connect the wiring per the manufacturer's diagram. This is a 240-volt connection — if you are not comfortable with electrical work, this is where to call a licensed electrician.
 6. Open the cold water supply and let the tank fill completely before energizing the heater. Running a gas burner or electric element on an empty tank destroys the unit.
 
 ## The DIY vs. Professional Decision
 
-Here is my honest breakdown:
+Here is the honest breakdown:
 
 **DIY is reasonable when:**
 - You are swapping electric for electric, same size, same location
@@ -112,13 +112,13 @@ Most plumbers include the removal and disposal of the old unit in their price. I
 
 A tank water heater should last 8 to 12 years with proper maintenance. The two most important tasks:
 
-**Annual flushing** removes sediment that builds up on the tank bottom, insulating the water from the burner or element and reducing efficiency. Connect a hose, open the drain valve, and flush until the water runs clear. Takes 15 to 20 minutes. Check out our detailed [flushing guide](/blog/how-often-should-i-flush-my-water-heater-honest-guide/) for the step-by-step process.
+**Annual flushing** removes sediment that builds up on the tank bottom, insulating the water from the burner or element and reducing efficiency. Connect a hose, open the drain valve, and flush until the water runs clear. Takes 15 to 20 minutes. Check out the detailed [flushing guide](/blog/how-often-should-i-flush-my-water-heater-honest-guide/) for the step-by-step process.
 
 **Anode rod inspection** every 3 to 5 years. The anode rod is a sacrificial metal rod that corrodes in place of the tank itself. When it is depleted, the tank starts corroding. Replacement rods cost $20 to $50 and take about 30 minutes to swap with a socket wrench.
 
 ## Efficiency Options Worth Considering
 
-If you are already replacing the heater, consider these upgrades per [EPA WaterSense recommendations](https://www.epa.gov/watersense):
+If you are already replacing the heater, consider these upgrades per EPA WaterSense recommendations:
 
 **Heat pump water heaters** (hybrid electric) cost $1,200 to $2,500 for the unit but use 60% to 70% less electricity than standard electric resistance heaters. The federal tax credit (currently up to $2,000) can offset most of the price premium. These need installation in a space with adequate air volume and moderate temperatures — a garage or large utility room works well; a small closet does not.
 

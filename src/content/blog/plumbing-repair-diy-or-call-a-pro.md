@@ -1,5 +1,5 @@
 ---
-title: "Plumbing Repair: DIY or Call a Pro?"
+title: "Which Plumbing Repairs Are Worth a $150 Service Call"
 description: "Half of all plumbing service calls cover repairs you could do yourself in under an hour for $20 in parts. Here's the decision framework for which half you're facing."
 author: daniel-ware
 category: plumbing-electrical
@@ -28,7 +28,7 @@ Here is a practical framework for deciding when to service and repair your plumb
 
 Ask yourself three questions before touching any plumbing repair:
 
-**1. Can I shut off the water to this fixture (or the whole house) if something goes wrong?**
+**1. Can you shut off the water to this fixture (or the whole house) if something goes wrong?**
 If yes, your risk is limited. If no -- for example, the shutoff valve is seized or there is no individual shutoff -- fix that first or call a plumber.
 
 **2. Is the repair visible and accessible?**
@@ -41,7 +41,7 @@ If all three answers favor DIY, go for it. If any of them point toward professio
 
 ## What You Should Absolutely DIY
 
-These repairs are straightforward, low-risk, and overpriced when you hire them out.
+These repairs are simple, low-risk, and overpriced when you hire them out.
 
 ### Toilet Internals
 
@@ -87,7 +87,7 @@ No exceptions here. Gas line work requires a licensed plumber or gas fitter. The
 
 ### Repiping
 
-If your home has galvanized pipes built before 1960 or polybutylene pipes from the 1980s and early 1990s, a whole-house repipe is eventually necessary. This is a $4,000 to $15,000 project that affects every wall in the house. It needs proper planning, permits, and a crew that can work efficiently to minimize the time your house is torn up.
+If your home has galvanized pipes built before 1960 or polybutylene pipes from the 1980s and early 1990s, a [whole-house repipe](/blog/how-much-does-pex-repipe-really-cost/) is eventually necessary. This is a $4,000 to $15,000 project that affects every wall in the house. It needs proper planning, permits, and a crew that can work efficiently to minimize the time your house is torn up.
 
 ## The Real Cost Comparison
 
@@ -135,6 +135,6 @@ For the repairs that are worth DIY-ing, keep these basics on hand:
 
 Total investment: $100 to $150. You will use every one of these tools within the first year of homeownership.
 
-For more specific guidance, check our guides on [pipe repair](/blog/plumbing-pipe-repair-diy-or-call-a-pro/), [plumbing emergencies](/blog/emergency-plumbing-repairs-a-homeowners-guide/), and [general plumbing maintenance](/blog/emergency-plumbing-repairs-a-homeowners-guide/).
+For more specific guidance, check our guides on [pipe repair](/blog/plumbing-pipe-repair-diy-or-call-a-pro/), [plumbing emergencies](/blog/emergency-plumbing-repairs-a-homeowners-guide/), and general plumbing maintenance.
 
 Know the line between DIY savings and professional necessity, and you will spend less on plumbing over the life of your home than most homeowners spend in five years.

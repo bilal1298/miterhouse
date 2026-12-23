@@ -1,5 +1,5 @@
 ---
-title: "Water Proofing Services: A DIYer's Honest Take"
+title: "Waterproofing Services: $500 Sealant to $15,000 Systems"
 description: "Waterproofing ranges from $500 for sealant to $15,000 for a full perimeter system. Fix grading and downspouts first — many expensive proposals start with $200."
 author: daniel-ware
 category: budget-planning
@@ -21,13 +21,13 @@ faq:
 draft: false
 ---
 
-Waterproofing services for a residential home range from $500 for a simple exterior sealant application to $15,000 or more for a full interior and exterior basement waterproofing system. That is a massive range, and the right solution for your house depends on where water is getting in, how much water is involved, and whether you are dealing with an active problem or trying to prevent one. Let me break down each type of waterproofing, what it actually costs, and which options a DIYer can handle.
+Waterproofing services for a residential home range from $500 for a simple exterior sealant application to $15,000 or more for a full interior and exterior basement waterproofing system. That is a massive range, and the right solution for your house depends on where water is getting in, how much water is involved, and whether you are dealing with an active problem or trying to prevent one. Here's each type of waterproofing, what it actually costs, and which options a DIYer can handle.
 
 ## Types of Waterproofing and What They Cost
 
 ### Exterior Foundation Waterproofing
 
-This is the most comprehensive and most expensive approach. It involves excavating around the foundation, applying a waterproof membrane to the exterior walls, and installing or replacing the perimeter drain (French drain) system.
+This is the most thorough and most expensive approach. It involves excavating around the foundation, applying a waterproof membrane to the exterior walls, and installing or replacing the perimeter drain (French drain) system.
 
 **Cost:** $8,000 to $15,000+ for a full-perimeter system on a standard home. Partial treatment (one or two walls) runs $3,000 to $8,000.
 
@@ -59,7 +59,7 @@ Interior systems manage water after it enters the basement rather than preventin
 
 **Best for:** Basements with hydrostatic pressure issues, seeping walls, or floor-level water intrusion. Also used when exterior excavation is impractical (attached structures, established landscaping).
 
-**DIY feasibility:** Moderate. Breaking out concrete, laying drain pipe, and installing a sump pit are labor-intensive but technically straightforward. The work is brutal (jackhammering concrete in a basement) but doable for a determined DIYer with rented equipment.
+**DIY feasibility:** Moderate. Breaking out concrete, laying drain pipe, and installing a sump pit are labor-intensive but technically simple. The work is brutal (jackhammering concrete in a basement) but doable for a determined DIYer with rented equipment.
 
 ### Exterior Sealant and Coating
 
@@ -70,11 +70,11 @@ The simplest form of waterproofing — applying a waterproof coating or sealant 
 **What is included:**
 - Cleaning the foundation wall surface
 - Filling cracks with hydraulic cement
-- Applying 1 to 2 coats of waterproof coating (typically elastomeric or silicone-based)
+- Applying 1 to 2 coats of waterproof coating (usually elastomeric or silicone-based)
 
 **Best for:** Minor moisture problems, preventive treatment, and cosmetic waterproofing of above-grade foundation walls.
 
-**DIY feasibility:** High. This is a straightforward paint-on application that any homeowner can handle with basic tools.
+**DIY feasibility:** High. This is a simple paint-on application that any homeowner can handle with basic tools.
 
 ### Interior Sealant and Coating
 
@@ -109,7 +109,7 @@ Repairing specific cracks in poured concrete foundation walls using epoxy or pol
 
 ## What You Can Do Yourself vs. What Needs a Pro
 
-Here is my honest assessment based on working through several waterproofing projects:
+Here's the honest assessment:
 
 | Approach | DIY Difficulty | DIY Savings | Recommendation |
 |---|---|---|---|
@@ -128,7 +128,7 @@ Before spending thousands on waterproofing systems, check these two things that 
 
 **Gutter downspouts.** Every downspout should extend 4 to 6 feet from the foundation and discharge on a sloped surface that carries water away. Extensions cost $5 to $15 each. Underground downspout drains running to daylight cost $200 to $600 to install.
 
-I have seen $10,000 waterproofing proposals that should have started with $200 in grading work and downspout extensions. Fix the simple stuff first and see if the problem resolves before investing in major systems.
+Some $10,000 waterproofing proposals should have started with $200 in grading work and downspout extensions. Fix the simple stuff first and see if the problem resolves before investing in major systems.
 
 ## Getting Waterproofing Quotes
 
@@ -154,9 +154,9 @@ Beyond the waterproofing work itself, budget for these common extras:
 
 **Landscape restoration:** Exterior waterproofing destroys anything within 3 to 4 feet of the foundation — plants, walkways, patios, fences. Restoration can add $1,000 to $5,000 depending on what was there.
 
-**Mold remediation:** If water damage has already caused mold, remediation is a separate cost typically ranging from $500 to $5,000 depending on the extent.
+**Mold remediation:** If water damage has already caused mold, remediation is a separate cost usually ranging from $500 to $5,000 depending on the extent.
 
-**Interior finishing:** If basement walls were finished (drywall, paneling) and had to be removed for waterproofing access, reinstalling that finish is an additional cost.
+**Interior finishing:** If basement walls were [finished](/blog/simple-basement-finishing-a-diyers-honest-take/) (drywall, paneling) and had to be removed for waterproofing access, reinstalling that finish is an additional cost.
 
 For related water damage topics, our guides on [finding water damage remediation contractors](/blog/finding-good-water-damage-remediation-contractors-near-you/), [flooded home repair](/blog/water-damage-repair-diy-or-call-a-pro/), [water-damaged ceiling tiles](/blog/water-damage-ceiling-tiles-honest-advice-for-your-home/), and [water-damaged cabinets](/blog/the-real-deal-on-water-damaged-cabinets/) cover specific repair scenarios you may face alongside waterproofing.
 
