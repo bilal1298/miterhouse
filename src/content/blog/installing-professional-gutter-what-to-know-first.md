@@ -100,9 +100,9 @@ End caps are riveted and sealed with gutter sealant. Inside and outside corners 
 
 Standard residential gutters are 5 inches wide (known as K-style). In areas with heavy rainfall, steep roof pitches, or large roof areas draining to a single run, 6-inch gutters are worth the upgrade.
 
-The cost difference between 5-inch and 6-inch is usually $1 to $3 per linear foot — a modest premium for 40% more water capacity. If your existing 5-inch gutters overflow during heavy rain, 6-inch replacements solve the problem.
+The cost difference between 5-inch and 6-inch is usually $1 to $3 per linear foot — a modest premium for a gutter that carries noticeably more water. If your existing 5-inch gutters overflow during heavy rain, 6-inch replacements usually solve the problem. [Our gutter sizing guide](/blog/5-inch-vs-6-inch-gutters/) walks through the roof-area math.
 
-Downspout sizing should match: 2x3-inch downspouts for 5-inch gutters, 3x4-inch for 6-inch gutters. Undersized downspouts negate the benefit of larger gutters.
+Downspouts matter as much as the gutter. A 2x3-inch downspout is the common pairing for 5-inch gutters and 3x4-inch for 6-inch, but the right size depends on how much roof drains to each one, and a busy corner can need the bigger downspout even on 5-inch gutters. Undersized downspouts negate the benefit of larger gutters.
 
 ## What Professional Installation Should Cost: Real Numbers
 
