@@ -2,7 +2,7 @@
 title: "Board and Batten Siding: The Install Steps Most Guides Skip"
 description: "Board and batten siding costs $5–$12 per square foot installed. How to pick the material, the prep steps most guides skip, and the install mistakes to avoid."
 author: daniel-ware
-category: outdoor-landscaping
+category: roofing-exterior
 tags:
   - installation
   - outdoor-projects

@@ -2,7 +2,7 @@
 title: "Custom Windows Cost 30–100% More Than Stock (When It's Worth It)"
 description: "Custom windows run $800–$2,500 per unit installed; custom doors $2,000–$8,000. When non-standard openings make custom the only option, and when stock works fine."
 author: daniel-ware
-category: budget-planning
+category: windows-doors
 tags:
   - home-improvement-cost
   - doors

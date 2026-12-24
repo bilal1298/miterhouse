@@ -2,7 +2,7 @@
 title: "Replacing a Home AC Compressor: Why This One Isn't DIY"
 description: "AC compressor replacement costs $1,800–$4,500 and needs EPA 608 certification. What the job involves, when repair beats replacement, and how to vet a contractor."
 author: daniel-ware
-category: tools-materials
+category: heating-cooling
 tags:
   - tools
   - building-materials

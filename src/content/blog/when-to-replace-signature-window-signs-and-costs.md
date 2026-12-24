@@ -2,7 +2,7 @@
 title: "Arched, Bay and Picture Windows: When to Replace Them"
 description: "Replacing a large statement window — arched, bay, or picture — costs $800–$3,500, with 4–8 week lead times on custom orders. Signs it's time, and when repair wins."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

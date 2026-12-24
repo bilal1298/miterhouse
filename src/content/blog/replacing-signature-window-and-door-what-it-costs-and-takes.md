@@ -2,7 +2,7 @@
 title: "Replacing Windows and Entry Doors Together: $5K–$25K"
 description: "Replacing windows and entry doors together runs $5,000–$25,000 for a mid-size home. Costs for each, planning steps, what install day looks like, and the payoff."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

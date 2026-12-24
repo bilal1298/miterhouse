@@ -2,7 +2,7 @@
 title: "Window Replacement in Ames, Iowa: $350–$1,100 per Window"
 description: "Window replacement in Ames costs $350–$1,100 per window. Iowa's Climate Zone 5 requirements and the city's housing mix shape every buying decision here."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

@@ -2,7 +2,7 @@
 title: "Heat Pump Won't Cool? A $5 Filter to a $3,000 Compressor"
 description: "Heat pump repairs range from a $5 filter change to a $3,000 compressor swap. Every common fix ranked by cost, with the DIY line clearly drawn."
 author: daniel-ware
-category: plumbing-electrical
+category: heating-cooling
 tags:
   - home-repair
   - electrical

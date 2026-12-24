@@ -5,6 +5,7 @@ import responsiveImages from "./integrations/responsive-images.mjs";
 import { siteConfig } from "./site.config.ts";
 import rehypeInContentAd from "./integrations/rehype-in-content-ad.mjs";
 import rehypeSponsoredLinks from "./integrations/rehype-sponsored-links.mjs";
+import unlinkUnpublished from "./integrations/unlink-unpublished.mjs";
 
 const isDev = process.argv.includes("dev");
 
@@ -42,6 +43,7 @@ const integrations = [
       return item;
     },
   }),
+  unlinkUnpublished(),
 ];
 let adapter;
 

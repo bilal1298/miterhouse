@@ -2,7 +2,7 @@
 title: "A $50 Cracked Roof Tile Becomes a $5,000 Problem If You Wait"
 description: "A cracked roof tile costs $50–$150 to fix. Ignore it and water damages underlayment and decking — turning a quick repair into a $2,000–$5,000 disaster."
 author: daniel-ware
-category: flooring-tile
+category: roofing-exterior
 tags:
   - tile-installation
   - flooring

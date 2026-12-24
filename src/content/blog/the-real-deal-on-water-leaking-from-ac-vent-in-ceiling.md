@@ -2,7 +2,7 @@
 title: "AC Vent Leaking Water From the Ceiling? Start at the Drain"
 description: "Water dripping from an AC vent is almost always a clogged condensate drain or frozen coils. Here's how to diagnose and fix it before mold sets in at 48 hours."
 author: daniel-ware
-category: plumbing-electrical
+category: heating-cooling
 tags:
   - water-damage
   - electrical

@@ -2,7 +2,7 @@
 title: "Replacement Window Companies: National Brand or Local Crew?"
 description: "Replacement window installers range from national brands to two-person local crews. Cost by company type, how to judge install quality, and contract terms to demand."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - installation
   - windows

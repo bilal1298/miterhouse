@@ -2,7 +2,7 @@
 title: "Vermont Window Replacement: Why Triple-Pane Pays Back"
 description: "Vermont window replacement costs $700–$1,500 installed. Triple-pane and fiberglass frames aren't luxuries — the 7-month heating season makes them pay back."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

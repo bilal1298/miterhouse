@@ -2,7 +2,7 @@
 title: "Full-Frame Window Replacement: When an Insert Won't Do"
 description: "Full-frame window replacement costs $400–$2,000+ per window installed and is necessary when frames are rotted, out of square, or you're changing window sizes."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

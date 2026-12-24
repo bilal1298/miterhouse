@@ -2,7 +2,7 @@
 title: "Tile Roof Inspection: $150–$500 Now or a Leak Later"
 description: "A roof tile inspection costs $150–$500 and catches problems before they leak. Here's what inspectors check and how to evaluate your roof yourself."
 author: daniel-ware
-category: flooring-tile
+category: roofing-exterior
 tags:
   - tile-installation
   - flooring

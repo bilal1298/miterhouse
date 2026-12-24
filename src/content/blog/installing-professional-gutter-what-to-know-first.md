@@ -2,7 +2,7 @@
 title: "Seamless Gutter Installation Costs $6–$15 per Foot"
 description: "Professional gutter installation costs $6–$15/ft for aluminum seamless gutters — $1,000–$2,500 for a typical home. Here's what determines your price."
 author: daniel-ware
-category: outdoor-landscaping
+category: roofing-exterior
 tags:
   - installation
   - outdoor-projects
