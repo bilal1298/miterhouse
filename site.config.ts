@@ -119,6 +119,11 @@ export const siteConfig = {
     gaId: "G-BL1P85EJK6",
   },
 
+  // ── Site-ownership verification (meta tags in <head>) ──────────
+  verification: {
+    pinterest: "fe80b01502c72b699fe482ed2bb2c768", // <meta name="p:domain_verify">
+  },
+
   // ── Contact & social ───────────────────────────────────────────
   email: "hello@miterhouse.com",
   forms: {

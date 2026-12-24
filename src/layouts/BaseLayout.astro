@@ -44,6 +44,7 @@ const orgJsonLd = {
       gtag('js', new Date());
       gtag('config', ${JSON.stringify(siteConfig.analytics.gaId)});
     `}></script>
+    {siteConfig.verification?.pinterest && <meta name="p:domain_verify" content={siteConfig.verification.pinterest} />}
     <SEO {...props} />
     <JsonLd data={orgJsonLd} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
