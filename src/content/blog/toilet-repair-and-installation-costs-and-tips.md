@@ -2,7 +2,7 @@
 title: "Toilet Replacement Costs $250–$800 Installed. Repair First?"
 description: "Most toilet repairs cost under $200; a new toilet installed runs $250–$800, or $500–$1,500 for premium models. Repair costs, replacement math, and brands to buy."
 author: daniel-ware
-category: kitchen-bath-remodeling
+category: "plumbing-electrical"
 tags:
   - home-repair
   - bathroom-remodel
@@ -138,4 +138,4 @@ Based on plumber feedback and long-term durability data:
 
 Avoid the cheapest off-brand toilets at big-box stores. The $79 toilet uses lower-grade glazing (meaning the bowl surface is rougher and harder to clean) and internal components that fail sooner. Spending $200–$350 gets you a significantly better toilet that'll last 20+ years without issue.
 
-For related bathroom projects, explore our guides on [bathroom renovation specialists](/blog/bathroom-renovation-specialists-a-diyers-honest-take/) and [sustainable home renovation](/blog/sustainable-home-renovation-what-homeowners-should-know/) to plan your complete bathroom upgrade. The [NFPA electrical code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70) applies if your toilet installation involves any electrical work, such as adding an outlet for a bidet seat.
+For related bathroom projects, explore our guides on bathroom renovation specialists and sustainable home renovation to plan your complete bathroom upgrade. The [NFPA electrical code](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70) applies if your toilet installation involves any electrical work, such as adding an outlet for a bidet seat.

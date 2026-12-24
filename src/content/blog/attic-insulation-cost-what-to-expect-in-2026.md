@@ -109,7 +109,7 @@ Every quote should specify:
 
 A quote that says "insulate attic — $2,000" tells you nothing. Insist on the details.
 
-For material-specific deep dives, check the guide to [blown-in insulation costs per square foot](/blog/blown-in-insulation-per-square-foot-cost-what-to-expect-in-2026/).
+For material-specific deep dives, check the guide to blown-in insulation costs per square foot.
 
 ## The Bottom Line
 

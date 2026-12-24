@@ -123,6 +123,6 @@ The federal heat pump tax credit ended for systems installed after December 31, 
 
 A malfunctioning heat pump can cause secondary damage if ignored. Refrigerant leaks can lead to frozen coils, which thaw and create [water damage](/blog/preventing-water-damage-a-practical-guide/). A failed condensate drain can flood areas around the air handler. Ice buildup on outdoor units in winter can damage the coils and surrounding structures.
 
-If you discover water damage from a heat pump failure, act quickly. The preventing water damage guide covers immediate steps. For serious incidents, [finding water damage remediation contractors](/blog/finding-good-water-damage-remediation-contractors-near-you/) explains how to get qualified help.
+If you discover water damage from a heat pump failure, act quickly. The preventing water damage guide covers immediate steps. For serious incidents, [finding water damage remediation contractors](/blog/water-damage-repair-diy-or-call-a-pro/) explains how to get qualified help.
 
 Building codes from the [International Code Council](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) govern HVAC installations and set minimum standards for safety and efficiency. When hiring contractors, verify they're familiar with current codes and will obtain necessary permits for major work.

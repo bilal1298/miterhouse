@@ -158,7 +158,7 @@ Most plumbing emergencies have warning signs you can catch during a 20-minute wa
 
 **Deal with slow drains early.** A slow drain is a clog that hasn't happened yet. Monthly enzymatic cleaner (Bio-Clean or Green Gobbler) keeps kitchen and bathroom drains flowing without damaging your pipes the way chemical drain cleaners do over time.
 
-**Know your water heater's age.** Tank water heaters last 8–12 years. If yours is approaching that window, budget for a replacement before it makes the decision for you. A water heater that fails proactively on your schedule costs far less than an emergency replacement. This is especially relevant if you're planning any larger projects — water heater replacement cost fits neatly into a [bathroom remodel cost breakdown](/blog/bathroom-remodel-cost-breakdown/) when you're already pulling permits.
+**Know your water heater's age.** Tank water heaters last 8–12 years. If yours is approaching that window, budget for a replacement before it makes the decision for you. A water heater that fails proactively on your schedule costs far less than an emergency replacement. This is especially relevant if you're planning any larger projects — water heater replacement cost fits neatly into a bathroom remodel cost breakdown when you're already pulling permits.
 
 **Insulate pipes in unheated spaces.** Foam pipe insulation runs under $1 per linear foot at any hardware store. Every exposed pipe in your garage, crawlspace, or exterior walls should be wrapped before the first freeze.
 

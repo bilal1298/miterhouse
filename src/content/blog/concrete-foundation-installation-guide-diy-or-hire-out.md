@@ -31,13 +31,13 @@ Rushing through backfill in lifts larger than 6–8 inches, or skipping the plat
 A single pour combining footing and slab into one unit. Edges are thicker (12–18 inches) to serve as the footing; the interior is a standard 4-inch slab.
 
 **Best for:** Garages, workshops, simple additions in areas without deep frost lines.
-**Cost:** $5–$9 per square foot. A [24×24 garage slab](/blog/replace-concrete-slab-cost-breakdown-real-numbers/): $2,900–$5,200.
+**Cost:** $5–$9 per square foot. A 24×24 garage slab: $2,900–$5,200.
 
 ### Stem Wall Foundation
 
 Separate poured footings with [concrete or block walls](/blog/poured-concrete-walls-pricing-guide-for-homeowners/) rising above grade, then a slab inside. The standard for most residential construction.
 
-**Best for:** [Home additions](/blog/home-additions-and-renovations-what-homeowners-should-know/), areas with frost requirements, sloped lots, crawl space construction.
+**Best for:** Home additions, areas with frost requirements, sloped lots, crawl space construction.
 **Cost:** $12–$25 per square foot. A 500-square-foot addition: $6,000–$12,500.
 
 ### Pier and Grade Beam

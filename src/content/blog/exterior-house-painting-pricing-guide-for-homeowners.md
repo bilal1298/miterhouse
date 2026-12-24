@@ -2,7 +2,7 @@
 title: "Exterior House Painting Costs $3K–$14K. Prep Decides Which"
 description: "Exterior painting costs $3,000–$14,000 for most homes. Here's what drives the price — siding type, prep work, paint quality — and where contractors cut corners."
 author: daniel-ware
-category: painting-walls
+category: "roofing-exterior"
 tags:
   - wall-repair
   - cost-guide
@@ -24,7 +24,7 @@ Painting the exterior of your home costs between $3,000 and $8,000 for a standar
 
 ## What Drives Exterior Painting Costs
 
-The price you pay breaks down into three main buckets: labor, materials, and prep work. [Labor usually accounts](/blog/labor-painting-cost-breakdown-real-numbers/) for 60 to 70 percent of the total. Materials — paint, primer, caulk, tape — run 20 to 30 percent. The remaining 10 to 20 percent covers prep-related items like power washing, scraping, and repairs.
+The price you pay breaks down into three main buckets: labor, materials, and prep work. Labor usually accounts for 60 to 70 percent of the total. Materials — paint, primer, caulk, tape — run 20 to 30 percent. The remaining 10 to 20 percent covers prep-related items like power washing, scraping, and repairs.
 
 Here is a rough breakdown for a 2,000-square-foot exterior surface area:
 
@@ -93,7 +93,7 @@ A DIY exterior paint job on a single-story ranch runs $600 to $1,500 in material
 
 ## Getting Accurate Quotes
 
-When you request [quotes from painting contractors](/blog/professional-painting-cost-what-to-expect-in-2026/), ask for itemized bids rather than a single lump sum. A detailed quote should list:
+When you request quotes from painting contractors, ask for itemized bids rather than a single lump sum. A detailed quote should list:
 
 - Square footage being painted
 - Number of coats (should be two minimum)

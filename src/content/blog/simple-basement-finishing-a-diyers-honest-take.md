@@ -167,6 +167,6 @@ Consider hiring a contractor for portions you are not confident about:
 
 Hiring out one or two trades while doing the rest yourself is a reasonable hybrid approach. You save the most money on framing, insulation, flooring, and painting — the labor-intensive but lower-skill tasks. The specialized trades (electrical, drywall finishing) are where professional skill makes the most visible difference.
 
-For contractor selection guidance, the [hiring guide](/blog/hiring-a-basement-finishing-contractor-red-flags-and-tips/) walks through the vetting process. And if you want to understand the full spectrum of finishing options before deciding on "simple," the basement finishing overview covers basic through high-end scopes.
+For contractor selection guidance, the [hiring guide](/blog/cost-to-finish-a-basement/) walks through the vetting process. And if you want to understand the full spectrum of finishing options before deciding on "simple," the basement finishing overview covers basic through high-end scopes.
 
 A simple basement finish is genuinely achievable as a DIY project. Just be honest with yourself about the time commitment — most people underestimate it by half — and do not skip the moisture check. Everything else is fixable. Moisture behind finished walls is not.

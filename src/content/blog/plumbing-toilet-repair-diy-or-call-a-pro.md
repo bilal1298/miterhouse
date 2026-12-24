@@ -2,7 +2,7 @@
 title: "Toilet Repairs You Can Do for $10–$50 in Parts"
 description: "Most toilet repairs cost $10–$50 in parts and under an hour, versus $150–$350 for a plumber. Running toilets, wax rings, weak flushes, and when to call a pro."
 author: daniel-ware
-category: kitchen-bath-remodeling
+category: "plumbing-electrical"
 tags:
   - plumbing
   - bathroom-remodel
@@ -86,7 +86,7 @@ A toilet that does not flush properly is frustrating and can have several causes
 
 **Outdated low-flow toilet:** Some early low-flow toilets from the mid-1990s genuinely do not flush well. The technology was not good yet. If you have one of these, replacement with a modern 1.28 GPF toilet is the real fix. Modern low-flow toilets flush noticeably better than even the old 3.5 gallon models.
 
-If you are already thinking about a bathroom refresh while the toilet is apart, the [budget bathroom remodel guide](/blog/budget-bathroom-remodel-ideas/) covers how to stretch your dollars across the whole room.
+If you are already thinking about a bathroom refresh while the toilet is apart, the budget bathroom remodel guide covers how to stretch your dollars across the whole room.
 
 ## Toilet Replacement: When Repair Is Not Enough
 
@@ -150,6 +150,6 @@ A few simple habits keep toilet repairs rare:
 - Clean rim jets yearly with vinegar to prevent mineral buildup
 - Tighten loose base bolts before they cause the toilet to rock and break the wax seal
 
-If you are dealing with toilet issues as part of a larger bathroom project, the guides on [walk-in shower remodel costs](/blog/walk-in-shower-remodel-cost/), [bathroom vanity installation](/blog/bathroom-vanity-installation-cost/), and [master bathroom remodel costs](/blog/master-bathroom-remodel-cost/) can help you plan the full scope of work.
+If you are dealing with toilet issues as part of a larger bathroom project, the guides on walk-in shower remodel costs, bathroom vanity installation, and master bathroom remodel costs can help you plan the full scope of work.
 
 Most toilet repairs are simple, the parts are inexpensive, and the satisfaction of fixing it yourself is real. Start with the simple stuff — flappers and fill valves — and work your way up to wax ring replacements as your confidence grows. Save the plumber's number for the jobs that involve drain pipes, subfloor damage, or anything that smells like it is coming from deeper in the system.

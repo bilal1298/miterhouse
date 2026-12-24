@@ -100,7 +100,7 @@ The stack is a critical system, and several repair scenarios justify professiona
 
 ## Connecting Issues
 
-Stack problems often overlap with other plumbing concerns. If you are experiencing slow drains that are isolated to a single fixture rather than system-wide, the issue is more likely a branch line clog — our guide on [drain unclogging](/blog/hot-water-unclog-drain-a-practical-guide/) covers that scenario. For general leak detection and repair downstream of the stack, see our [water leak repair guide](/blog/plumbing-water-leak-repair-guide-what-to-know/).
+Stack problems often overlap with other plumbing concerns. If you are experiencing slow drains that are isolated to a single fixture rather than system-wide, the issue is more likely a branch line clog — our guide on [drain unclogging](/blog/plumbing-drain-repair-diy-or-call-a-pro/) covers that scenario. For general leak detection and repair downstream of the stack, see our [water leak repair guide](/blog/plumbing-water-leak-repair-guide-what-to-know/).
 
 If you suspect a water pump issue is contributing to low pressure alongside stack venting problems, that is a separate system — check our [water pump repair guide](/blog/home-water-pump-repairs-a-homeowners-guide/) for troubleshooting.
 

@@ -26,7 +26,7 @@ A concrete pier foundation costs $200 to $600 per pier installed, with a standar
 
 ### Deck Piers
 
-The most common residential use. A [300-square-foot deck](/blog/building-a-deck-guide-a-practical-guide/) needs roughly 9 piers.
+The most common residential use. A 300-square-foot deck needs roughly 9 piers.
 
 **Sonotube piers (DIY-friendly):** $30–$80 per pier in materials. Dig the hole, set a cardboard form tube, pour concrete. Depth depends on your frost line — 36–48 inches in most northern states.
 
@@ -125,7 +125,7 @@ Pier foundations are remarkably low-maintenance once properly poured and cured. 
 - Grade beam cracks wider than 1/4 inch or showing displacement (hairline cracks are normal)
 - Drainage changes from new construction or landscaping that redirect water toward or away from piers
 
-If your [insulation needs upgrading](/blog/blown-in-insulation-per-square-foot-cost-what-to-expect-in-2026/) in a pier-and-beam home, the open space underneath makes access easy — one of the practical benefits of this foundation type.
+If your [insulation needs upgrading](/blog/attic-insulation-cost-what-to-expect-in-2026/) in a pier-and-beam home, the open space underneath makes access easy — one of the practical benefits of this foundation type.
 
 ## Getting Accurate Quotes
 

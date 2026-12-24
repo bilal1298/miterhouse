@@ -108,7 +108,7 @@ First-time furnace or baseboard heater startup each fall often produces a burnin
 
 ### Kitchen
 
-The kitchen draws more power than any other room, and [remodels](/blog/contractor-to-remodel-kitchen-what-to-know/) often reveal pre-existing wiring issues. Check behind and under the range (especially electric), the dishwasher connection, all countertop outlets, the garbage disposal connection, and the range hood or microwave fan motor.
+The kitchen draws more power than any other room, and remodels often reveal pre-existing wiring issues. Check behind and under the range (especially electric), the dishwasher connection, all countertop outlets, the garbage disposal connection, and the range hood or microwave fan motor.
 
 ### Bathroom
 
@@ -124,7 +124,7 @@ Extension cords and power strips are the usual problem. A space heater plugged i
 
 ### Basement and Utility Areas
 
-The breaker panel, electric water heater or [boiler](/blog/electric-boiler-repair-guide-what-to-know/), furnace blower motor, and sump pump are all potential sources. Also check for DIY wiring from previous owners — improper connections are a leading cause of compound problems, especially when [water damage](/blog/finding-good-water-damage-remediation-contractors-near-you/) and electrical faults interact.
+The breaker panel, electric water heater or [boiler](/blog/electric-boiler-repair-guide-what-to-know/), furnace blower motor, and sump pump are all potential sources. Also check for DIY wiring from previous owners — improper connections are a leading cause of compound problems, especially when [water damage](/blog/water-damage-repair-diy-or-call-a-pro/) and electrical faults interact.
 
 ## What the Electrician Will Do
 

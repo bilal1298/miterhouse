@@ -75,7 +75,7 @@ If you do drill into an active cable, do not pull the drill bit out. Turn off th
 
 ### Renovations and Demolition
 
-When opening walls for remodeling, turn off all breakers that might feed cables in the demolition zone. Then test with a non-contact voltage tester before cutting into drywall. During [kitchen remodeling](/blog/kitchen-plumbing-remodel-a-diyers-honest-take/) or [bathroom remodels](/blog/diy-bathroom-remodel-cost/), you will encounter active cables running to outlets, lighting, and hardwired appliances.
+When opening walls for remodeling, turn off all breakers that might feed cables in the demolition zone. Then test with a non-contact voltage tester before cutting into drywall. During kitchen remodeling or bathroom remodels, you will encounter active cables running to outlets, lighting, and hardwired appliances.
 
 The challenge during renovations is that cables from multiple circuits may pass through the same wall cavity. Turning off one breaker does not guarantee every cable in that wall is dead. Test each cable individually.
 

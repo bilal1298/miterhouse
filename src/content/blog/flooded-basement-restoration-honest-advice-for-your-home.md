@@ -22,7 +22,7 @@ draft: false
 
 A flooded basement creates a situation where the decisions you make in the first 24 to 48 hours determine whether restoration costs $2,000 or $20,000. The immediate priority is removing water and starting the drying process. Everything else — restoration, repairs, preventing future floods — comes after the space is dry.
 
-The three biggest decisions that shape your final bill: handle extraction yourself or call a [water damage remediation company](/blog/finding-good-water-damage-remediation-contractors-near-you/), which materials to save versus demolish, and whether to file insurance or pay out of pocket. Here's how to make each one.
+The three biggest decisions that shape your final bill: handle extraction yourself or call a [water damage remediation company](/blog/water-damage-repair-diy-or-call-a-pro/), which materials to save versus demolish, and whether to file insurance or pay out of pocket. Here's how to make each one.
 
 ## The First 24 Hours
 
@@ -148,6 +148,6 @@ Once you've restored the basement, invest in prevention:
 
 **Interior French drain system.** For basements with chronic hydrostatic pressure issues, an interior French drain with a sump pump is the definitive solution. Cost: $5,000 to $12,000 for a full perimeter system.
 
-For additional context on basement projects, see our guides on [hiring a basement finishing contractor](/blog/hiring-a-basement-finishing-contractor-red-flags-and-tips/) and the [real deal on finishing basements](/blog/the-real-deal-on-finishing-basement/). Check [FEMA](https://www.fema.gov/) flood maps for your area and review [EPA radon guidelines](https://www.epa.gov/radon) before rebuilding, and factor in [DOE insulation recommendations](https://www.energy.gov/energysaver/insulation) for below-grade spaces.
+For additional context on basement projects, see our guides on [hiring a basement finishing contractor](/blog/cost-to-finish-a-basement/) and the [real deal on finishing basements](/blog/cost-to-finish-a-basement/). Check [FEMA](https://www.fema.gov/) flood maps for your area and review [EPA radon guidelines](https://www.epa.gov/radon) before rebuilding, and factor in [DOE insulation recommendations](https://www.energy.gov/energysaver/insulation) for below-grade spaces.
 
 A flooded basement feels like a disaster, and in the moment, it is. But with prompt action, proper drying, and smart rebuilding choices, you can restore the space and make it more resilient than it was before the flood.

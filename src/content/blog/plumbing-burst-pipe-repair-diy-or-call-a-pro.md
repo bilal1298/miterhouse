@@ -75,7 +75,7 @@ Material cost: under $10 for a coupling and solder. The torch kit runs $30 to $5
 
 Some situations are not DIY territory, even for experienced homeowners.
 
-**Main water line breaks.** Anything between the meter and your house usually requires a licensed plumber, and many municipalities require a permit for work on the main. Expect to pay $500 to $2,500 for [main line repair](/blog/master-plumbing-repair-diy-or-call-a-pro/) depending on depth, pipe material, and how much digging is involved.
+**Main water line breaks.** Anything between the meter and your house usually requires a licensed plumber, and many municipalities require a permit for work on the main. Expect to pay $500 to $2,500 for [main line repair](/blog/sewer-plumbing-repair-guide-what-to-know/) depending on depth, pipe material, and how much digging is involved.
 
 **Pipes inside finished walls or ceilings.** You can absolutely repair the pipe itself, but accessing it means cutting drywall, possibly rerouting around framing, and then patching everything back together. A plumber charges $200 to $600 for the pipe repair portion; the drywall and paint repair adds $300 to $800 on top.
 

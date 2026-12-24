@@ -145,6 +145,6 @@ If you have shut down the water heater for a vacation home or extended absence:
 3. Check all visible connections for drips after the tank is full and pressurized.
 4. Light using the steps above and monitor the first full heating cycle — listen for unusual sounds and check for leaks around the drain valve and connections.
 
-For ongoing water heater maintenance and leak issues, check the guides on [blow off valve leaking](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/) and [water heater repair options](/blog/water-heater-plano-repair-diy-or-call-a-pro/).
+For ongoing water heater maintenance and leak issues, check the guides on [blow off valve leaking](/blog/water-heater-blow-off-valve-leaking-a-practical-guide/) and [water heater repair options](/blog/how-often-should-i-flush-my-water-heater-honest-guide/).
 
 Turning on a gas water heater is a basic homeowner skill that saves you a $100+ service call every time you need it. Learn the process for your specific model, respect the safety steps, and keep a long-reach lighter in the utility closet.

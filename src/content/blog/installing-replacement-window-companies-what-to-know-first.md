@@ -23,7 +23,7 @@ draft: false
 
 Replacement window installation companies range from national brands with billion-dollar marketing budgets to two-person local outfits working from a van. Both ends of that spectrum can deliver quality work, and both can leave you with problems. The difference is knowing how to evaluate them before signing anything.
 
-A typical homeowner spends $8,000 to $20,000 on a whole-house window replacement. That is a significant investment, and the installation company you choose determines whether those windows perform for 25+ years or [start failing](/blog/when-to-replace-window-elgin-signs-and-costs/) within 5.
+A typical homeowner spends $8,000 to $20,000 on a whole-house window replacement. That is a significant investment, and the installation company you choose determines whether those windows perform for 25+ years or [start failing](/blog/professional-window-replacement-full-planning-guide/) within 5.
 
 ## How Replacement Window Installation Companies Work
 

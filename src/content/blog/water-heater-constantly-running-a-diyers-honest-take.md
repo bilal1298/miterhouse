@@ -99,6 +99,6 @@ If your water heater is 10+ years old, runs constantly, and none of the above fi
 
 The crossover point where repair stops making sense is roughly when repair costs exceed 50% of a new unit. At that point, a new water heater with modern insulation and efficiency pays for itself within a few years through reduced energy costs.
 
-Check out our guides on water heater issues that keep running and [common plumbing repairs](/blog/plumbing-repair-diy-or-call-a-pro/) for more troubleshooting resources. And if you notice the heater running constantly alongside any leaking, address the [leak first](/blog/is-it-normal-for-water-heater-to-leak-honest-guide/) — water damage from a failing water heater can cost far more than the heater itself.
+Check out our guides on water heater issues that keep running and [common plumbing repairs](/blog/when-to-call-a-plumber-vs-diy/) for more troubleshooting resources. And if you notice the heater running constantly alongside any leaking, address the [leak first](/blog/is-it-normal-for-water-heater-to-leak-honest-guide/) — water damage from a failing water heater can cost far more than the heater itself.
 
 Start with the free fixes: check the thermostat, look for leaks, and flush the sediment. You may solve the problem without spending a dime. If those do not work, the diagnostic steps above will at least tell you exactly what your plumber needs to fix, saving you the cost of an exploratory service call.

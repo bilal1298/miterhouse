@@ -2,7 +2,7 @@
 title: "What Your 1980s Home Is Hiding (And How to Fix It)"
 description: "Polybutylene pipes, aluminum wiring, and popcorn ceilings — 1980s homes come loaded with ticking clocks. Here's what to attack first and what's safe to ignore."
 author: daniel-ware
-category: kitchen-bath-remodeling
+category: "plumbing-electrical"
 tags:
   - home-renovation
   - home-improvement
@@ -96,7 +96,7 @@ Work through this list in order of impact:
 4. New flooring over the old vinyl if you're not doing a full gut. 12x24 porcelain tile in a light gray runs $2–$4 per square foot in material. Use Schluter Ditra uncoupling membrane if you're tiling over wood subfloor.
 5. Swap the builder-grade frameless mirror for a framed mirror or a large rectangular mirror with a thin black or brushed-nickel frame.
 
-For a full cost breakdown by bathroom size and scope, the [bathroom remodel cost breakdown](/blog/bathroom-remodel-cost-breakdown/) covers every line item. And if your bathroom is one of several you're planning to update, the [budget bathroom remodel ideas](/blog/budget-bathroom-remodel-ideas/) post has specific product picks at three price points.
+For a full cost breakdown by bathroom size and scope, the bathroom remodel cost breakdown covers every line item. And if your bathroom is one of several you're planning to update, the budget bathroom remodel ideas post has specific product picks at three price points.
 
 ## The Right Renovation Order
 

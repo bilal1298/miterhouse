@@ -117,7 +117,7 @@ These are national installed ranges for hiring the work out. Painting figures co
 | New mid-grade vinyl, installed | $5.50–$8.50 | $11,000–$17,000 before tear-off |
 | New vinyl, full range | $4–$12 | $8,000–$24,000 before tear-off |
 
-Don't expect vinyl to be the cheap surface to paint. There's less scraping, but the washing and masking are the same, a two-story house still needs ladders or staging, and in This Old House's figures vinyl prices higher per square foot than wood. The [exterior house painting price guide](/blog/exterior-house-painting-pricing-guide-for-homeowners/) breaks down what moves a painting bid, and the [labor side of a paint quote](/blog/labor-painting-cost-breakdown-real-numbers/) explains why prep hours dominate.
+Don't expect vinyl to be the cheap surface to paint. There's less scraping, but the washing and masking are the same, a two-story house still needs ladders or staging, and in This Old House's figures vinyl prices higher per square foot than wood. The [exterior house painting price guide](/blog/exterior-house-painting-pricing-guide-for-homeowners/) breaks down what moves a painting bid, and the labor side of a paint quote explains why prep hours dominate.
 
 Here's the trade-off most cost comparisons skip. Vinyl's selling point is that it never needs paint. Once you paint it, you're on a repaint cycle for the life of the siding, the same as a wood house. If your siding is mid-life and you plan to stay 20 years, price two or three paint jobs against one re-side before you decide.
 

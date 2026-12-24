@@ -123,7 +123,7 @@ Don't touch gas lines. Any modification, extension, or repair requires a license
 
 This is what catches DIYers during bathroom renovations. Moving a toilet 12 inches, adding a second sink, or relocating a shower drain all involve cutting into the drain-waste-vent system—a network that requires a precise 1/4-inch-per-foot slope, proper venting, and permits in almost every municipality.
 
-If you're budgeting a [DIY bathroom remodel](/blog/diy-bathroom-remodel-cost/) and considering repositioning fixtures, rough-in costs are where the budget most often blows past estimates. The fixture itself is the visible line item; the drain relocation underneath it is where the real money goes. A more complete look at what you're getting into is in this [bathroom remodel cost breakdown](/blog/bathroom-remodel-cost-breakdown/).
+If you're budgeting a DIY bathroom remodel and considering repositioning fixtures, rough-in costs are where the budget most often blows past estimates. The fixture itself is the visible line item; the drain relocation underneath it is where the real money goes. A more complete look at what you're getting into is in this bathroom remodel cost breakdown.
 
 **Plumber cost:** $500–$3,000+ depending on what's involved.
 

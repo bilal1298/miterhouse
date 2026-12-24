@@ -2,7 +2,7 @@
 title: "Replace a Toilet Shut-Off Valve in an Hour for Under $30"
 description: "A toilet shut-off valve swap takes 30–60 minutes and $10–$30 in parts, versus $100–$250 for a plumber. Valve types, the install, and when to call a pro."
 author: daniel-ware
-category: kitchen-bath-remodeling
+category: "plumbing-electrical"
 tags:
   - water-damage
   - bathroom-remodel

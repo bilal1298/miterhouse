@@ -2,7 +2,7 @@
 title: "Water Stains on Drywall Need Shellac Primer, Not Paint"
 description: "Regular paint won't cover water stains — you need shellac-based primer first. But before you prime, find and fix the leak or the stain will be back within weeks."
 author: daniel-ware
-category: painting-walls
+category: "painting-walls"
 tags:
   - wall-repair
   - water-damage
@@ -113,11 +113,11 @@ If the drywall failed the firmness test, here is the replacement process.
 1. Cut out the damaged section. Go past the visible damage by at least 6 inches on each side. Use the moisture meter to confirm you are cutting into dry drywall.
 2. Inspect the framing behind it. Look for mold, rot, or ongoing moisture. This is your one chance to see what is happening inside the wall. If framing is compromised, that needs attention before the new drywall goes up.
 3. Let the cavity dry completely if any moisture remains. A fan blowing into the open cavity speeds this up.
-4. Install the new drywall piece, tape the seams, and apply compound in layers. For detailed patching instructions, see the [drywall repair guide](/blog/drywall-repair-diy-or-call-a-pro/).
+4. Install the new drywall piece, tape the seams, and apply compound in layers. For detailed patching instructions, see the drywall repair guide.
 5. Prime the entire repaired area (not just the seams) with stain-blocking primer.
 6. Paint to match.
 
-For larger sections of water-damaged drywall, especially on ceilings, hiring a [drywall professional](/blog/drywall-professional-repairs-a-homeowners-guide/) is worth considering. Overhead drywall work is physically demanding and getting seams smooth requires practice.
+For larger sections of water-damaged drywall, especially on ceilings, hiring a drywall professional is worth considering. Overhead drywall work is physically demanding and getting seams smooth requires practice.
 
 ## Mold Considerations
 

@@ -100,7 +100,7 @@ How you handle the repair affects your insurance claim:
 
 **Know what is covered.** Sudden and accidental water damage (burst pipes, appliance failures) is usually covered. Gradual damage from neglected maintenance, slow leaks, and external flooding usually is not. Flood damage requires separate flood insurance.
 
-**Get professional estimates even if you DIY.** Having a [professional restoration company](/blog/finding-good-water-damage-remediation-contractors-near-you/) provide an estimate establishes the scope of damage for your claim, even if you do the work yourself. Some insurers require professional estimates regardless.
+**Get professional estimates even if you DIY.** Having a professional restoration company provide an estimate establishes the scope of damage for your claim, even if you do the work yourself. Some insurers require professional estimates regardless.
 
 ## A Practical Repair Sequence
 

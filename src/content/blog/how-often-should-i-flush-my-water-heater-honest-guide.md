@@ -84,7 +84,7 @@ This is a beginner-friendly DIY task. No special skills needed, just a hose and 
 
 ## Troubleshooting Common Problems
 
-**The drain valve won't open or is stuck.** On heaters that have never been flushed, the plastic drain valve can seize. Don't force it — the valve can snap off, releasing 40+ gallons of hot water. Try gently working it back and forth. If it won't budge, call a [plumber for help](/blog/plumbing-repair-diy-or-call-a-pro/).
+**The drain valve won't open or is stuck.** On heaters that have never been flushed, the plastic drain valve can seize. Don't force it — the valve can snap off, releasing 40+ gallons of hot water. Try gently working it back and forth. If it won't budge, call a [plumber for help](/blog/when-to-call-a-plumber-vs-diy/).
 
 **The drain valve leaks after you close it.** A small amount of dripping after the first flush is common as sediment prevents a complete seal. Try opening and closing the valve several times to clear debris. If it keeps leaking, cap the valve with a brass hose cap ($3 at any hardware store) and plan to replace the valve next time you drain the tank.
 
@@ -104,7 +104,7 @@ Check the anode rod every 3 to 5 years by removing it from the top of the heater
 
 If your heater is over 8 years old and has never been flushed, proceed with caution. Years of sediment buildup can be so thick that it blocks the drain valve entirely. Aggressive flushing at this point can also dislodge chunks of sediment that damage the drain valve or clog pipes.
 
-For neglected heaters, a [professional plumber](/blog/emergency-plumbing-repairs-a-homeowners-guide/) can perform a more thorough cleaning using a deliming solution and a shop vacuum to extract sediment through the drain valve opening. This costs $100 to $250 but can salvage a heater that's otherwise heading for early failure.
+For neglected heaters, a [professional plumber](/blog/24-hour-plumbing-repair-diy-or-call-a-pro/) can perform a more thorough cleaning using a deliming solution and a shop vacuum to extract sediment through the drain valve opening. This costs $100 to $250 but can salvage a heater that's otherwise heading for early failure.
 
 Per [NFPA electrical safety codes](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70), always ensure your water heater's electrical connections are properly grounded and that you follow the manufacturer's shutdown procedure before performing any maintenance.
 

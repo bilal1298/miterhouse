@@ -127,7 +127,7 @@ Here are realistic total costs for the most common gas valve replacement jobs:
 | Permit | $75–$150 |
 | **Total** | **$505–$1,000** |
 
-If you're bundling gas valve work with a larger [kitchen remodel](/blog/estimated-remodel-kitchen-cost-breakdown-real-numbers/) or [plumbing project](/blog/plumbing-pipe-repair-diy-or-call-a-pro/), you can often negotiate a lower labor rate since the plumber is already on site.
+If you're bundling gas valve work with a larger kitchen remodel or [plumbing project](/blog/plumbing-burst-pipe-repair-diy-or-call-a-pro/), you can often negotiate a lower labor rate since the plumber is already on site.
 
 ## Emergency Situations
 

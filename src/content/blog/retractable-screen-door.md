@@ -140,5 +140,5 @@ Two checks before you drill:
 
 **Consider a bigger fix if:**
 
-- You're really trying to screen a whole porch or patio. A [screen room or patio enclosure](/blog/patio-enclosure-builders-honest-advice-for-your-home/) handles that better than door screens.
+- You're really trying to screen a whole porch or patio. A screen room or patio enclosure handles that better than door screens.
 - Your entry door is leaky, warped or rotting. Put the money toward [replacing the front door](/blog/front-door-replacement-cost/), decide [whether fiberglass or steel suits your climate](/blog/fiberglass-vs-steel-front-door/), and add a screen later.

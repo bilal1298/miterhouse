@@ -114,4 +114,4 @@ Clean the gutters thoroughly before installation. Secure each section with the f
 
 Work in sections, fully completing and securing each before moving to the next. Test each section by pouring a bucket of water into the gutter at the far end from the downspout and watching the flow.
 
-If a new deck is on the list too, the [deck building cost guide](/blog/deck-building-cost-what-to-expect-in-2026/) is worth reading before you finalize downspout locations — you don't want one draining onto the new boards.
+If a new deck is on the list too, the deck building cost guide is worth reading before you finalize downspout locations — you don't want one draining onto the new boards.

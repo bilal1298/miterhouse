@@ -124,7 +124,7 @@ Get at least three quotes from [different companies](/blog/installing-replacemen
 - **Understand their payment terms.** A deposit of 30–50% is standard for custom-ordered windows. Final payment should be due upon completion and your satisfaction.
 - **Ask about their process for surprises.** What happens if they open the wall and find rot or structural issues? How is that priced and communicated?
 
-For related window and door projects in your area, see our guides on [window replacement timing](/blog/when-to-replace-window-naperville-signs-and-costs/) and [working with local window contractors](/blog/replacing-local-contractors-window-what-it-costs-and-takes/).
+For related window and door projects in your area, see our guides on [window replacement timing](/blog/professional-window-replacement-full-planning-guide/) and [working with local window contractors](/blog/installing-replacement-window-companies-what-to-know-first/).
 
 ## Energy Savings: Setting Realistic Expectations
 

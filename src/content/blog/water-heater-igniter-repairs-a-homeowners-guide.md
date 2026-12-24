@@ -94,7 +94,7 @@ HSI replacement requires slightly more care due to the fragility of the element.
 
 ## When to Call a Professional
 
-Igniter replacement is DIY-appropriate in many cases, but call a [licensed plumber or HVAC tech](/blog/plumbing-repair-diy-or-call-a-pro/) when:
+Igniter replacement is DIY-appropriate in many cases, but call a [licensed plumber or HVAC tech](/blog/when-to-call-a-plumber-vs-diy/) when:
 
 - You smell gas at any point during diagnosis or repair. Leave the area, do not flip any switches, and call your gas utility's emergency line.
 - The problem persists after replacing the igniter. The [gas control valve](/blog/gas-valve-replacement-cost-breakdown-real-numbers/) itself may be faulty, and this is not a DIY-safe replacement on most models.

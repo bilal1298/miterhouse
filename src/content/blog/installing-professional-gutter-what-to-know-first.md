@@ -126,7 +126,7 @@ Gutters are one piece of the water management puzzle. The [EPA's WaterSense prog
 
 Downspouts should discharge onto splash blocks, into drainage tiles, or into a rain barrel system — anywhere that [moves water away from the foundation](/blog/preventing-water-damage-a-practical-guide/). Discharging downspouts directly against the house is as damaging as having no gutters at all.
 
-If you are also considering fencing that intersects with your drainage paths, planning gutter discharge before fencing goes up avoids conflicts. The [chain link fence installation guide](/blog/chain-link-fence-installation-costs-and-tips/) and [cedar fence installation guide](/blog/cedar-fence-installation-guide-diy-or-hire-out/) cover installation considerations that overlap with drainage planning.
+If you are also considering fencing that intersects with your drainage paths, planning gutter discharge before fencing goes up avoids conflicts. The chain link fence installation guide and cedar fence installation guide cover installation considerations that overlap with drainage planning.
 
 ## When to Replace vs. Repair
 

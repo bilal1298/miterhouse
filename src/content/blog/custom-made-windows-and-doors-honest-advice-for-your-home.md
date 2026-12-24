@@ -31,7 +31,7 @@ Most projects don't need custom. Stock sizes cover the vast majority of resident
 
 **You genuinely need custom when:**
 - Rough openings are non-standard sizes (common in pre-1950 homes)
-- You're matching existing historic windows for [historic district preservation rules](/blog/when-to-replace-window-elgin-signs-and-costs/)
+- You're matching existing historic windows for [historic district preservation rules](/blog/professional-window-replacement-full-planning-guide/)
 - The design calls for unusual shapes — arched tops, trapezoids, octagons
 - You need specific performance ratings (impact-rated, extreme climate, sound reduction) unavailable in stock
 - An oversized opening exceeds standard manufacturing limits
@@ -81,7 +81,7 @@ Custom lead times run 4–12 weeks, with some specialty manufacturers quoting 16
 
 ## Energy Efficiency: Where Custom Can Pay Back
 
-Custom lets you specify exact glass packages for your climate. [Triple-pane glass](/blog/vermont-window-replacement-full-planning-guide/) with argon fill and Low-E coatings cuts heat loss through windows by 30–50% compared to old single-pane units in cold climates. In hot climates, specifying a low solar heat gain coefficient (SHGC) reduces cooling costs.
+Custom lets you specify exact glass packages for your climate. [Triple-pane glass](/blog/professional-window-replacement-full-planning-guide/) with argon fill and Low-E coatings cuts heat loss through windows by 30–50% compared to old single-pane units in cold climates. In hot climates, specifying a low solar heat gain coefficient (SHGC) reduces cooling costs.
 
 Realistic payback period on premium glazing: 10–20 years depending on energy costs and how bad the existing windows were. Don't believe "pays for itself in five years" — that math rarely works for windows. The [IRC](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) sets minimum energy performance requirements, but custom lets you exceed those minimums where it matters most.
 

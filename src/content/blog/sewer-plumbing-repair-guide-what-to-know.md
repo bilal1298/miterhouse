@@ -20,7 +20,7 @@ faq:
 draft: false
 ---
 
-Sewer plumbing repair is one of the most expensive and disruptive home repairs you can face, ranging from a $200 drain cleaning to a $15,000 [full line replacement](/blog/master-plumbing-repair-diy-or-call-a-pro/). The good news is that a $150 to $300 camera inspection will tell you exactly what you are dealing with before anyone starts digging. Never authorize major sewer work without one.
+Sewer plumbing repair is one of the most expensive and disruptive home repairs you can face, ranging from a $200 drain cleaning to a $15,000 full line replacement. The good news is that a $150 to $300 camera inspection will tell you exactly what you are dealing with before anyone starts digging. Never authorize major sewer work without one.
 
 Here are the common types of sewer problems, what each repair costs, and how to avoid paying more than you should.
 
@@ -155,6 +155,6 @@ After a sewer repair, maintenance prevents repeat issues:
 - **Do not plant trees within 10 feet of the sewer line.** If existing trees are near the line, root barriers ($500 to $1,000 installed) can redirect growth.
 - **Do not flush anything but toilet paper.** So-called "flushable" wipes do not break down and are a leading cause of sewer blockages.
 
-For related topics, see our guides on [plumbing repair](/blog/plumbing-repair-diy-or-call-a-pro/), hiring plumbing companies, and [emergency plumbing](/blog/emergency-plumbing-repairs-a-homeowners-guide/). Sewer problems often overlap with other plumbing issues, and understanding the full picture helps you make informed decisions.
+For related topics, see our guides on [plumbing repair](/blog/when-to-call-a-plumber-vs-diy/), hiring plumbing companies, and [emergency plumbing](/blog/24-hour-plumbing-repair-diy-or-call-a-pro/). Sewer problems often overlap with other plumbing issues, and understanding the full picture helps you make informed decisions.
 
 A sewer repair is never pleasant, but armed with a camera inspection and three competitive quotes, you can handle it without getting taken for a ride.

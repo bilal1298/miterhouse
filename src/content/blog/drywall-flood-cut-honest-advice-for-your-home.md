@@ -2,7 +2,7 @@
 title: "Flood-Cut Drywall Right or Pay for Mold Remediation Later"
 description: "A flood cut removes drywall 24 inches above the water line. Seal the wall too soon and you'll spend thousands on mold remediation instead of $500 on patience."
 author: daniel-ware
-category: painting-walls
+category: "painting-walls"
 tags:
   - wall-repair
   - drywall
@@ -95,7 +95,7 @@ With wall cavities exposed, inspect every stud, bottom plate, and blocking piece
 
 Treat exposed framing with a borate-based antimicrobial like Bora-Care or Tim-Bor. These penetrate wood and provide long-term mold and rot prevention.
 
-If the bottom plate is severely deteriorated, it needs replacement. That's structural work — if you're not comfortable with it, a [contractor](/blog/drywall-professional-repairs-a-homeowners-guide/) earns their fee here.
+If the bottom plate is severely deteriorated, it needs replacement. That's structural work — if you're not comfortable with it, a contractor earns their fee here.
 
 ### Step 6: Dry Everything (The Step That Matters Most)
 
@@ -136,7 +136,7 @@ For taping and finishing technique, the [ceiling repair guide](/blog/drywall-cei
 
 ## Insurance Documentation
 
-If the flooding was from a covered event, photograph everything: the standing water, the [water damage](/blog/drywall-repair-diy-or-call-a-pro/) before demo, the exposed cavities, moisture meter readings, treated framing, and the completed repair. Your adjuster needs this timeline to process the claim.
+If the flooding was from a covered event, photograph everything: the standing water, the water damage before demo, the exposed cavities, moisture meter readings, treated framing, and the completed repair. Your adjuster needs this timeline to process the claim.
 
 Professional restoration companies provide certified documentation that insurance carriers accept without dispute — one reason their higher cost is sometimes the cheaper option in the long run.
 

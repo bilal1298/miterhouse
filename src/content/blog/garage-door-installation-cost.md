@@ -141,7 +141,7 @@ What this means for your quote:
 3. A wind-rated door comes with heavier struts, reinforced tracks and specific mounting hardware. It costs more than the same model without the rating, and the installation has to follow the tested method exactly. Don't let anyone install a wind-rated door with the old track brackets.
 4. Expect a permit. Coastal jurisdictions commonly require one for garage door replacement, along with an inspection.
 
-The same logic applies to your windows. If you're in Florida and pricing both, [how impact glass and Florida code shape window replacement](/blog/window-deltona-replacement-full-planning-guide/) covers the window side.
+The same logic applies to your windows. If you're in Florida and pricing both, [how impact glass and Florida code shape window replacement](/blog/professional-window-replacement-full-planning-guide/) covers the window side.
 
 ## Is a new garage door a good investment?
 

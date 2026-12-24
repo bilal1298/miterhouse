@@ -42,7 +42,7 @@ If you hire an electrician, expect to pay $200-$500 for a simple breaker install
 
 The breaker itself costs $10-$40. The wire (6/3 NM-B for a 50-amp circuit, for example) costs $2-$5 per foot. Labor is the primary cost driver.
 
-If you are adding a 240V circuit as part of a larger renovation, coordinating with other electrical work saves on the electrician's trip charge and mobilization. Our [home additions and renovations](/blog/home-additions-and-renovations-what-homeowners-should-know/) guide covers how to bundle electrical scope into bigger projects.
+If you are adding a 240V circuit as part of a larger renovation, coordinating with other electrical work saves on the electrician's trip charge and mobilization. Our home additions and renovations guide covers how to bundle electrical scope into bigger projects.
 
 ## Panel Capacity: The First Thing to Check
 
@@ -121,7 +121,7 @@ Most jurisdictions require an electrical permit for adding a new circuit. The pe
 
 Inspectors check wire sizing, breaker rating, connection quality, grounding, and NEC compliance. They also verify that the panel has adequate capacity for the new load. Passing inspection is not just a formality — it confirms your installation is safe.
 
-Our [sustainable home renovation](/blog/sustainable-home-renovation-what-homeowners-should-know/) guide covers how electrical upgrades fit into larger home electrification projects, which is relevant if you are adding a 240V circuit for a heat pump or EV charger.
+Our sustainable home renovation guide covers how electrical upgrades fit into larger home electrification projects, which is relevant if you are adding a 240V circuit for a heat pump or EV charger.
 
 ## Common 240V Circuit Applications
 
@@ -137,7 +137,7 @@ Here are the most common reasons homeowners add 240V circuits, with specific req
 
 **Workshop equipment:** 20A-50A depending on the equipment. A table saw, welder, or air compressor may each need a dedicated 240V circuit.
 
-For help deciding which projects are DIY-appropriate versus professional-only, our guide on [kitchen renovation services](/blog/kitchen-remodel-services-a-practical-guide/) covers similar scope-of-work decisions in a kitchen context.
+For help deciding which projects are DIY-appropriate versus professional-only, our guide on kitchen renovation services covers similar scope-of-work decisions in a kitchen context.
 
 ## The Bottom Line
 

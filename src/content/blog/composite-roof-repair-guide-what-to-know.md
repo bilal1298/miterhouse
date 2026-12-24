@@ -85,7 +85,7 @@ This isn't a single number — it's a combination of factors:
 
 Roof repair contractors are abundant, which means quality varies wildly. Here's how to filter:
 
-**Demand a proper inspection.** A contractor should [get on the roof](/blog/roof-tile-inspection-honest-advice-for-your-home/) (or use a drone for steep or fragile roofs) and document specific damage. A quote based on a ground-level glance is guesswork — and usually guesses high.
+**Demand a proper inspection.** A contractor should [get on the roof](/blog/cracked-roof-tile-a-practical-guide/) (or use a drone for steep or fragile roofs) and document specific damage. A quote based on a ground-level glance is guesswork — and usually guesses high.
 
 **Ask about the repair warranty.** Reputable contractors warranty repair work for 1–5 years. If the same leak returns within the warranty period, they fix it at no charge.
 

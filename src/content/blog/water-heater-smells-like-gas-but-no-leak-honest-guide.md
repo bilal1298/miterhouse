@@ -124,7 +124,7 @@ According to the [Department of Energy](https://www.energy.gov/energysaver/water
 
 If your water heater is over 10 years old and you are dealing with gas smell issues, run the math on repair versus replacement. A new gas water heater installed costs $1,200–$2,500. If the gas valve is failing, the burner is corroded, and the vent system needs updates, repair costs can approach 50–75% of a new unit — and the old tank is still aging.
 
-For a deeper look at water heater replacement and ongoing issues, check our guide on [water heater repair decisions](/blog/water-heater-plano-repair-diy-or-call-a-pro/) and water heaters running constantly.
+For a deeper look at water heater replacement and ongoing issues, check our guide on [water heater repair decisions](/blog/how-often-should-i-flush-my-water-heater-honest-guide/) and water heaters running constantly.
 
 ## The Key Takeaway
 

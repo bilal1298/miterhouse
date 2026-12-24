@@ -136,4 +136,4 @@ The [American Wood Council](https://www.awc.org/) provides structural guidelines
 
 Permits are usually required for a full re-roof. Check with your local building department before starting. Some jurisdictions require engineered drawings for metal roofing installations, particularly in high-wind zones.
 
-If you are planning exterior improvements alongside roofing, the [gutter guard guide](/blog/gutter-guard-installation-per-linear-foot-cost-what-to/) cover complementary outdoor projects, and the [tile roof inspection guide](/blog/roof-tile-inspection-honest-advice-for-your-home/) addresses material durability considerations similar to those in metal roofing selection.
+If you are planning exterior improvements alongside roofing, the [gutter guard guide](/blog/gutter-guard-installation-per-linear-foot-cost-what-to/) cover complementary outdoor projects, and the [tile roof inspection guide](/blog/cracked-roof-tile-a-practical-guide/) addresses material durability considerations similar to those in metal roofing selection.

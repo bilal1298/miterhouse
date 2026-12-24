@@ -41,7 +41,7 @@ For a 1,200-square-foot attic targeting R-49: $1,200 to $3,000 installed.
 ### Blown-In Fiberglass
 **$1.25 to $3.00 per square foot installed**
 
-A [slight premium over cellulose](/blog/blown-in-insulation-per-square-foot-cost-what-to-expect-in-2026/). Fiberglass manufacturers have kept prices competitive, and the lighter weight makes installation slightly faster in some configurations.
+A [slight premium over cellulose](/blog/attic-insulation-cost-what-to-expect-in-2026/). Fiberglass manufacturers have kept prices competitive, and the lighter weight makes installation slightly faster in some configurations.
 
 For a 1,200-square-foot attic targeting R-49: $1,500 to $3,600 installed.
 
@@ -123,4 +123,4 @@ The [Energy Star program](https://www.energystar.gov/) provides a directory of c
 
 Professional timelines assume the prep work (clearing the attic, protecting the home) has been done. Add 2 to 4 hours for setup and cleanup.
 
-For homeowners planning insulation as part of a larger project, the [basement finishing guide](/blog/the-real-deal-on-finishing-basement/) integrates insulation into the full renovation scope, and the [basement finishing costs overview](/blog/cost-to-finish-a-basement/) breaks down how insulation fits into the total budget.
+For homeowners planning insulation as part of a larger project, the [basement finishing guide](/blog/cost-to-finish-a-basement/) integrates insulation into the full renovation scope, and the [basement finishing costs overview](/blog/cost-to-finish-a-basement/) breaks down how insulation fits into the total budget.

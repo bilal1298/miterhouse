@@ -81,7 +81,7 @@ Trapped air. Open the bleed valve on each affected radiator with a bleed key ($3
 If you have zone valves, the valve on the cold zone may have failed electrically or mechanically. Confirm the thermostat for that zone is calling for heat, then listen for the zone valve to click and hum open.
 
 **System pressure keeps dropping:**
-You have a leak. Check all visible piping, radiator connections, and the boiler itself for drips. Even a slow drip at a single fitting drops system pressure over days or weeks — and it's a [water damage risk](/blog/the-real-deal-on-water-damaged-cabinets/) if the leak is near finished surfaces.
+You have a leak. Check all visible piping, radiator connections, and the boiler itself for drips. Even a slow drip at a single fitting drops system pressure over days or weeks — and it's a [water damage risk](/blog/water-damage-repair-diy-or-call-a-pro/) if the leak is near finished surfaces.
 
 ## The Electrical Safety Reality
 
@@ -105,7 +105,7 @@ The [IRC building code](https://www.iccsafe.org/products-and-services/i-codes/20
 
 ## Hiring the Right Technician
 
-Electric boiler work sits at the intersection of [plumbing](/blog/plumbing-pipe-repair-diy-or-call-a-pro/) and electrical work. Not every plumber is comfortable with 240V diagnostics, and not every electrician understands hydronic heating. Look for:
+Electric boiler work sits at the intersection of [plumbing](/blog/plumbing-burst-pipe-repair-diy-or-call-a-pro/) and electrical work. Not every plumber is comfortable with 240V diagnostics, and not every electrician understands hydronic heating. Look for:
 
 - HVAC technicians who specialize in hydronic heating
 - Boiler-specific service companies that list the electric brands they work on

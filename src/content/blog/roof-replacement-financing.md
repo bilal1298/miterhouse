@@ -144,4 +144,4 @@ Then line up the money:
 3. Compare the **total paid** across all of them, including fees.
 4. If two options are close, pick the one with no lien on your house and no deferred-interest cliff.
 
-The same logic applies to any big project; [bathroom remodel financing](/blog/bathroom-remodel-financing-options/) runs through the loan types in more detail, and the comparison works identically for a roof.
+The same logic applies to any big project; bathroom remodel financing runs through the loan types in more detail, and the comparison works identically for a roof.

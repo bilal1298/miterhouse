@@ -24,7 +24,7 @@ draft: false
 
 Before you pull a permit or swing a pry bar, get your tool kit sorted — because buying the wrong stuff first, or the right stuff in the wrong order, costs you real money.
 
-These are the essential tools for home renovation, organized by category, with honest takes on what to buy, what to skip, and where brand choice actually matters. Whether you're heading into a [DIY bathroom remodel](/blog/diy-bathroom-remodel-cost/) or starting a [deck build from scratch](/blog/how-to-build-a-diy-deck-on-a-budget/), this is the kit that gets you through it.
+These are the essential tools for home renovation, organized by category, with honest takes on what to buy, what to skip, and where brand choice actually matters. Whether you're heading into a DIY bathroom remodel or starting a deck build from scratch, this is the kit that gets you through it.
 
 ---
 
@@ -100,7 +100,7 @@ Where a circular saw can't go — inside walls, overhead cuts, in tight corners 
 
 ### Random Orbital Sander — $40–$100
 
-Drywall repairs, furniture refinishing, deck prep before staining — the random orbital handles all of it without leaving the swirl marks a belt sander leaves. The Ridgid R2611 at ~$50 is a solid budget pick. Festool makes the best sanders in the business, but $300 is hard to justify unless you're doing a lot of finish carpentry. Stock 80-, 120-, and 220-grit discs and you'll cover the range. Before you [paint a room like a pro](/blog/how-to-paint-a-room-like-a-pro/), get the surfaces right first — this is the tool that does that.
+Drywall repairs, furniture refinishing, deck prep before staining — the random orbital handles all of it without leaving the swirl marks a belt sander leaves. The Ridgid R2611 at ~$50 is a solid budget pick. Festool makes the best sanders in the business, but $300 is hard to justify unless you're doing a lot of finish carpentry. Stock 80-, 120-, and 220-grit discs and you'll cover the range. Before you paint a room like a pro, get the surfaces right first — this is the tool that does that.
 
 ### Caulk Gun — $10–$30
 
@@ -108,7 +108,7 @@ A $12 Albion or Hyde caulk gun gives you control that squeezing the tube by hand
 
 ### Putty Knives — $8–$25 for a set
 
-Get at least two: a 3-inch for patching small holes and a 6-inch for skim-coating larger repairs. Hyde is the reliable standard. Stiffer blades for scraping, flexible blades for feathering joint compound. If you're heading into a [budget bathroom remodel](/blog/budget-bathroom-remodel-ideas/), these are the prep tools that determine how your paint looks in a year.
+Get at least two: a 3-inch for patching small holes and a 6-inch for skim-coating larger repairs. Hyde is the reliable standard. Stiffer blades for scraping, flexible blades for feathering joint compound. If you're heading into a budget bathroom remodel, these are the prep tools that determine how your paint looks in a year.
 
 ### 5-in-1 Tool — $12–$25
 
@@ -144,7 +144,7 @@ For most homeowners, buying specialty tools for a single project is how you end 
 
 ### Tile Wet Saw — Rent at $50–$80/day, Buy at $200–$600
 
-A wet saw with a water-cooled diamond blade is mandatory for ceramic and porcelain tile. Score-and-snap cutters leave too many chips on porcelain for anything but the smallest backsplash. Rent unless you're regularly tiling. If you tile multiple rooms over multiple years, the QEP 650XT at ~$220 is the entry-level buy. For [bathroom tile installation costs](/blog/bathroom-tile-installation-cost/), the rental fee is a rounding error.
+A wet saw with a water-cooled diamond blade is mandatory for ceramic and porcelain tile. Score-and-snap cutters leave too many chips on porcelain for anything but the smallest backsplash. Rent unless you're regularly tiling. If you tile multiple rooms over multiple years, the QEP 650XT at ~$220 is the entry-level buy. For bathroom tile installation costs, the rental fee is a rounding error.
 
 ### Floor Scraper — Rent at $40/day
 
@@ -170,4 +170,4 @@ Buy in order of what you'll actually use. The drill, tape measure, speed square,
 
 Watch for combo kit sales at Home Depot and Lowe's around Memorial Day and Labor Day — DeWalt and Milwaukee regularly discount battery platform bundles 30–40%. A two- or three-tool combo kit is almost always cheaper than buying the same tools separately.
 
-The places not to save: the drill, the circular saw, and the level. Spend the extra $30 for quality on the tools you'll use every session. The mud pan and the 5-in-1? Save freely. You'll know exactly which is which after your first project — whether that's a [basement finish](/blog/cost-to-finish-a-basement/), a full deck build, or [a chain link fence installation](/blog/chain-link-fence-installation-costs-and-tips/).
+The places not to save: the drill, the circular saw, and the level. Spend the extra $30 for quality on the tools you'll use every session. The mud pan and the 5-in-1? Save freely. You'll know exactly which is which after your first project — whether that's a [basement finish](/blog/cost-to-finish-a-basement/), a full deck build, or a chain link fence installation.

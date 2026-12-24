@@ -125,7 +125,7 @@ If they're above slab — you can see them running through the ceiling joists �
 
 If your drain lines are below the slab, which is common in homes built before the 1980s, you're cutting concrete. Excavating and roughing in below-slab plumbing adds $4,000–$8,000 to the bathroom cost before a single tile goes in. The alternative is a macerating toilet system (Saniflo makes the market-standard unit) and an ejector pump for the shower — budget $2,000–$4,000 for equipment and installation, and understand that macerating systems require more maintenance than gravity drain.
 
-For a deeper look at bathroom-specific budgets, the [bathroom remodel cost breakdown](/blog/bathroom-remodel-cost-breakdown/) covers every line item. If you're weighing how to finance the project, [bathroom remodel financing options](/blog/bathroom-remodel-financing-options/) covers HELOCs, personal loans, and contractor financing — all of which apply to basement projects.
+For a deeper look at bathroom-specific budgets, the bathroom remodel cost breakdown covers every line item. If you're weighing how to finance the project, bathroom remodel financing options covers HELOCs, personal loans, and contractor financing — all of which apply to basement projects.
 
 ---
 
@@ -171,7 +171,7 @@ Most homeowners finishing a 1,000 sq ft basement with one bathroom and one egres
 A hybrid approach — hiring the rough trades, doing finish work yourself — is the smartest money move if you're handy. Here's what's worth doing yourself and what isn't:
 
 **DIY-friendly:**
-- Painting (save $1,500–$3,000) — this is where [painting a room like a pro](/blog/how-to-paint-a-room-like-a-pro/) pays off
+- Painting (save $1,500–$3,000) — this is where painting a room like a pro pays off
 - LVP flooring installation (save $1,500–$2,500)
 - Hanging drywall with a helper (save $1,500–$2,500)
 - Rigid foam insulation installation (save $500–$1,000)
@@ -202,4 +202,4 @@ Build in a 10–15% contingency regardless — basements reliably surface surpri
 
 ---
 
-If you're also pricing out the bathroom addition as part of this project, the [full bathroom remodel cost guide](/blog/bathroom-remodel-cost-estimate/) covers fixture and labor costs in detail. And if you want to gear up for the finish work yourself, the [25 essential tools for home renovation](/blog/essential-tools-for-home-renovation/) covers everything you'll need from rough work to trim.
+If you're also pricing out the bathroom addition as part of this project, the full bathroom remodel cost guide covers fixture and labor costs in detail. And if you want to gear up for the finish work yourself, the [25 essential tools for home renovation](/blog/essential-tools-for-home-renovation/) covers everything you'll need from rough work to trim.

@@ -51,7 +51,7 @@ National cost guides don't agree to the dollar, but they land in the same neighb
 
 - **Size and complexity.** A 1,200-square-foot ranch with two slopes is a short job. A cut-up roof with dormers, valleys, skylights and a chimney takes longer to inspect and document.
 - **Pitch and height.** A steep or three-story roof needs fall protection or a drone. Expect the higher end of the range.
-- **Material.** Tile, slate and some metal roofs can be damaged by foot traffic, so inspectors go slower or stay off them. [Tile roof inspections](/blog/roof-tile-inspection-honest-advice-for-your-home/) have their own quirks.
+- **Material.** Tile, slate and some metal roofs can be damaged by foot traffic, so inspectors go slower or stay off them. [Tile roof inspections](/blog/cracked-roof-tile-a-practical-guide/) have their own quirks.
 - **Attic access.** A good inspector checks the underside of the decking too. Add time if the hatch is in a closet full of boxes.
 - **The report.** A one-page checklist costs less than a photo report that covers every slope, every penetration and an estimate of remaining life.
 - **Location.** Urban markets and storm-season demand both push prices up.

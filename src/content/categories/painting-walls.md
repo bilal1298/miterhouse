@@ -1,4 +1,4 @@
 ---
 name: Painting & Walls
-description: "Techniques, product picks, and honest advice for interior and exterior painting."
+description: "Drywall repair, water stains, and flood cuts: putting walls and ceilings right after a leak."
 ---

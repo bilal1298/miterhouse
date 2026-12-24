@@ -91,7 +91,7 @@ Most roofers charge a $150–$300 minimum regardless of job size. Bundling multi
 
 ## Prevention
 
-**Limit roof traffic.** Anyone who needs [roof access](/blog/roof-tile-inspection-honest-advice-for-your-home/) should step on the lower third of the tile where it's supported by the tile beneath, wearing soft-soled shoes. Better yet: ask whether the work can be done from a ladder or lift without walking on the roof at all.
+**Limit roof traffic.** Anyone who needs roof access should step on the lower third of the tile where it's supported by the tile beneath, wearing soft-soled shoes. Better yet: ask whether the work can be done from a ladder or lift without walking on the roof at all.
 
 **Trim overhanging branches.** Keep trees at least 6 feet from the roof edge. Rubbing branches cause abrasion; falling branches cause impact damage.
 
@@ -101,4 +101,4 @@ Most roofers charge a $150–$300 minimum regardless of job size. Bundling multi
 
 Homes built before 1978 should be checked for [lead paint](https://www.epa.gov/lead) on exterior surfaces near the work area, and older buildings may contain [asbestos](https://www.epa.gov/asbestos) in some roofing materials. The [IRC](https://www.iccsafe.org/products-and-services/i-codes/2024-i-codes/irc/) provides roofing installation standards.
 
-If a cracked tile has already caused interior water damage, the [hardwood flooring repair guide](/blog/hardwood-flooring-repair-cost-breakdown-real-numbers/) covers what to expect for water-damaged floors, and the [laminate installation guide](/blog/laminate-flooring-installation-cost-breakdown-real-numbers/) breaks down replacement costs when damage is too extensive to repair.
+If a cracked tile has already caused interior water damage, the hardwood flooring repair guide covers what to expect for water-damaged floors, and the laminate installation guide breaks down replacement costs when damage is too extensive to repair.

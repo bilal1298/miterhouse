@@ -2,7 +2,7 @@
 title: "Ceiling Drywall Repairs Cost $200–$750 (The Hidden $500 Is Texture)"
 description: "Ceiling drywall patches run $200–$750. The patch itself is cheap — texture matching and repainting the full ceiling are what double the bill."
 author: daniel-ware
-category: painting-walls
+category: "painting-walls"
 tags:
   - drywall
   - wall-repair
@@ -65,7 +65,7 @@ Each coat needs 12–24 hours of drying time. Don't rush this — compound that 
 
 When a full panel needs replacement or water has compromised the structural integrity of the drywall, the scope expands beyond comfortable DIY territory. A 4×8 sheet of half-inch drywall weighs 57 pounds. Holding that overhead while driving screws into joists is a two-person job minimum, and getting the seams invisible on a ceiling — where recessed lighting casts raking shadows across every imperfection — takes practiced technique.
 
-A [professional drywall contractor](/blog/drywall-professional-repairs-a-homeowners-guide/) charges $400–$1,200+ for this scope, and the result is worth the premium.
+A professional drywall contractor charges $400–$1,200+ for this scope, and the result is worth the premium.
 
 ## The Hidden Costs
 
@@ -83,7 +83,7 @@ Many pros suggest retexturing the entire ceiling rather than spot-matching — t
 
 Ceiling paint yellows over time. A fresh patch of Benjamin Moore Ceiling White next to 10-year-old ceiling white will show, even if the texture matches perfectly. For visible rooms — living rooms, dining rooms, entryways — repainting the entire ceiling is the only way to avoid a conspicuous patch.
 
-Budget $50–$150 in paint for DIY or $200–$500 for a [pro ceiling paint job](/blog/ceiling-painting-services-a-practical-guide/).
+Budget $50–$150 in paint for DIY or $200–$500 for a pro ceiling paint job.
 
 ### Cause Remediation: $0–$2,000+
 
@@ -106,7 +106,7 @@ If water caused the damage, the source fix is a separate line item. A pipe repai
 
 **Rent drywall stilts.** $25–$35/day, and they save your shoulders and neck compared to working from a ladder. After 10 minutes of practice, most people feel stable.
 
-**Do demo and prep yourself, hire the finishing.** If you can cut out the damaged section and clean up the cavity, a [drywall contractor](/blog/drywall-repair-diy-or-call-a-pro/) can come in for just the taping, mudding, and texturing — cutting labor costs by 30–40%.
+**Do demo and prep yourself, hire the finishing.** If you can cut out the damaged section and clean up the cavity, a drywall contractor can come in for just the taping, mudding, and texturing — cutting labor costs by 30–40%.
 
 **Bundle with other drywall work.** If you're already having wall repairs done elsewhere in the house, adding a ceiling patch costs far less than a standalone service call against that $200–$350 minimum.
 

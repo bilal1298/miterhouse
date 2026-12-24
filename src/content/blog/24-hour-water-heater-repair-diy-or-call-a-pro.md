@@ -80,7 +80,7 @@ There's a clear line between the repairs above and the ones that require a licen
 
 **Breaker problems.** Reset the breaker once. If it trips again, hire an electrician. A breaker that keeps tripping is telling you there's a fault somewhere — in the element, the wiring, or the panel itself. This is not a water heater problem anymore; it's an electrical problem.
 
-**Full unit replacement.** A 40-gallon tank weighs 100–150 pounds empty and considerably more when you're wrestling it out of a tight utility closet. Installation involves either gas connections and venting or 240V wiring, plus supply and drain lines, a drain pan, and earthquake straps if you're in a seismic zone. Most jurisdictions require a permit and inspection for water heater replacement. The permit isn't optional — it protects your homeowners insurance coverage and your home's resale. For reference on what this work costs relative to a full bathroom project, see the [bathroom remodel cost breakdown](/blog/bathroom-remodel-cost-breakdown/) to put plumbing labor rates in context.
+**Full unit replacement.** A 40-gallon tank weighs 100–150 pounds empty and considerably more when you're wrestling it out of a tight utility closet. Installation involves either gas connections and venting or 240V wiring, plus supply and drain lines, a drain pan, and earthquake straps if you're in a seismic zone. Most jurisdictions require a permit and inspection for water heater replacement. The permit isn't optional — it protects your homeowners insurance coverage and your home's resale. For reference on what this work costs relative to a full bathroom project, see the bathroom remodel cost breakdown to put plumbing labor rates in context.
 
 ## What 24-Hour Emergency Service Costs
 

@@ -149,7 +149,7 @@ If your home doesn't have hardwired connections and you want to add them, that's
 
 **Not replacing old detectors.** If your detectors are yellow with age and you can't remember when they were installed, replace them. The sensors degrade over time and may not respond to actual smoke after 10 years.
 
-**Painting over detectors.** Paint clogs the sensor chamber. If you're [painting the ceiling](/blog/ceiling-painting-services-a-practical-guide/), remove the detector first and reinstall after the paint dries.
+**Painting over detectors.** Paint clogs the sensor chamber. If you're painting the ceiling, remove the detector first and reinstall after the paint dries.
 
 ## Maintenance Schedule
 
