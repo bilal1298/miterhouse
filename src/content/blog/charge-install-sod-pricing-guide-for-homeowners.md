@@ -2,7 +2,7 @@
 title: "Sod Installation Costs $1.00–$2.50/SF Installed (Full Breakdown)"
 description: "Sod installation runs $1.00–$2.50 per square foot installed. Site prep is where budgets balloon — the sod itself is the cheap part."
 author: daniel-ware
-category: budget-planning
+category: "outdoor-landscaping"
 tags:
   - home-improvement-cost
   - budget-renovation

@@ -2,7 +2,7 @@
 title: "Deck Permits Cost $150–$500 (Skipping One Costs Far More)"
 description: "Deck permits run $150–$500 for a standard build. Skipping one risks fines, insurance denial, and resale complications that dwarf the fee. The full process explained."
 author: daniel-ware
-category: budget-planning
+category: "outdoor-landscaping"
 tags:
   - deck-building
   - home-improvement-cost

@@ -2,7 +2,7 @@
 title: "Poured Concrete Walls Cost $12–$25/SF. Worth It Over Block?"
 description: "Poured concrete foundation walls cost $12–$25 per square foot installed — 20–30% more than block. Here's what you get for the premium and when it's worth it."
 author: daniel-ware
-category: painting-walls
+category: "basement-attic"
 tags:
   - wall-repair
   - cost-guide

@@ -2,7 +2,7 @@
 title: "Marble Floors Cost $15–$40/SF Installed. Worth It?"
 description: "Marble floor tile runs $15–$40 per square foot installed. Costs by marble type, labor, marble-look alternatives, and the rooms where marble is a poor choice."
 author: daniel-ware
-category: kitchen-bath-remodeling
+category: "flooring-tile"
 tags:
   - bathroom-remodel
   - flooring

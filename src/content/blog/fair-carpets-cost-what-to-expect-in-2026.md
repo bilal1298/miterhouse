@@ -2,7 +2,7 @@
 title: "Carpet Costs $3–$11/SF Installed (Where the Markup Hides)"
 description: "Carpet costs $3–$11 per square foot installed. Here's what separates fair pricing from markups, and why padding matters more than the carpet itself."
 author: daniel-ware
-category: budget-planning
+category: "flooring-tile"
 tags:
   - home-improvement-cost
   - budget-renovation

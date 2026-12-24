@@ -2,7 +2,7 @@
 title: "Gas Valve Replacement: $150–$600 (and Why You Shouldn't DIY)"
 description: "Gas valve replacement costs $150–$600 complete. Here's the cost by valve type, why DIY is risky with gas lines, and how to vet a licensed plumber."
 author: daniel-ware
-category: budget-planning
+category: "plumbing-electrical"
 tags:
   - home-improvement-cost
   - budget-renovation

@@ -2,7 +2,7 @@
 title: "How to Install Smoke Detectors Where They'll Actually Work"
 description: "Smoke detector installation takes 15 minutes per unit. Here's where to place them, which type to buy, and why dual-sensor models are worth the extra $10."
 author: daniel-ware
-category: tools-materials
+category: "plumbing-electrical"
 tags:
   - tools
   - building-materials

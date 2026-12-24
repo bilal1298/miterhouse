@@ -2,7 +2,7 @@
 title: "Waterproofing Services: $500 Sealant to $15,000 Systems"
 description: "Waterproofing ranges from $500 for sealant to $15,000 for a full perimeter system. Fix grading and downspouts first — many expensive proposals start with $200."
 author: daniel-ware
-category: budget-planning
+category: "basement-attic"
 tags:
   - roofing
   - home-improvement-cost

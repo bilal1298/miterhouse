@@ -2,7 +2,7 @@
 title: "Concrete Slab Replacement Costs $6–$16 per Square Foot"
 description: "Concrete slab replacement costs $6–$16 per square foot, or $2,400–$6,400 for a 400 sq ft area. Here's the full breakdown and when repair is enough."
 author: daniel-ware
-category: budget-planning
+category: "outdoor-landscaping"
 tags:
   - home-improvement-cost
   - budget-renovation

@@ -2,7 +2,7 @@
 title: "Sand Filter Septic System Cost: $7,000–$18,000 Installed"
 description: "Sand filter septic systems cost $7,000–$18,000 — roughly double a conventional system. Here's what that buys and when your soil leaves no other choice."
 author: daniel-ware
-category: budget-planning
+category: "plumbing-electrical"
 tags:
   - home-improvement-cost
   - budget-renovation

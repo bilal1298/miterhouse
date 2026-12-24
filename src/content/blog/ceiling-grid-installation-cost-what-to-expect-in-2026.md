@@ -2,7 +2,7 @@
 title: "Suspended Ceiling Grid: Every Cost Line-Itemized"
 description: "Suspended ceiling grid installation runs $3–$8 per square foot. Grid components, tile grades, lighting integration, and the layout math that prevents ugly borders."
 author: daniel-ware
-category: budget-planning
+category: "painting-walls"
 tags:
   - home-improvement-cost
   - installation

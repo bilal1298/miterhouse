@@ -2,7 +2,7 @@
 title: "Installing a 240V Breaker: Check Panel Capacity First"
 description: "Installing a 240V breaker costs $200–$500 with an electrician. Here's what the job involves, how to check panel capacity, and when DIY is actually reasonable."
 author: daniel-ware
-category: tools-materials
+category: "plumbing-electrical"
 tags:
   - tools
   - building-materials

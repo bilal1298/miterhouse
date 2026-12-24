@@ -2,7 +2,7 @@
 title: "Whole-House PEX Repipe: $4K–$15K (Your Old Pipes Won't Wait)"
 description: "Galvanized, polybutylene, or pinhole-leaking copper? A PEX repipe costs $4,000–$15,000. What drives the price and where you can save."
 author: daniel-ware
-category: budget-planning
+category: "plumbing-electrical"
 tags:
   - home-improvement-cost
   - budget-renovation

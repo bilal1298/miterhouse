@@ -2,7 +2,7 @@
 title: "How to Install a Compression Fitting Without Leaks"
 description: "Compression fittings seal copper and supply tubes without solder. How they work, the tools you need, the install step by step, and the mistakes that cause drips."
 author: daniel-ware
-category: tools-materials
+category: "plumbing-electrical"
 tags:
   - tools
   - building-materials
