@@ -82,7 +82,7 @@ The tech runs the system, checks superheat and subcooling readings, verifies amp
 | Component | Cost Range |
 |---|---|
 | Compressor (part only) | $800–$2,500 |
-| Refrigerant (R-410A, 6–12 lbs) | $150–$400 |
+| Refrigerant (R-410A, 6–12 lbs) | Varies widely; get it itemized |
 | Filter drier | $30–$80 |
 | Capacitor (preventive) | $40–$80 |
 | Contactor (preventive) | $30–$60 |
@@ -131,7 +131,7 @@ What you can DIY to support the process:
 ### Red Flags
 
 - Diagnoses compressor failure without testing — just listens and declares it dead
-- Quotes refrigerant "by the pound" at $100+/lb — R-410A costs contractors $5–$15/lb wholesale
+- Quotes refrigerant "by the pound" without telling you how many pounds went in. R-410A prices have climbed as the HFC phasedown tightens supply, so per-pound charges vary a lot; ask for the total charge in pounds and compare the line item across quotes
 - Won't provide the compressor brand or model number in the quote
 - Pushes a full system replacement on a unit under 5 years old without explaining why
 - No written warranty on labor
