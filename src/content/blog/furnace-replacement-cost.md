@@ -21,7 +21,7 @@ faq:
     a: "If the AC is more than about 12 years old, pricing both together usually makes sense because the indoor coil sits on top of the furnace and the labor overlaps. A newer AC can stay, but ask the installer to confirm the new furnace's blower is set up correctly for that coil."
   - q: "Does a bigger furnace heat the house better?"
     a: "No. An oversized furnace reaches setpoint fast, shuts off, and short-cycles, which wears the igniter and heat exchanger and leaves rooms uneven. A Manual J load calculation often shows an older house needs less BTU capacity than the furnace being replaced."
-draft: true
+draft: false
 hero_image: /images/posts/furnace-replacement-cost.webp
 hero_alt: "Gas furnace and tank water heater sharing a metal vent pipe in an unfinished basement with painted brick walls"
 hero_credit:
