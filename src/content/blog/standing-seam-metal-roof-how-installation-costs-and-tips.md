@@ -2,7 +2,7 @@
 title: "Standing Seam Metal Roofs: $10–$18/SF for 40–70 Years"
 description: "Standing seam metal roofing costs $10–$18 per sq ft installed — 2–3x asphalt shingles — but lasts 40–70 years with no exposed fasteners to leak or re-drive."
 author: daniel-ware
-category: outdoor-landscaping
+category: roofing-exterior
 tags:
   - roofing
   - installation

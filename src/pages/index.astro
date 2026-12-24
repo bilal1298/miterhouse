@@ -88,7 +88,7 @@ const webSiteJsonLd = {
           {getHeroImage(featured) ? (
             <img
               {...imgAttrs(getHeroImage(featured)!, "(max-width: 820px) calc(100vw - 40px), 560px")}
-              alt={heroAlt(featured.data.hero_image_prompt, featured.data.title)}
+              alt={featured.data.hero_alt || heroAlt(featured.data.hero_image_prompt, featured.data.title)}
               loading="eager"
               fetchpriority="high"
             />

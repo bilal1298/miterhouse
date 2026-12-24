@@ -2,7 +2,7 @@
 title: "Deltona Window Replacement: Impact Glass and Florida Code"
 description: "Deltona windows must be impact-rated or have approved shutters per Florida code. A 15-window project runs $8,000–$18,000 for impact glass."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

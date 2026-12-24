@@ -2,7 +2,7 @@
 title: "What You'll Actually Pay to Replace an AC Condenser"
 description: "AC condenser replacement runs $1,500–$4,500 installed. Unit sizing, SEER2 ratings, hidden costs, and when to replace vs. repair the whole system."
 author: daniel-ware
-category: budget-planning
+category: heating-cooling
 tags:
   - home-improvement-cost
   - cost-guide

@@ -1592,3 +1592,4 @@ footer {
    BREADCRUMB STRUCTURED DATA WRAPPER  (invisible, for JSON-LD)
    ============================================================ */
 script[type="application/ld+json"] { display: none !important; }
+.cap a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }

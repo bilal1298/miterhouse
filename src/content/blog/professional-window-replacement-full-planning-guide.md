@@ -2,7 +2,7 @@
 title: "Professional Window Replacement: $300–$1,500 per Window"
 description: "Professional window replacement costs $300–$1,500 per window installed; a full house runs $8,000–$18,000. Here's what the process looks like and how to hire right."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

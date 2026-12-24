@@ -25,3 +25,9 @@ temp/
 # generated at build time
 public/images/_r/
 src/data/image-manifest.json
+
+# Local secrets
+.env
+
+# Pexels candidate sheets
+.cache/

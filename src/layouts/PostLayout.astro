@@ -22,6 +22,8 @@ interface Props {
   body?: string;
   hero_image?: string;
   hero_image_prompt?: string;
+  hero_alt?: string;
+  hero_credit?: { name: string; url: string; source: string; license: string };
   sponsored?: boolean;
 }
 
@@ -39,6 +41,8 @@ const {
   body,
   hero_image,
   hero_image_prompt,
+  hero_alt,
+  hero_credit,
   sponsored = false,
 } = Astro.props;
 
@@ -92,7 +96,21 @@ const articleJsonLd = {
     url: `${siteConfig.siteUrl}/author/${authorSlug}/`,
     ...(authorAvatar ? { image: `${siteConfig.siteUrl}${authorAvatar}` } : {}),
   },
-  ...(hero_image ? { image: `${siteConfig.siteUrl}${hero_image}` } : {}),
+  ...(hero_image
+    ? {
+        image: hero_credit
+          ? {
+              "@type": "ImageObject",
+              url: `${siteConfig.siteUrl}${hero_image}`,
+              caption: hero_alt || title,
+              creator: { "@type": "Person", name: hero_credit.name },
+              creditText: `${hero_credit.name} / ${hero_credit.source}`,
+              license: hero_credit.license,
+              acquireLicensePage: hero_credit.url,
+            }
+          : `${siteConfig.siteUrl}${hero_image}`,
+      }
+    : {}),
   publisher: {
     "@type": "Organization",
     name: siteConfig.name,
@@ -161,7 +179,7 @@ const encodedTitle = encodeURIComponent(title);
       {hero_image ? (
         <img
           {...imgAttrs(hero_image, "(min-width: 1240px) 1176px, calc(100vw - 40px)")}
-          alt={heroAlt(hero_image_prompt, title)}
+          alt={hero_alt || heroAlt(hero_image_prompt, title)}
           loading="eager"
           fetchpriority="high"
         />
@@ -169,7 +187,11 @@ const encodedTitle = encodeURIComponent(title);
         <div class="ph"></div>
       )}
       <figcaption class="cap">
-        {categoryName} · {siteConfig.name}
+        {hero_credit ? (
+          <>Photo: <a href={hero_credit.url} rel="nofollow noopener" target="_blank">{hero_credit.name}</a> / {hero_credit.source}</>
+        ) : (
+          <>{categoryName} · {siteConfig.name}</>
+        )}
       </figcaption>
     </figure>
 

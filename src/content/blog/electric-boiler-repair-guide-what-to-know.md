@@ -2,7 +2,7 @@
 title: "Electric Boiler Repairs Cost $150–$1,500 (Every Fix Ranked)"
 description: "Electric boiler repair costs from $150 for a reset to $1,500 for element replacement. Here's what fails, what it costs, and when you need a pro."
 author: daniel-ware
-category: plumbing-electrical
+category: heating-cooling
 tags:
   - home-repair
   - electrical

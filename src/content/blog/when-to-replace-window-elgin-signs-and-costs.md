@@ -2,7 +2,7 @@
 title: "Elgin Window Replacement: Historic District Rules and Costs"
 description: "Elgin window replacement costs $400–$1,600 installed. Historic homes near downtown face commission requirements — standard vinyl often won't get approved."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

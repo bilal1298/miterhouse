@@ -13,6 +13,17 @@ const blog = defineCollection({
     updated: z.coerce.date().optional(),
     hero_image: z.string().optional(),
     hero_image_prompt: z.string().optional(),
+    // Written alt text for the hero image (preferred over the prompt-derived fallback)
+    hero_alt: z.string().max(180).optional(),
+    // Stock-photo credit, shown in the hero caption and in the Article image schema
+    hero_credit: z
+      .object({
+        name: z.string(),
+        url: z.string().url(),
+        source: z.string().default("Pexels"),
+        license: z.string().url().default("https://www.pexels.com/license/"),
+      })
+      .optional(),
     faq: z
       .array(z.object({ q: z.string(), a: z.string() }))
       .optional(),

@@ -2,7 +2,7 @@
 title: "Gutter Guards at $3–$30/LF: Every Type Ranked by Value"
 description: "Gutter guards cost $3–$30 per linear foot depending on type. How foam inserts, screen guards, and micro-mesh compare in cost and long-term clog prevention."
 author: daniel-ware
-category: outdoor-landscaping
+category: roofing-exterior
 tags:
   - installation
   - outdoor-projects

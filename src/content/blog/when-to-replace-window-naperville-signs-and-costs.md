@@ -2,7 +2,7 @@
 title: "Naperville Window Replacement: Signs, Costs, Zone 5 Specs"
 description: "Naperville window replacement costs $400–$1,500 installed. IECC Zone 5 requires U-factor 0.30 or below — most 1990s double-pane windows no longer meet that."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

@@ -2,7 +2,7 @@
 title: "Choosing a Window Replacement Company Without the Hard Sell"
 description: "A mid-grade window installed perfectly outperforms a premium window done poorly. Here's how to vet window companies and spot high-pressure sales tactics."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

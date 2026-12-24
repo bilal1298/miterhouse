@@ -2,7 +2,7 @@
 title: "Hiring a Local Window Contractor Over a National Chain"
 description: "Local window contractors often undercut national chains on a whole-house job. How to find them, a vetting checklist, comparing bids, and window-specific red flags."
 author: daniel-ware
-category: outdoor-landscaping
+category: windows-doors
 tags:
   - windows
   - outdoor-projects

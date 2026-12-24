@@ -2,7 +2,7 @@
 title: "Most Roof Leaks Aren't Shingle Failures — They're Flashing Failures"
 description: "Composite roof repair costs $150–$3,000. Flashing failures cause most leaks, not shingle damage. DIY shingle replacement is realistic on moderate-pitch roofs."
 author: daniel-ware
-category: outdoor-landscaping
+category: roofing-exterior
 tags:
   - roofing
   - outdoor-projects

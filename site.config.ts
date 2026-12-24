@@ -31,6 +31,9 @@ export const siteConfig = {
     "Plumbing & Electrical",
     "Basement & Attic",
     "Tools & Materials",
+    "Roofing & Exterior",
+    "Heating & Cooling",
+    "Windows & Doors",
   ] as const,
 
   categoryDescriptions: {
@@ -42,6 +45,9 @@ export const siteConfig = {
     "Basement & Attic": "Finishing, waterproofing, insulation, and making unused space livable.",
     "Tools & Materials": "Honest reviews and comparisons of the tools and materials that matter.",
     "Budget & Planning": "Cost breakdowns, project planning, and how to get the most from your budget.",
+    "Roofing & Exterior": "Roofs, siding, gutters, and the exterior work that keeps water out of your house.",
+    "Heating & Cooling": "Furnaces, heat pumps, mini splits, and AC — what they cost, why they fail, and what you can fix yourself.",
+    "Windows & Doors": "Replacement windows, entry doors, and garage doors: costs, materials, and repairs.",
   } as Record<string, string>,
 
   // Terms of Use safety paragraph
