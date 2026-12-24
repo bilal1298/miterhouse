@@ -31,3 +31,6 @@ src/data/image-manifest.json
 
 # Pexels candidate sheets
 .cache/
+
+# Pinterest pin-copy working file (scripts/pinterest-pins.mjs)
+pins.csv
