@@ -21,3 +21,15 @@ export function usedPhotoIds(exceptSlug) {
   }
   return ids;
 }
+
+// Photographer name -> number of posts already using one of their photos as a hero.
+export function usedPhotographers(exceptSlug) {
+  const counts = new Map();
+  for (const f of fs.readdirSync("src/content/blog")) {
+    if (!f.endsWith(".md") || f === `${exceptSlug}.md`) continue;
+    const fm = fs.readFileSync(`src/content/blog/${f}`, "utf8").split("---")[1] || "";
+    const name = fm.match(/^hero_credit:\s*\n\s+name:\s*"?([^"\n]+)"?/m)?.[1];
+    if (name) counts.set(name, (counts.get(name) || 0) + 1);
+  }
+  return counts;
+}

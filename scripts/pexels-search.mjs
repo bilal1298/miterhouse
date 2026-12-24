@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
-import { pexelsKey, usedPhotoIds } from "./pexels-lib.mjs";
+import { pexelsKey, usedPhotoIds, usedPhotographers } from "./pexels-lib.mjs";
 
 const [slug, query, page = "1"] = process.argv.slice(2);
 if (!slug || !query) {
@@ -18,6 +18,7 @@ const res = await fetch(url, { headers: { Authorization: pexelsKey() } });
 if (!res.ok) throw new Error(`Pexels search failed: ${res.status} ${await res.text()}`);
 const data = await res.json();
 const used = usedPhotoIds(slug);
+const byPhotographer = usedPhotographers(slug);
 const outDir = path.join(".cache/pexels", slug);
 fs.mkdirSync(outDir, { recursive: true });
 
@@ -34,7 +35,7 @@ for (const [i, p] of data.photos.entries()) {
   );
   const tile = await sharp(buf).resize(W, H, { fit: "cover" }).composite([{ input: svg, top: 0, left: 0 }]).jpeg().toBuffer();
   tiles.push({ input: tile, left: (i % COLS) * W, top: Math.floor(i / COLS) * H });
-  candidates.push({ n: i + 1, id: p.id, used: isUsed, photographer: p.photographer, w: p.width, h: p.height, pexels_alt: p.alt, url: p.url });
+  candidates.push({ n: i + 1, id: p.id, used: isUsed, photographer_heroes: byPhotographer.get(p.photographer) || 0, photographer: p.photographer, w: p.width, h: p.height, pexels_alt: p.alt, url: p.url });
 }
 if (!tiles.length) {
   console.log("No results. Try a broader query.");
@@ -47,4 +48,4 @@ await sharp({ create: { width: COLS * W, height: rows * H, channels: 3, backgrou
   .toFile(path.join(outDir, "sheet.jpg"));
 fs.writeFileSync(path.join(outDir, "candidates.json"), JSON.stringify(candidates, null, 2));
 console.log(`total_results=${data.total_results}  sheet=${path.resolve(outDir, "sheet.jpg")}`);
-for (const c of candidates) console.log(`${c.n}. id=${c.id}${c.used ? " [USED]" : ""}  ${c.w}x${c.h}  ${c.photographer} — ${c.pexels_alt}`);
+for (const c of candidates) console.log(`${c.n}. id=${c.id}${c.used ? " [USED]" : ""}${c.photographer_heroes ? ` [photographer already on ${c.photographer_heroes} post(s)]` : ""}  ${c.w}x${c.h}  ${c.photographer} — ${c.pexels_alt}`);
