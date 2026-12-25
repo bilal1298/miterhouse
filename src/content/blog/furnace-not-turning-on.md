@@ -9,7 +9,7 @@ tags:
   - troubleshooting
   - hvac
   - safety
-date: 2026-12-24
+date: 2026-12-25
 faq:
   - q: "Why does the furnace work after you flip the power off and on, then quit again?"
     a: "Cycling power for 30 seconds clears a lockout, so the board gets a fresh set of ignition tries. If it locks out again within a day, something is still failing, most often a dirty flame sensor or a pressure switch that isn't closing. Read the blink code before you reset so you know which."
@@ -21,7 +21,7 @@ faq:
     a: "Diagnostic fees run about $75 to $200 in most markets, more on nights and holidays. Many companies credit the fee toward the repair if you go ahead, so ask before the tech arrives whether the trip charge and diagnosis are billed separately."
   - q: "Why is the thermostat screen blank?"
     a: "Most wired smart thermostats draw power from the furnace through the C wire, so a furnace with no power means a blank thermostat. If the furnace has power, check for a blown 3- or 5-amp fuse on the control board, which often blows when a thermostat wire shorts."
-draft: true
+draft: false
 hero_image: /images/posts/furnace-not-turning-on.webp
 hero_alt: "Yellow two-story farmhouse surrounded by snow-covered trees on a frigid Minnesota winter day"
 hero_credit:
