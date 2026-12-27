@@ -9,7 +9,7 @@ tags:
   - hvac-repair
   - ductwork
   - hvac
-date: 2026-12-24
+date: 2026-12-27
 faq:
   - q: "How hot should the air from a furnace vent be?"
     a: "A gas furnace usually delivers air somewhere around 100°F to 130°F at the closest register, depending on return air temperature and blower speed. A better test is the temperature rise from return to supply, which should fall inside the range printed on your furnace's rating plate, often something like 35°F to 65°F."
@@ -19,7 +19,7 @@ faq:
     a: "Yes. A clogged filter overheats the heat exchanger, the high-limit switch shuts the burners off, and the blower keeps running for a few minutes to cool things down, so the air goes from warm to cold mid-cycle. A $10 filter change often fixes it."
   - q: "Is it safe to keep running a furnace that blows cold air?"
     a: "If it's a fan setting or a dirty filter, yes once fixed. If the burners repeatedly light and shut off, or a rollout switch has tripped, turn the heat off at the thermostat and call a technician, and make sure you have a working CO alarm on every level."
-draft: true
+draft: false
 hero_image: /images/posts/furnace-blowing-cold-air.webp
 hero_alt: "Woman wrapped in a knit blanket holding a hot mug in a chilly living room by a glass door"
 hero_credit:
