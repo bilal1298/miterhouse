@@ -9,7 +9,7 @@ tags:
   - hvac-repair
   - hvac
   - maintenance
-date: 2026-12-24
+date: 2026-12-28
 faq:
   - q: "Is short cycling dangerous?"
     a: "Usually it's a wear and comfort problem, not an emergency. The exception is a furnace tripping its rollout switch or one with a suspected cracked heat exchanger, which can leak carbon monoxide; shut it off and call a technician, and keep a CO alarm on every level."
@@ -19,7 +19,7 @@ faq:
     a: "Yes, two ways. It may be mounted where a supply register or sunny window fools it, or its cycle-rate setting may be wrong for your equipment. Honeywell and ecobee both expose cycle-rate or minimum run settings in their installer menus, and a 90%+ condensing furnace usually wants fewer cycles per hour (about 3) than an 80% unit."
   - q: "Does short cycling raise your gas bill?"
     a: "Somewhat. Every start wastes a little heat warming the heat exchanger and purging the flue, so 8 short cycles burn more gas than 3 long ones for the same heat delivered. The bigger cost is wear on the igniter, inducer motor and heat exchanger."
-draft: true
+draft: false
 hero_image: /images/posts/furnace-short-cycling.webp
 hero_alt: "Man checking a wall-mounted thermostat beside a curved staircase in a bright home hallway"
 hero_credit:
