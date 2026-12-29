@@ -9,7 +9,7 @@ tags:
   - maintenance
   - hvac-repair
   - troubleshooting
-date: 2026-12-24
+date: 2026-12-29
 faq:
   - q: "How often should you clean a furnace flame sensor?"
     a: "Once a year, as part of fall maintenance, is plenty for most furnaces. If it needs cleaning every 2 or 3 weeks, something is contaminating it (drywall dust, laundry chemicals, a poor ground) and cleaning is treating the symptom."
@@ -21,7 +21,7 @@ faq:
     a: "No. The flame sensor is the part that closes the gas valve within 2 to 10 seconds when there's no flame, so unburned gas never builds up in the furnace. Bypassing it is dangerous, and modern control boards won't hold the gas valve open without a flame signal anyway."
   - q: "Where is the flame sensor on a furnace?"
     a: "Behind the upper door, at the burner assembly: a thin bent metal rod with a white porcelain base, held by one 1/4-inch hex screw. It's usually at the end of the burner row opposite the igniter, so it proves the flame carried across every burner."
-draft: true
+draft: false
 hero_image: /images/posts/how-to-clean-furnace-flame-sensor.webp
 hero_alt: "Clean blue natural gas flames on four stovetop burners in a dark kitchen, the steady flame a furnace also needs"
 hero_credit:
