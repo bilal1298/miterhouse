@@ -9,7 +9,7 @@ tags:
   - troubleshooting
   - safety
   - repair-cost
-date: 2026-12-24
+date: 2026-12-30
 faq:
   - q: "Can a dirty furnace filter cause a pressure switch error?"
     a: "Not directly. The pressure switch watches the inducer and venting side of the furnace, not the blower side, so a clogged filter shows up as overheating and high-limit trips instead: the burners shut off mid-cycle while the blower keeps running. A packed 1-inch filter is the usual culprit there. If your board is flashing a pressure switch code, look at the vent pipes, hose and condensate trap first."
@@ -21,7 +21,7 @@ faq:
     a: "There's no fixed lifespan, and many last as long as the furnace. Failures come from a torn diaphragm, corroded contacts from condensate, or a cracked plastic housing, so a switch on a 15-year-old condensing furnace is more likely to be the culprit than one on a 3-year-old unit."
   - q: "Is it safe to run the furnace with the pressure switch jumped for one night?"
     a: "No. A jumper lets the burners light without proof that exhaust is leaving the house, which is how carbon monoxide ends up in living spaces. Run a UL-listed space heater or two, each plugged straight into its own wall outlet (no extension cords), for the night and get the cause fixed."
-draft: true
+draft: false
 hero_image: /images/posts/furnace-pressure-switch.webp
 hero_alt: "Goodman gas furnace beside a water heater in a painted unfinished basement with ductwork overhead"
 hero_credit:
