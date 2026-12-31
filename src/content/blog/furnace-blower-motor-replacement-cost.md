@@ -9,7 +9,7 @@ tags:
   - repair-cost
   - cost-guide
   - when-to-call-a-pro
-date: 2026-12-24
+date: 2026-12-31
 faq:
   - q: "How long does a furnace blower motor last?"
     a: "Most last 10 to 20 years. Clogged filters shorten that by forcing the motor to work against high static pressure, and PSC motors in hot attics tend to fail sooner than ones in a cool basement."
@@ -21,7 +21,7 @@ faq:
     a: "If you can hear the motor but feel little airflow, check for a slipping blower wheel set screw, a wheel packed with dust, or a filter so clogged it has collapsed. A loose set screw is a 5-minute fix with an Allen key once the power is off."
   - q: "How long does a blower motor replacement take?"
     a: "One to three hours for a like-for-like swap. Add time if the blower assembly has to come out of a tight closet or attic platform, or if the tech has to program an ECM motor for the furnace model."
-draft: true
+draft: false
 hero_image: /images/posts/furnace-blower-motor-replacement-cost.webp
 hero_alt: "Bryant gas furnace and water heater tucked behind open stud framing in a basement laundry room"
 hero_credit:
