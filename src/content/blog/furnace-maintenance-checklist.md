@@ -9,7 +9,7 @@ tags:
   - hvac
   - safety
   - diy
-date: 2026-12-24
+date: 2027-01-01
 faq:
   - q: "How often does a gas furnace need professional maintenance?"
     a: "Once a year, ideally in September or October before the first hard freeze. ENERGY STAR and the EPA both recommend an annual check of the burners, heat exchanger and gas connections, and booking early gets you a slot before the no-heat calls pile up."
@@ -21,7 +21,7 @@ faq:
     a: "It can. Manufacturer warranties commonly exclude failures caused by improper maintenance, so keep receipts from each tune-up with the date and the furnace serial number on them. That paper trail matters most for a heat exchanger claim, which can run 20 years or more on major brands."
   - q: "Why does my furnace smell like burning the first time I turn it on?"
     a: "Dust settles on the heat exchanger and burners over summer and burns off during the first few cycles. The smell should fade within 1 to 2 hours of run time; if it smells like hot plastic, rotten eggs or electrical burning, shut it off and call."
-draft: true
+draft: false
 hero_image: /images/posts/furnace-maintenance-checklist.webp
 hero_alt: "Gas furnace with galvanized flue pipes beside a water heater in a whitewashed basement with glass block windows"
 hero_credit:
