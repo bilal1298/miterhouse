@@ -9,7 +9,7 @@ tags:
   - hvac
   - energy-efficiency
   - diy
-date: 2026-12-24
+date: 2027-01-02
 faq:
   - q: "Which way does the arrow on a furnace filter point?"
     a: "Toward the furnace, in the direction the air flows. On a filter slot beside the blower, that means pointing into the cabinet; on a ceiling return grille, the arrow points up into the duct. A backward pleated filter still filters, but the pleats can collapse sooner, and on a 1-inch filter that can happen within 30 days."
@@ -21,7 +21,7 @@ faq:
     a: "A MERV 11 to 13 filter traps far more pollen, pet dander and fine dust than a $3 fiberglass panel, so yes. Put it in a 4-inch or 5-inch media cabinet if you can, because a deep filter delivers that MERV rating with much less airflow restriction than a 1-inch."
   - q: "Should I change the filter more often when the AC is running?"
     a: "Yes, the furnace blower moves air for cooling too, so the filter loads in summer as well. Homes in hot climates where the AC runs 8 or more months a year should treat summer like the heating season and check the filter monthly."
-draft: true
+draft: false
 hero_image: /images/posts/how-often-to-change-furnace-filter.webp
 hero_alt: "Louvered return-air grille set high on a dark green wall in a dim room"
 hero_credit:
